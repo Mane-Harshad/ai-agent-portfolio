@@ -23,10 +23,10 @@ Four standalone AI applications demonstrating document-grounded question answeri
 
 | Project | Two-minute walkthrough | Recorded evidence and outputs |
 | --- | --- | --- |
-| Campus FAQ | [Video](01-campus-faq-agent/demo/campus-faq-demo.mp4) | [30 test cases](01-campus-faq-agent/evaluation/test_cases.json) · [Recorded answers](01-campus-faq-agent/evaluation/live_results.csv) |
-| Review Intelligence | [Video](02-review-summariser/demo/review-intelligence-demo.mp4) | [Analysis and drafts](02-review-summariser/evaluation/product_results.json) · [Evaluation outcomes](02-review-summariser/evaluation/results.csv) |
-| Research Intelligence | [Video](03-research-brief-generator/demo/research-intelligence-demo.mp4) | [One-page market brief (PDF)](03-research-brief-generator/docs/market-brief.pdf) · [Markdown brief](03-research-brief-generator/docs/market-brief.md) |
-| Workflow Intelligence | [Video](04-workflow-automation/demo/workflow-intelligence-demo.mp4) | [Status report (PDF)](04-workflow-automation/docs/operations-report.pdf) · [Exception workbook](04-workflow-automation/docs/operations-report.xlsx) · [Status note](04-workflow-automation/docs/operations-report.md) |
+| Campus FAQ | [Watch demonstration](01-campus-faq-agent/README.md#demonstration) | [30 test cases](01-campus-faq-agent/evaluation/test_cases.json) · [Recorded answers](01-campus-faq-agent/evaluation/live_results.csv) |
+| Review Intelligence | [Watch demonstration](02-review-summariser/README.md#demonstration) | [Analysis and drafts](02-review-summariser/evaluation/product_results.json) · [Evaluation outcomes](02-review-summariser/evaluation/results.csv) |
+| Research Intelligence | [Watch demonstration](03-research-brief-generator/README.md#demonstration) | [One-page market brief (PDF)](03-research-brief-generator/docs/market-brief.pdf) · [Markdown brief](03-research-brief-generator/docs/market-brief.md) |
+| Workflow Intelligence | [Watch demonstration](04-workflow-automation/README.md#demonstration) | [Status report (PDF)](04-workflow-automation/docs/operations-report.pdf) · [Exception workbook](04-workflow-automation/docs/operations-report.xlsx) · [Status note](04-workflow-automation/docs/operations-report.md) |
 
 The videos are continuous screen recordings with English captions. They demonstrate actual application workflows and recorded results.
 
