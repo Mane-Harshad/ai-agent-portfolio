@@ -77,6 +77,8 @@ Run local tests with `python -m unittest discover -s tests -v`. View saved evalu
 
 ## Demonstration
 
+https://github.com/user-attachments/assets/ea469fb0-5c06-4432-b533-c83f4f8d5403
+
 [Watch the product demonstration](demo/review-intelligence-demo.mp4) — a two-minute captioned walkthrough showcasing review analytics, evidence-linked insights, response generation and human-in-the-loop approval.
 
 The demonstration uses recorded live analysis results and a fresh AI-generated response. Editing, approval and export are demonstrated in an isolated database copy.
