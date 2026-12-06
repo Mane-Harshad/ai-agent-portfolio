@@ -1,0 +1,33 @@
+test_indirect_commitments (test_draft_refinements.DraftRefinements.test_indirect_commitments) ... ok
+test_neutral_acknowledgement (test_draft_refinements.DraftRefinements.test_neutral_acknowledgement) ... ok
+test_legacy_copy_blocks_and_persists (test_legacy_approvals.LegacyApprovalChecks.test_legacy_copy_blocks_and_persists) ... ok
+test_legacy_export_excludes_invalid (test_legacy_approvals.LegacyApprovalChecks.test_legacy_export_excludes_invalid) ... ok
+test_legacy_stale_approval_rejected (test_legacy_approvals.LegacyApprovalChecks.test_legacy_stale_approval_rejected) ... ok
+test_legacy_state_revokes_invalid_approval (test_legacy_approvals.LegacyApprovalChecks.test_legacy_state_revokes_invalid_approval) ... ok
+test_analysis (test_product.Product.test_analysis) ... ok
+test_drafts_pending (test_product.Product.test_drafts_pending) ... ok
+test_edit_invalidates (test_product.Product.test_edit_invalidates) ... ok
+test_export_only_approved (test_product.Product.test_export_only_approved) ... ok
+test_history (test_product.Product.test_history) ... ok
+test_import_reset (test_product.Product.test_import_reset) ... ok
+test_insights (test_product.Product.test_insights) ... ok
+test_invalid_import (test_product.Product.test_invalid_import) ... ok
+test_no_public_evaluation (test_product.Product.test_no_public_evaluation) ... ok
+test_privacy_gate (test_product.Product.test_privacy_gate) ... ok
+test_regenerate_invalidates (test_product.Product.test_regenerate_invalidates) ... ok
+test_reject (test_product.Product.test_reject) ... ok
+test_revision_conflict (test_product.Product.test_revision_conflict) ... ok
+test_state (test_product.Product.test_state) ... ok
+test_aggregate_distinct (test_product.Validation.test_aggregate_distinct) ... ok
+test_bad_evidence (test_product.Validation.test_bad_evidence) ... ok
+test_duplicate (test_product.Validation.test_duplicate) ... ok
+test_metrics (test_product.Validation.test_metrics) ... ok
+test_privacy (test_product.Validation.test_privacy) ... ok
+test_promise (test_product.Validation.test_promise) ... ok
+test_rating (test_product.Validation.test_rating) ... ok
+test_unknown_id (test_product.Validation.test_unknown_id) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.392s
+
+OK

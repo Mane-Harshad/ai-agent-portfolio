@@ -1,0 +1,100 @@
+{
+  "dataset_fingerprint": "633e36cc980c2c5493bccba1a0c577c736cec84f070483282b711f7972ff4315",
+  "model": "gemini-3.5-flash-lite",
+  "reference_provenance": "Separate AI-assisted annotation; not independent human ground truth. See individual reference records.",
+  "selected_reviews": 30,
+  "references_completed": 30,
+  "modes": {
+    "basic": {
+      "total": 30,
+      "completed": 27,
+      "pending_or_errors": 3,
+      "sentiment_accuracy_completed": 0.8889,
+      "sentiment_accuracy_all": 0.8,
+      "sentiment_macro_f1_completed": 0.8727,
+      "theme_precision_completed": 0.9589,
+      "theme_recall_completed": 0.8974,
+      "theme_micro_f1_completed": 0.9271,
+      "exact_theme_match_completed": 0.7037,
+      "valid_evidence_excerpts": 81,
+      "confusion": {
+        "positive": {
+          "positive": 4,
+          "mixed": 0,
+          "neutral": 0,
+          "negative": 0
+        },
+        "mixed": {
+          "positive": 2,
+          "mixed": 15,
+          "neutral": 0,
+          "negative": 1
+        },
+        "neutral": {
+          "positive": 0,
+          "mixed": 0,
+          "neutral": 0,
+          "negative": 0
+        },
+        "negative": {
+          "positive": 0,
+          "mixed": 0,
+          "neutral": 0,
+          "negative": 5
+        }
+      },
+      "selected_total": 30,
+      "missing_reference": 0
+    },
+    "engineered": {
+      "total": 30,
+      "completed": 30,
+      "pending_or_errors": 0,
+      "sentiment_accuracy_completed": 0.9333,
+      "sentiment_accuracy_all": 0.9333,
+      "sentiment_macro_f1_completed": 0.9398,
+      "theme_precision_completed": 0.8941,
+      "theme_recall_completed": 0.8837,
+      "theme_micro_f1_completed": 0.8889,
+      "exact_theme_match_completed": 0.5667,
+      "valid_evidence_excerpts": 97,
+      "confusion": {
+        "positive": {
+          "positive": 4,
+          "mixed": 0,
+          "neutral": 0,
+          "negative": 0
+        },
+        "mixed": {
+          "positive": 0,
+          "mixed": 17,
+          "neutral": 0,
+          "negative": 1
+        },
+        "neutral": {
+          "positive": 0,
+          "mixed": 0,
+          "neutral": 0,
+          "negative": 0
+        },
+        "negative": {
+          "positive": 0,
+          "mixed": 1,
+          "neutral": 0,
+          "negative": 7
+        }
+      },
+      "selected_total": 30,
+      "missing_reference": 0
+    }
+  },
+  "product": {
+    "reviews": 100,
+    "analyzed": 100,
+    "drafted": 100,
+    "approved": 10,
+    "sample_drafts": 30,
+    "sample_draft_guard_passes": 30,
+    "manual_quality_review": "pending"
+  }
+}

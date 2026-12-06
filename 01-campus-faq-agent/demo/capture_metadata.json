@@ -1,0 +1,10 @@
+{
+  "capture": "continuous Playwright browser recording of local RAG application",
+  "chat": "fresh requests to configured Gemini provider; no replay",
+  "evaluation": "saved evaluation results, not rerun",
+  "raw_duration_seconds": 119.2,
+  "output_duration_seconds": 120.0,
+  "output_resolution": "1920x1080",
+  "output_fps": 30,
+  "note": "30 fps encoding from browser recording; uniform timing adjustment; no screenshot holds. Automated cursor and captions."
+}

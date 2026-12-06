@@ -1,0 +1,4535 @@
+{
+  "reviews": [
+    {
+      "id": "R001",
+      "review_text": "The blonde girl at reception was very kind This was when we checked in at 10 30pm on the 7th Except that nothing else Overpriced No good value for money",
+      "rating": 3.8,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "63998",
+      "review_date": "7/12/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "The blonde girl at reception was very kind"
+          },
+          {
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "Overpriced No good value for money"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your feedback. We are pleased to know our reception team provided a kind welcome during your late arrival. However, we regret that the overall value did not meet your expectations. Your comments regarding pricing are appreciated and will be reviewed.",
+      "status": "approved",
+      "revision": 4
+    },
+    {
+      "id": "R002",
+      "review_text": "Large room with great views Bath in bathroom Friendly staff Spa great value at 4 per person although a little run down Good location Noise from trains and building site next door",
+      "rating": 8.8,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64150",
+      "review_date": "5/31/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Large room with great views Bath in bathroom"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Friendly staff"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "positive",
+            "evidence": "Spa great value at 4 per person"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "although a little run down"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Good location"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Noise from trains and building site next door"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your feedback. We are delighted you enjoyed the spacious room, lovely views, friendly team, and the spa, as well as our convenient location. We do, however, apologize for the disturbance caused by nearby construction and train noise. Your comments are greatly appreciated and help us continue improving the guest experience.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R003",
+      "review_text": "The view from my hotel suite The suite on the 11th floor is beautiful as you walk through the door there is a staircase leading up to the room The view from the hotel suite is overlooking Canary Wharf I didnt dislike a thing",
+      "rating": 10.0,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64163",
+      "review_date": "5/26/2017",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "The view from my hotel suite The suite on the 11th floor is beautiful"
+          }
+        ]
+      },
+      "draft": "Thank you for your wonderful review! We are thrilled that you enjoyed the stunning split-level layout of your 11th-floor suite and the beautiful views overlooking Canary Wharf. It is fantastic to know that everything met your expectations, and we look forward to welcoming you back for another great stay in the future.",
+      "status": "approved",
+      "revision": 2
+    },
+    {
+      "id": "R004",
+      "review_text": "The bed was really uncomfortable it was like sleeping on a rock reception was impressive but the rooms were shabby and in need of updating the decor was very tired The bed was so uncomfy",
+      "rating": 7.1,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64190",
+      "review_date": "5/16/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "The bed was really uncomfortable it was like sleeping on a rock"
+          },
+          {
+            "theme": "Booking & check-in",
+            "sentiment": "positive",
+            "evidence": "reception was impressive"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "the rooms were shabby and in need of updating the decor was very tired"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your feedback with us. While we are glad you found the reception area impressive, we are sorry to hear that the bed comfort and room decor did not meet your expectations. Your comments regarding the tired condition of the room are appreciated and will be shared with the relevant teams for review.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R005",
+      "review_text": "The bath were very large and the bar area and sitting were nice We had a smoking room but even for me it smelled of years of guests smoking was pretty disgusting no smoking from now on",
+      "rating": 8.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64206",
+      "review_date": "5/12/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "The bath were very large"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "positive",
+            "evidence": "bar area and sitting were nice"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "it smelled of years of guests smoking was pretty disgusting"
+          }
+        ]
+      },
+      "draft": "Thank you for your review. We are glad you enjoyed the large bath and appreciated the nice sitting and bar areas. However, we sincerely apologize for the unpleasant odor in the smoking room. We understand how off-putting that can be, and we appreciate you bringing this matter to our attention.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R006",
+      "review_text": "our room was amazing Nice size and I loved the spa bath I enjoyed our stay the decor is very dated and it lacks TLC The reception staff were all very nice but I found the catering staff during breakfast to be less happier in their jobs not helpful or nice the breakfast was yuk boiled egg was grey so maybe they can invest in better chefs cooks",
+      "rating": 6.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64208",
+      "review_date": "5/12/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Nice size and I loved the spa bath"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "the decor is very dated and it lacks TLC"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "The reception staff were all very nice"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "I found the catering staff during breakfast to be less happier in their jobs not helpful or nice"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "the breakfast was yuk boiled egg was grey"
+          }
+        ]
+      },
+      "draft": "Thank you for your feedback. We are glad you enjoyed the spacious room, spa bath, and friendly reception service, but we are sorry to hear about your disappointments with the breakfast catering and room decor. We take your comments regarding the food quality and staff demeanor seriously and will review them internally.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R007",
+      "review_text": "The hotel was luxurious and in an impressive location very close to both the train and tube stations Bed was perfect view good The hotel was very classically decorated lobby and entrance impressive however the room could be updated slighty to make it more user friendly",
+      "rating": 7.9,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64302",
+      "review_date": "4/15/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "very close to both the train and tube stations"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Bed was perfect view good"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "the room could be updated slighty to make it more user friendly"
+          },
+          {
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "The hotel was luxurious"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "positive",
+            "evidence": "lobby and entrance impressive"
+          }
+        ]
+      },
+      "draft": "Thank you for your wonderful review! We are delighted that you enjoyed our impressive location near the transit stations, the luxurious lobby, and your comfortable bed and view. We also appreciate your constructive feedback regarding room updates and will keep it in mind as we continually work to improve our guest experience.",
+      "status": "approved",
+      "revision": 2
+    },
+    {
+      "id": "R008",
+      "review_text": "Positioning of hotel to where I needed to be The sound of the DLR at night and first thing in the am I sleep light so didn t get much sleep on nighy 1 I asked to be moved to a quieter part for the 2nd night which was better Bed was uncomfortable",
+      "rating": 6.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64324",
+      "review_date": "4/10/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Positioning of hotel to where I needed to be"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "The sound of the DLR at night and first thing in the am I sleep light so didn t get much sleep on nighy 1"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "I asked to be moved to a quieter part for the 2nd night which was better"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Bed was uncomfortable"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your experience. We are glad the team could move you to a quieter area for your second night, but we apologize for the disturbance caused by the nearby transit noise and the uncomfortable bed. We understand how important a good night's rest is and appreciate your valuable feedback.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R009",
+      "review_text": "The level of cleanliness is good meaning you can walk barefoot in the room and you want end up with a sticky feet or feet full of dust and similar The beds are old and not that confy There is no option to open a window No free internet only 20min No mini bar in a room The aircon is dirty and you dont want to turn it on",
+      "rating": 5.4,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64411",
+      "review_date": "3/14/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "The level of cleanliness is good meaning you can walk barefoot in the room"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "The beds are old and not that confy"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "There is no option to open a window"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "No free internet only 20min"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "No mini bar in a room"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "The aircon is dirty and you dont want to turn it on"
+          }
+        ]
+      },
+      "draft": "Thank you for your feedback. We are pleased to hear that you appreciated the high level of cleanliness in your room. However, we are sorry to learn about your concerns regarding the bed comfort, air conditioning, lack of windows, and other amenities. Your comments are very important to us and will be shared with the team.",
+      "status": "approved",
+      "revision": 2
+    },
+    {
+      "id": "R010",
+      "review_text": "The professional way in which the staff dealt with my discrepcy regarding the room and the quietness of the hotel Couldn t open windows no fresh air",
+      "rating": 8.8,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64497",
+      "review_date": "2/16/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "The professional way in which the staff dealt with my discrepcy regarding the room"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "the quietness of the hotel"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Couldn t open windows no fresh air"
+          }
+        ]
+      },
+      "draft": "Thank you for your positive review. We are glad to hear that our professional team handled your room discrepancy efficiently and that you enjoyed the overall quietness of the property. We also note your feedback regarding the windows and appreciate you sharing your experience with us.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R011",
+      "review_text": "The price was reasonable stuff was lovely The furniture is very old and Te bed was not so comfortable rusty in the bathroom I had staff walk into my room when I was there and another staff knock as they wanted to clear the room at 9am before I checked out It was a nuisance They should know who has checked out instead of knocking doors and opening doors",
+      "rating": 7.1,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64527",
+      "review_date": "1/30/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Price & value",
+            "sentiment": "positive",
+            "evidence": "The price was reasonable"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "stuff was lovely"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "The furniture is very old and Te bed was not so comfortable"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "rusty in the bathroom"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "I had staff walk into my room when I was there and another staff knock as they wanted to clear the room at 9am before I checked out"
+          }
+        ]
+      },
+      "draft": "Thank you for your review. We are glad you found the pricing reasonable and appreciated the lovely staff, but we sincerely apologize for the disturbances caused by early morning knock-ins and staff entering your room. We also note your comments regarding the older furniture, bed comfort, and bathroom condition.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R012",
+      "review_text": "Everything was wonderful nothing seemed to much trouble for the staff who were working in the hotel Our check in lady was a real credit to the hotel so helpful and always had a smile on her face",
+      "rating": 10.0,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64542",
+      "review_date": "1/23/2017",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "nothing seemed to much trouble for the staff who were working in the hotel"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Our check in lady was a real credit to the hotel so helpful and always had a smile on her face"
+          }
+        ]
+      },
+      "draft": "Thank you for your fantastic review! We are delighted that everything was wonderful during your stay and that our team members were so accommodating. A special thank you for highlighting the exceptional service provided by our check-in staff member, who will be thrilled to hear your kind words.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R013",
+      "review_text": "Room was dirty panell in the bathroom to cover spills wasn t there so all water fell on the door which becomes slippery was a hazard as had my 7 daughter",
+      "rating": 3.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64603",
+      "review_date": "1/2/2017",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "Room was dirty"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "panell in the bathroom to cover spills wasn t there so all water fell on the door which becomes slippery was a hazard"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your experience. We are very sorry to hear about the cleanliness concerns and the missing bathroom panel, which created a safety hazard for your family. We take this feedback seriously and will share it with our housekeeping and maintenance teams to ensure prompt attention.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R014",
+      "review_text": "The location was fine take the boat into the centre The heather did not work the tv didn t work and the bath bubbles did nt work and therefore I would expect something in return",
+      "rating": 6.7,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64611",
+      "review_date": "12/31/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "The location was fine take the boat into the centre"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "The heather did not work the tv didn t work and the bath bubbles did nt work"
+          }
+        ]
+      },
+      "draft": "Thank you for your review and for noting the convenient boat access to the centre. We sincerely apologize for the issues you experienced with the heating, television, and bath amenities during your stay. Your comments have been shared with our team for review.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R015",
+      "review_text": "The room was clean Housekeepers did a great job every day during our stay Friendly staff Furniture in the room would ve needed some updating Edges of the fitted carpet started to come off the floor The construction site outside of the hotel was making a lot of unpleasant noise",
+      "rating": 6.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64671",
+      "review_date": "12/4/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "The room was clean Housekeepers did a great job every day during our stay"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Friendly staff"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Furniture in the room would ve needed some updating"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "Edges of the fitted carpet started to come off the floor"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "negative",
+            "evidence": "The construction site outside of the hotel was making a lot of unpleasant noise"
+          }
+        ]
+      },
+      "draft": "Thank you for highlighting our friendly staff and the hard work of our housekeeping team. We sincerely apologize for the outside construction noise, worn carpet, and outdated furniture you experienced. Your feedback is very valuable to us, and we hope to welcome you back for a much more restful stay in the future.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R016",
+      "review_text": "The room was very comfortable and the 24h service at the reception was really effective The wifi is provided only for 20 minutes a day unless you pay a fee for an extension",
+      "rating": 7.1,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64703",
+      "review_date": "11/20/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "The room was very comfortable"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "24h service at the reception was really effective"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "The wifi is provided only for 20 minutes a day unless you pay a fee for an extension"
+          }
+        ]
+      },
+      "draft": "Thank you for your review. We are glad to hear that you found your room comfortable and appreciated our efficient 24-hour reception service. However, we regret any inconvenience caused by our internet access policy. We appreciate your feedback and hope to provide an even better experience during your next visit.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R017",
+      "review_text": "Comfy bed the design of the hotel location was good Not Soundproof rooms heard alot of things i did not want too The remote control didn t work",
+      "rating": 7.5,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64718",
+      "review_date": "11/14/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Comfy bed"
+          },
+          {
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "the design of the hotel"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "location was good"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Not Soundproof rooms heard alot of things i did not want too"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "The remote control didn t work"
+          }
+        ]
+      },
+      "draft": "Thank you for staying with us and for sharing your thoughts. We are pleased you enjoyed our great location, design, and comfortable bed. Please accept our apologies for the issues with the television remote and the lack of soundproofing in the rooms. We appreciate your comments and hope to host you again.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R018",
+      "review_text": "Good location if you have meetings in Canary wharf free wifi in the lobby Very noisy due to construction site and train cleaning servis terrible old rooms need to be reconstructed serving same boring breakfast everyday wifi paid in the room",
+      "rating": 4.6,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64726",
+      "review_date": "11/12/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Good location if you have meetings in Canary wharf"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "positive",
+            "evidence": "free wifi in the lobby"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Very noisy due to construction site and train"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "cleaning servis terrible"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "old rooms need to be reconstructed"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "serving same boring breakfast everyday"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "wifi paid in the room"
+          }
+        ]
+      },
+      "draft": "Thank you for your feedback. While we are glad our location was convenient for your meetings, we are truly sorry to hear about your disappointments. We apologize for the construction noise, housekeeping shortcomings, outdated room conditions, repetitive breakfast options, and internet fees. Your comments are appreciated and help us strive to improve.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R019",
+      "review_text": "Impolite staff they offered no apologies or reassurance when they told us that the 5 rooms we reserved with booking had not actually been booked It took around an hour until they could rectify the mistakes Two of us had to change our rooms because of noisy fans and cold rooms",
+      "rating": 4.6,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64753",
+      "review_date": "11/3/2016",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "Impolite staff they offered no apologies or reassurance"
+          },
+          {
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "the 5 rooms we reserved with booking had not actually been booked"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Two of us had to change our rooms because of noisy fans and cold rooms"
+          }
+        ]
+      },
+      "draft": "We are deeply sorry for the frustrating check-in experience and the unacceptable customer service you encountered upon arrival. Having reservation issues and needing to change rooms due to discomfort is certainly not the standard we aim to provide. We sincerely apologize for the inconvenience and stress this caused during your stay.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R020",
+      "review_text": "The hotel was great Service was perfect Upgraded on arrival Would recommend to anyone Cost of upgrade should have been free In room dining menu needs more variety from the restaurants in the hotel",
+      "rating": 9.6,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64789",
+      "review_date": "10/17/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "The hotel was great"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Service was perfect"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Upgraded on arrival"
+          },
+          {
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "Cost of upgrade should have been free"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "In room dining menu needs more variety from the restaurants in the hotel"
+          }
+        ]
+      },
+      "draft": "Thank you for the wonderful rating and for recommending us. We are delighted you enjoyed our perfect service and the room upgrade upon arrival. We also note your constructive feedback regarding the upgrade cost and the in-room dining menu variety. We look forward to welcoming you back for another great stay.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R021",
+      "review_text": "Price was good value considering the room was clean and tidy The air conditioner could not be turned off and kept us awake all night We booked a double bed but was told one bed was not available until we made a fuss and then it was suddenly available",
+      "rating": 6.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64800",
+      "review_date": "10/12/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Price & value",
+            "sentiment": "positive",
+            "evidence": "Price was good value"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "room was clean and tidy"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "The air conditioner could not be turned off and kept us awake all night"
+          },
+          {
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "We booked a double bed but was told one bed was not available until we made a fuss"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your experience. We are pleased you found good value in our clean and tidy rooms, but we apologize for the stress regarding your bed arrangement at check-in. We are also sorry that the air conditioner disturbed your sleep and could not be turned off. We appreciate your helpful feedback.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R022",
+      "review_text": "The room was spacious and kept very clean The hotel itself wasn t too far from the tube station this made going back and forth to the centre of the city easier The staff were rude bordering on obnoxious I booked a double room on the website however they moved us to a twin room with no window and no air conditioning And to top it all off they had the audacity to charge you for Wifi",
+      "rating": 7.1,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64802",
+      "review_date": "10/12/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "The room was spacious"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "kept very clean"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "The hotel itself wasn t too far from the tube station"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "The staff were rude bordering on obnoxious"
+          },
+          {
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "I booked a double room on the website however they moved us to a twin room"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "with no window and no air conditioning"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "they had the audacity to charge you for Wifi"
+          }
+        ]
+      },
+      "draft": "Thank you for your feedback. We are glad you appreciated our convenient location near the tube station and the cleanliness of your spacious room. However, we sincerely apologize for the rude staff behavior, the unexpected room change, and the internet charges. Your comments regarding room features are taken seriously as we continually work to improve.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R023",
+      "review_text": "The only thing that is positive about Brittania s hotel is the location The Hotel needs to be completely refurbished It is really Old poor infrastructure the carpet is dirty in now days NO free wifi is unbelievable The cost is just ridiculous",
+      "rating": 2.5,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64876",
+      "review_date": "9/17/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "The only thing that is positive about Brittania s hotel is the location"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "The Hotel needs to be completely refurbished It is really Old poor infrastructure"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "the carpet is dirty in now days"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "NO free wifi is unbelievable"
+          },
+          {
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "The cost is just ridiculous"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your feedback. While we are glad our location suited your needs, we are truly sorry that your overall experience fell so short of expectations. We apologize for the outdated infrastructure, worn carpets, and internet policies. Your comments are very important to us, and we appreciate you bringing these matters to our attention.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R024",
+      "review_text": "i loved checkout knowing i was finally free off this hotel buffet breakfast was disgusting Scrambled eggs where like porridge Apple juice was not apple juice it tasted full off sugar and colouring Over all bad way to start the day Rooms had 3 steps in them It says they have wifi on there web page it dosent say you have to sit in the foyer for free wifi or pay 7 pound per device in your room",
+      "rating": 4.6,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "64986",
+      "review_date": "8/4/2016",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "buffet breakfast was disgusting Scrambled eggs where like porridge Apple juice was not apple juice it tasted full off sugar and colouring"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Rooms had 3 steps in them"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "It says they have wifi on there web page it dosent say you have to sit in the foyer for free wifi or pay 7 pound per device in your room"
+          }
+        ]
+      },
+      "draft": "Thank you for bringing these concerns to our attention. We are deeply sorry that your breakfast and overall stay were so disappointing, from the food quality to the room layout and internet policies. This is certainly not the experience we wish to provide, and we appreciate your candid feedback as we work on our guest experience.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R025",
+      "review_text": "We got upgraded so had the most amazing room with a stunning view the room was very clean and the bed very clean and comfortable I would definitely return highly recommended There wasn t any tooth paste",
+      "rating": 9.6,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65100",
+      "review_date": "6/21/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "We got upgraded"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "had the most amazing room with a stunning view the room was very clean and the bed very clean and comfortable"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "There wasn t any tooth paste"
+          }
+        ]
+      },
+      "draft": "Thank you for the wonderful review! We are thrilled you enjoyed the upgrade, stunning views, and immaculate comfort of your room. We also appreciate your note regarding the toothpaste, which helps us improve our guest amenities, and we look forward to welcoming you back soon.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R026",
+      "review_text": "Location is good breakfast too My second stay here but room was not as good as my first stay I might be back if the price is right I had a single room and the decor particularly in the bathroom was a bit tired looking Bed wasn t too comfortable either Mattress was ok but bed legs felt a bit loose",
+      "rating": 6.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65110",
+      "review_date": "6/17/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Location is good"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "positive",
+            "evidence": "breakfast too"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "room was not as good as my first stay"
+          },
+          {
+            "theme": "Price & value",
+            "sentiment": "neutral",
+            "evidence": "I might be back if the price is right"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "decor particularly in the bathroom was a bit tired looking"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Bed wasn t too comfortable either"
+          }
+        ]
+      },
+      "draft": "Thank you for returning to stay with us and sharing your feedback. We are glad you enjoyed the location and breakfast, but we are sorry to learn that your single room and the bathroom decor did not meet expectations. We also note your comments about the bed and will look into this.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R027",
+      "review_text": "Was able to check in earlier than 2pm our room was also upgraded without extra cost Staff were friendly and accomodating Excellent location to transport facilities Breakfast was a little disappointing it was fairly busy when we went down and the waiting staff were busy and although it was self service and our table was laid ready for use the coffee pot on the table was half empty and luke warm It was difficult to get anyone s attention to have it replaced and we didn t want to hang around",
+      "rating": 9.2,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65137",
+      "review_date": "6/7/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Booking & check-in",
+            "sentiment": "positive",
+            "evidence": "Was able to check in earlier than 2pm our room was also upgraded without extra cost"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Staff were friendly and accomodating"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Excellent location to transport facilities"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "Breakfast was a little disappointing"
+          }
+        ]
+      },
+      "draft": "Thank you for the wonderful feedback! We are glad you appreciated the early check-in, room upgrade, friendly staff, and convenient location. However, we apologize for the disappointing breakfast coffee experience during the busy morning rush and the difficulty in catching staff attention.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R028",
+      "review_text": "Great location for the O2 Air conditioning did not work just made a noise and it was incredibly hot The outside windows were filthy and underground car park expensive",
+      "rating": 5.4,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65240",
+      "review_date": "5/3/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Great location for the O2"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Air conditioning did not work just made a noise and it was incredibly hot"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "The outside windows were filthy"
+          },
+          {
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "underground car park expensive"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your feedback with us. While we are pleased you appreciated the great location, we are very sorry to hear about the uncomfortable room temperature caused by the air conditioning issue, as well as the window cleanliness and parking costs. Your comments have been noted for review.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R029",
+      "review_text": "Large rooms comfortable beds location excellent bar staff excellent and reasonable pricing of drinks easy walking access from Heron Quays and Canary Wharf stations so ideal for 02 Breakfast not up to standard of rest of hotel disappointing",
+      "rating": 7.9,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65274",
+      "review_date": "4/26/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Large rooms comfortable beds"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "location excellent"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "bar staff excellent"
+          },
+          {
+            "theme": "Price & value",
+            "sentiment": "positive",
+            "evidence": "reasonable pricing of drinks"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "Breakfast not up to standard of rest of hotel disappointing"
+          }
+        ]
+      },
+      "draft": "Thank you for your review. We are delighted you enjoyed the spacious rooms, comfortable beds, excellent bar service, reasonable drink prices, and convenient location. However, we regret that the breakfast did not meet the high standards set by the rest of your experience, and we appreciate your feedback.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R030",
+      "review_text": "Very close to Canary Wharf one stop from the O2 quiet area polite staff large and comfortable rooms The room was too warm for us and impossible to cool down averaged around 23 25 degrees",
+      "rating": 8.8,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65299",
+      "review_date": "4/10/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Very close to Canary Wharf one stop from the O2 quiet area"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "polite staff"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "large and comfortable rooms"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "The room was too warm for us and impossible to cool down"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your feedback. We are glad you appreciated our polite staff, quiet location near Canary Wharf, and the comfortable room size. However, we apologize for the discomfort caused by the warm temperature in your room. We appreciate you bringing this to our attention.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R031",
+      "review_text": "Even the basic ammenaties were not available that you would be used to in regular hotel rooms this was more like a shoe string budget hotel at a expensive London price Ideally they should be charging 40 per night",
+      "rating": 4.6,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65305",
+      "review_date": "4/7/2016",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "Even the basic ammenaties were not available"
+          },
+          {
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "expensive London price"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your feedback. We are sorry to learn that your stay did not meet your expectations regarding amenities and perceived value. We value your comments as we continually evaluate our guest experience and pricing structure.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R032",
+      "review_text": "Spacious clean room Comfortable bed and crisp sheets Great view of CW Being picky here but the skirting boards could have done with a lick of paint that would have added to the perfect room",
+      "rating": 9.6,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65368",
+      "review_date": "3/14/2016",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "Spacious clean room"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Comfortable bed and crisp sheets"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Great view of CW"
+          }
+        ]
+      },
+      "draft": "Thank you for the wonderful review! We are delighted you enjoyed our spacious, clean rooms, comfortable bed, and the great view of Canary Wharf. We also note your constructive comment regarding the skirting boards for future improvements.",
+      "status": "approved",
+      "revision": 2
+    },
+    {
+      "id": "R033",
+      "review_text": "High quality room good sleep Serving breakfast so late when your location is in the centre of London s financial district is ridiculous Staff could be more friendly",
+      "rating": 7.9,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65544",
+      "review_date": "12/27/2015",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "High quality room good sleep"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "Serving breakfast so late when your location is in the centre of London s financial district is ridiculous"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "Staff could be more friendly"
+          }
+        ]
+      },
+      "draft": "Thank you for your review. We are pleased you enjoyed the high-quality room and a good night's sleep. However, we apologize for the breakfast timing and that the service friendliness did not meet your expectations. Your feedback is very important to us.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R034",
+      "review_text": "Location is perfect 5 minutes from Canary wharf tube The hotel is run down many unrepaired damages provisionally repaired carpet and the Italian restaurant is not recomendable The Indian restaurant is not bad but certainly not super",
+      "rating": 5.8,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65598",
+      "review_date": "12/3/2015",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Location is perfect 5 minutes from Canary wharf tube"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "The hotel is run down many unrepaired damages provisionally repaired carpet"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "the Italian restaurant is not recomendable"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "neutral",
+            "evidence": "The Indian restaurant is not bad but certainly not super"
+          }
+        ]
+      },
+      "draft": "Thank you for staying with us and for your feedback. We are glad you appreciated the convenient location near the tube station. At the same time, we sincerely apologize for the areas of the hotel showing wear and tear, as well as your disappointing dining experiences.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R035",
+      "review_text": "Everything perfect for me great staff superb breakfast and nice location The location is ideal for the O2 Arena 5 min walk to tube station and 2 min by tube from Canary Wharf to North Greenwich Area the hotel is situated in appeared safe to walk round at all hours 10 min walk aware there is a cheap Tesco Express and Subway sandwich bar Hotel easy to find exit tube station turn left walk through big glass building cross foot bridge and youll see it to your right No bad experiences all good",
+      "rating": 9.6,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65686",
+      "review_date": "11/7/2015",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "great staff"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "positive",
+            "evidence": "superb breakfast"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "nice location"
+          }
+        ]
+      },
+      "draft": "Thank you for such a fantastic review! We are thrilled to hear that everything was perfect during your stay, from our great staff and superb breakfast to our convenient location near the O2 Arena and Canary Wharf. We look forward to welcoming you back!",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R036",
+      "review_text": "I liked my parcel I order got taken to my room when I requested for the fan it was In my room when I got back The hot room gave me a very sore throat not happy about that didn t tell me I had to pay for the whole of my 5 day stay on arrival and was locked out my room untill I paid with no warning after I finished a hard days work No wifi connection which was free",
+      "rating": 6.7,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65698",
+      "review_date": "11/4/2015",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "I liked my parcel I order got taken to my room when I requested for the fan it was In my room when I got back"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "The hot room gave me a very sore throat not happy about that"
+          },
+          {
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "didn t tell me I had to pay for the whole of my 5 day stay on arrival and was locked out my room untill I paid with no warning after I finished a hard days work"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "No wifi connection which was free"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your feedback. While we are glad our team assisted with your parcel and room fan, we are deeply sorry for the issues you experienced with the room temperature, payment communication, and Wi-Fi connection. We take these concerns very seriously.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R037",
+      "review_text": "My 2nd visit to this hotel room clean and tidy everything we needed staff friendly when checked in location fantastic one stop on tube to the O2 where we were visiting also lots of bars restaurants close by I would stay there again",
+      "rating": 8.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65711",
+      "review_date": "11/1/2015",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "room clean and tidy"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "staff friendly when checked in"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "location fantastic"
+          }
+        ]
+      },
+      "draft": "Thank you for choosing us for your second visit! We are delighted to hear you found the room clean and tidy, appreciated our friendly staff, and enjoyed our fantastic location near the O2 and local bars. We look forward to your next stay.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R038",
+      "review_text": "Good sized room received complimentary upgrade Tired old and dark decor Lobby was filled with gaudy bronze statues and tired carpet Given the area the hotel is located Canary Wharf it doesn t echo its surroundings When the modern Novotel opens across the road they will need to modernise the rooms here quickly Additionally I left my luggage with concierge after I checked out and upon returning they had been mixed up with other guests Luckily everything was located in the end however this suggests a lack of organisation and commitment to great service Finally before we left the hotel there was an incident in the lobby area where water poured through the ceiling alongside light fittings Other guests notified the staff of this however the staff were not at all concerned or fazed by the imminent safety risks posed by water and electricity mixing The area was half heartedly cordoned off buckets placed to catch the water in the wrong spots and then everyone went back to work No sense of urgency or surprise regarding this Maintainence issue",
+      "rating": 7.1,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65733",
+      "review_date": "10/28/2015",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Good sized room received complimentary upgrade"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Tired old and dark decor"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "this suggests a lack of organisation and commitment to great service"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "water poured through the ceiling alongside light fittings"
+          }
+        ]
+      },
+      "draft": "Thank you for your detailed review. We are glad you enjoyed the room upgrade and location, but we sincerely apologize for the decor, the luggage mix-up with concierge, and your experience regarding the maintenance incident in the lobby. Your safety and service concerns are taken very seriously.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R039",
+      "review_text": "The balcony and the room itself was actually OK but not worth the full price rate 400GBP full price and we got it for 120 this can t be true The whole experience seemed like it should be a 90 a night type of place The GYM Pool needs to close down Seriously it s in a bad way Horrible to be in Staff were very rude and didn t seem to enjoy being there Breakfast was I hate to say dreadful it was honestly like something out of Ramsay s kitchen nightmares Chips were on the buffet at breakfast Booking com said this room was valued at It was a shocker I m afraid Britannia",
+      "rating": 3.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65761",
+      "review_date": "10/21/2015",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "not worth the full price rate"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "The GYM Pool needs to close down Seriously it s in a bad way"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "Staff were very rude and didn t seem to enjoy being there"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "Breakfast was I hate to say dreadful"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your candid feedback. We are deeply sorry that your experience with our pricing, gym and pool facilities, staff service, and breakfast did not meet your expectations. We take these serious concerns into account as we review our guest experience.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R040",
+      "review_text": "Comfort of room and cleanliness Asked to change room as my husband had hurt his leg this was dealt with quickly and with the minimum of fuss although all staff were busy",
+      "rating": 8.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65766",
+      "review_date": "10/19/2015",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Comfort of room and cleanliness"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "this was dealt with quickly and with the minimum of fuss"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your feedback. We are glad to hear that you appreciated the cleanliness and comfort of your room, and that our team could assist you quickly with your room change. We look forward to welcoming you back again soon.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R041",
+      "review_text": "Location to my place of work The room was very basic for the amount paid 300 per night It was very noisy the window of my room would not shut so all I heard until the early hours of the morning and then again at about 5 a m was the DLT Trains The room was also very warm the air con didn t work Finally the mattress on the bed was so thin I might as well have slept on the floor How they can justify 300 per night beggars belief",
+      "rating": 5.0,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65769",
+      "review_date": "10/19/2015",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Location to my place of work"
+          },
+          {
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "The room was very basic for the amount paid 300 per night"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "It was very noisy the window of my room would not shut"
+          }
+        ]
+      },
+      "draft": "Thank you for staying with us and sharing your experience. We are sorry to hear about the issues you encountered with the room temperature, noise, and comfort. Your feedback regarding the pricing and room condition is very valuable and has been shared with the team.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R042",
+      "review_text": "Good location if in canary wharf Entire hotel needs a facelift very dated Service was not consistent Guests had to pay to use gym facilities Not sure why this has 4 stars",
+      "rating": 5.0,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65775",
+      "review_date": "10/18/2015",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Good location if in canary wharf"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Entire hotel needs a facelift very dated"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "Service was not consistent"
+          },
+          {
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "Guests had to pay to use gym facilities"
+          }
+        ]
+      },
+      "draft": "Thank you for your feedback. We are pleased you appreciated the location, but we are sorry to hear that the decor, amenities, and consistency of service did not meet your expectations. Your comments are appreciated and help us improve our guest experience.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R043",
+      "review_text": "Even after we checked out we were allowed to leave our case while we attended to our business and use the health club facilities later in the day for the same rate as residents",
+      "rating": 10.0,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65798",
+      "review_date": "10/11/2015",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Even after we checked out we were allowed to leave our case while we attended to our business"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "positive",
+            "evidence": "use the health club facilities later in the day for the same rate as residents"
+          }
+        ]
+      },
+      "draft": "Thank you for your wonderful review! We are delighted that you found our luggage storage and health club access convenient after check-out. It is great to know you had a positive experience, and we hope to welcome you back soon.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R044",
+      "review_text": "Room service was good a little expensive but most stuff was 24hrs so not bad I d booked a room for 2 people my fellow traveller wasn t with me due to health reasons but I hadn t informed the hotel of this however once I d checked in I d found my room was actually a single bed in a tiny room which was swelteringly hot After an uncomfortable nights sleep I went down to breakfast after upgrading to include breakfast for a whopping 15 I was greeted by the most disgusting breakfast buffet I d seen It was grubby the meat was swimming in fat all of the food was tepid I could only bring myself to have a piece of toast The original victorian fixtures and amazing wooden panelling in the foyer do not make up for the appalling stay I had",
+      "rating": 4.6,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65836",
+      "review_date": "9/27/2015",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Food & beverages",
+            "sentiment": "positive",
+            "evidence": "Room service was good a little expensive"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "my room was actually a single bed in a tiny room which was swelteringly hot"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "most disgusting breakfast buffet I d seen"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your detailed feedback. We are truly sorry to hear that your room size, temperature, and the breakfast buffet did not meet your expectations. While we are glad the room service team was helpful, your other concerns have been noted for review.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R045",
+      "review_text": "good size room that has everything you need we had a good deal on the room and then booked a breakfast when we arrived for 10 great will use again",
+      "rating": 9.2,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65846",
+      "review_date": "9/23/2015",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "good size room that has everything you need"
+          },
+          {
+            "theme": "Price & value",
+            "sentiment": "positive",
+            "evidence": "we had a good deal on the room"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "positive",
+            "evidence": "booked a breakfast when we arrived for 10 great"
+          }
+        ]
+      },
+      "draft": "Thank you for the fantastic review! We are thrilled to hear you enjoyed the room size, found good value in your stay, and liked the breakfast. We look forward to hosting you again on your next visit.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R046",
+      "review_text": "We were lucky to have a jucazzi in our room and great views from our balcony Would go back again to stay at hotel No free wifi having to buy vouchers to use internet is not great Wifi should be part of a package now staying with hotels",
+      "rating": 8.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65875",
+      "review_date": "9/15/2015",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "jucazzi in our room"
+          },
+          {
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "great views from our balcony"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "No free wifi having to buy vouchers to use internet is not great"
+          }
+        ]
+      },
+      "draft": "Thank you for your feedback. We are delighted that you enjoyed the jacuzzi and the views from your balcony. However, we note your comments regarding internet access and appreciate your perspective on connectivity. We hope to welcome you back in the future.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R047",
+      "review_text": "Nice atmosphere in the bar area and close to tube train links No space in the car park Shower not very good difficult to get temperature right Bath towels not very big",
+      "rating": 6.7,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65877",
+      "review_date": "9/15/2015",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Food & beverages",
+            "sentiment": "positive",
+            "evidence": "Nice atmosphere in the bar area"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "close to tube train links"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "No space in the car park"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "Shower not very good difficult to get temperature right"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Bath towels not very big"
+          }
+        ]
+      },
+      "draft": "Thank you for your review. We are glad you enjoyed the bar atmosphere and convenient tube links. We also appreciate your feedback regarding the parking, shower controls, and towel sizes, and will share these points with our team for improvement.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R048",
+      "review_text": "Checking out Booked a double got a twin no doubles left Disgustingly dirty smokey dated rooms Extremely uncomfortable bed Whole hotel stank of cigarette smoke Terrifying lifts Unfriendly unsympathetic staff Vile experience Wouldn t return if they paid me",
+      "rating": 3.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65977",
+      "review_date": "8/10/2015",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "Booked a double got a twin no doubles left"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "Disgustingly dirty smokey dated rooms"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Extremely uncomfortable bed"
+          },
+          {
+            "theme": "Other",
+            "sentiment": "negative",
+            "evidence": "Whole hotel stank of cigarette smoke"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "Terrifying lifts"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "Unfriendly unsympathetic staff"
+          }
+        ]
+      },
+      "draft": "Thank you for bringing your experience to our attention. We are deeply sorry to hear about the issues you faced with room cleanliness, odors, bedding, and staff interactions. This falls well short of our standards, and your feedback is being taken very seriously.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R049",
+      "review_text": "Good efficient service Excellent Indian restaurant in hotel Clean rooms Comfortable beds Excellent breakfast On this occasion I was give a room without a window which i did not like at all as it was very claustrophobic Previously I have had rooms with windows which were excellent It would be nice if all the external windows of the hotel could be cleaned more regularly",
+      "rating": 9.2,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65978",
+      "review_date": "8/10/2015",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Good efficient service"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "positive",
+            "evidence": "Excellent Indian restaurant in hotel"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "Clean rooms"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Comfortable beds"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "positive",
+            "evidence": "Excellent breakfast"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "room without a window which i did not like at all"
+          }
+        ]
+      },
+      "draft": "Thank you for your detailed review. We are glad you enjoyed our efficient service, the restaurant, clean rooms, and breakfast. However, we are sorry that the windowless room felt claustrophobic and that window cleaning is needed. We appreciate your helpful feedback.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R050",
+      "review_text": "The staff were friendly The hotel is very tired and in need of a lot of TLC In the buffet dining room sitting near the windows for the view is spoilt by the rusting shabby window frames",
+      "rating": 5.8,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "65993",
+      "review_date": "8/4/2015",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "The staff were friendly"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "The hotel is very tired and in need of a lot of TLC"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "rusting shabby window frames"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your feedback. We are glad to hear our staff made a positive impression during your stay. However, we sincerely apologize for the worn appearance of the property and the condition of the window frames in the dining area. Your comments have been noted for future improvements.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R051",
+      "review_text": "Extremely dated and ugly hotel needs a serious revamp",
+      "rating": 5.0,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66138",
+      "review_date": "6/24/2017",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Extremely dated and ugly hotel needs a serious revamp"
+          }
+        ]
+      },
+      "draft": "Thank you for your feedback. We truly appreciate you taking the time to share your thoughts with us. We are sorry to hear that the property's decor did not meet your expectations. Your comments regarding the need for updates are valued and will be shared with the team.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R052",
+      "review_text": "The room was spacious and the bathtub big Construction works outside but that s temporary A bit outdated decor",
+      "rating": 9.2,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66154",
+      "review_date": "6/18/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "The room was spacious and the bathtub big"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "negative",
+            "evidence": "Construction works outside"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "A bit outdated decor"
+          }
+        ]
+      },
+      "draft": "Thank you for your feedback. We are glad you enjoyed the spacious room and large bathtub. We appreciate your comments regarding the decor and understand that outside construction can be disruptive despite being temporary.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R053",
+      "review_text": "The entrance was great and nice and clean Room had stains on her walls window didn t open or have handle",
+      "rating": 4.6,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66157",
+      "review_date": "6/17/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "The entrance was great and nice and clean"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "Room had stains on her walls"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "window didn t open or have handle"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your review. We are pleased the entrance met your expectations, but we sincerely apologize for the stains on the walls and the issue with the window handle. Your comments have been noted.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R054",
+      "review_text": "Good location Room doors banged very loudly",
+      "rating": 7.5,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66178",
+      "review_date": "6/13/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Good location"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Room doors banged very loudly"
+          }
+        ]
+      },
+      "draft": "Thank you for staying with us. We are glad you appreciated our convenient location, but we apologize for the disturbance caused by doors banging loudly. We value your feedback on this matter.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R055",
+      "review_text": "The location was brilliant plenty of surrounding bars and restaurants near by The size of the room was fairly small",
+      "rating": 7.9,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66184",
+      "review_date": "6/12/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "The location was brilliant plenty of surrounding bars and restaurants near by"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "The size of the room was fairly small"
+          }
+        ]
+      },
+      "draft": "Thank you for your review. We are delighted you enjoyed our brilliant location near local bars and restaurants, though we acknowledge your note regarding the size of the room.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R056",
+      "review_text": "Good selection Decor dated But comfortable",
+      "rating": 7.5,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66207",
+      "review_date": "6/6/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Food & beverages",
+            "sentiment": "positive",
+            "evidence": "Good selection"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Decor dated"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "comfortable"
+          }
+        ]
+      },
+      "draft": "Thank you for your feedback. We are glad you found the room comfortable, while noting your comments regarding the dated decor and appreciating your input on the selection.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R057",
+      "review_text": "Very good Specious room Good location Helpful staff",
+      "rating": 7.5,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66252",
+      "review_date": "5/28/2017",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Specious room"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Good location"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Helpful staff"
+          }
+        ]
+      },
+      "draft": "Thank you for your wonderful review. We are very pleased that you enjoyed our good location and spacious room, and that our staff was helpful during your stay.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R058",
+      "review_text": "Friendly helpful and accommodating staff Brilliant facilities and a great location Nothing",
+      "rating": 9.2,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66275",
+      "review_date": "5/22/2017",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Friendly helpful and accommodating staff"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "positive",
+            "evidence": "Brilliant facilities"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "great location"
+          }
+        ]
+      },
+      "draft": "Thank you for your glowing review. We are thrilled to hear that our staff provided friendly and accommodating service, and that you enjoyed our brilliant facilities and location.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R059",
+      "review_text": "The room was spacous and the food in the restaurants was great just loved the chilling atmerphere throughout the hotel Nothing",
+      "rating": 9.6,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66276",
+      "review_date": "5/22/2017",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "The room was spacous"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "positive",
+            "evidence": "the food in the restaurants was great"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "positive",
+            "evidence": "chilling atmerphere throughout the hotel"
+          }
+        ]
+      },
+      "draft": "Thank you so much for your kind words. We are delighted you enjoyed the spacious room, the restaurant food, and the relaxing atmosphere throughout the property.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R060",
+      "review_text": "Closeness to Cannary Wharf shopping shops and underground Bed was uncomfortable decor is a little dated And internet access was not free",
+      "rating": 7.1,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66277",
+      "review_date": "5/22/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Closeness to Cannary Wharf shopping shops and underground"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Bed was uncomfortable"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "decor is a little dated"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "internet access was not free"
+          }
+        ]
+      },
+      "draft": "Thank you for your review. We are glad you appreciated our convenient location, but we acknowledge your feedback regarding the bed comfort, dated decor, and internet access policies.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R061",
+      "review_text": "Staff were nice The hotel was very dirty and had mice and no windows in the room we had",
+      "rating": 3.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66371",
+      "review_date": "5/3/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Staff were nice"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "very dirty"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "mice"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "no windows in the room we had"
+          }
+        ]
+      },
+      "draft": "Thank you for your feedback. While we are glad the staff were nice, we sincerely apologize for the cleanliness issues, the presence of mice, and the window situation you encountered during your stay.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R062",
+      "review_text": "Bathroom was really nice",
+      "rating": 9.2,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66406",
+      "review_date": "4/23/2017",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Bathroom was really nice"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your positive feedback about the bathroom. We are glad to know you found it really nice during your stay. We look forward to welcoming you back again soon.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R063",
+      "review_text": "ended up with a silly parking fine when I told the receptionist to take all payments in parking be careful if your going by car no clear signs",
+      "rating": 4.6,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66598",
+      "review_date": "3/10/2017",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "parking fine"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "told the receptionist to take all payments in parking"
+          },
+          {
+            "theme": "Other",
+            "sentiment": "negative",
+            "evidence": "no clear signs"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your experience regarding the parking situation and signs. We appreciate your feedback about communicating parking payments and will review how this information is shared to help future guests avoid similar issues.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R064",
+      "review_text": "Cold shower dirty cloth left in the shower and the cleaner woke us up at 7 45am",
+      "rating": 5.8,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66607",
+      "review_date": "3/6/2017",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Cold shower"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "dirty cloth left in the shower"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "the cleaner woke us up at 7 45am"
+          }
+        ]
+      },
+      "draft": "Thank you for bringing these matters to our attention. We sincerely apologize for the issues with the cold shower, the leftover item in the bathroom, and the early disruption by housekeeping. We value your feedback for improving our service.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R065",
+      "review_text": "Very slow service Noisy ventilation in room Poorly maintained lifts Poor customer service when made complaint about noisy fan",
+      "rating": 3.8,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66686",
+      "review_date": "2/16/2017",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "Very slow service"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Noisy ventilation in room"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "Poorly maintained lifts"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "Poor customer service when made complaint about noisy fan"
+          }
+        ]
+      },
+      "draft": "Thank you for your feedback. We are very sorry to hear about the slow service, noisy ventilation, poorly maintained lifts, and your disappointing interaction when making a complaint. Your comments are important to us and will be addressed appropriately.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R066",
+      "review_text": "friendly staff selection of TV programs and problems with WIFI",
+      "rating": 7.1,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66796",
+      "review_date": "1/16/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "friendly staff"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "positive",
+            "evidence": "selection of TV programs"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "problems with WIFI"
+          }
+        ]
+      },
+      "draft": "Thank you for staying with us. We are glad you appreciated the friendly staff and the TV selection, but we are sorry to hear about the problems with the WiFi. Your comments will be shared with the team.",
+      "status": "approved",
+      "revision": 2
+    },
+    {
+      "id": "R067",
+      "review_text": "We easily got an additional heater Electricity shut down the last day for a half day There was no a fridge in a room",
+      "rating": 7.1,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66830",
+      "review_date": "1/6/2017",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "We easily got an additional heater"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "Electricity shut down the last day for a half day"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "There was no a fridge in a room"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your experience. We are glad our team could assist with an additional heater promptly, but we apologize for the inconvenience caused by the electricity shutdown and the absence of a room fridge.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R068",
+      "review_text": "Location Rude staff so noisy",
+      "rating": 3.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66861",
+      "review_date": "12/30/2016",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "neutral",
+            "evidence": "Location"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "Rude staff"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "so noisy"
+          }
+        ]
+      },
+      "draft": "Thank you for your review. While we are glad you appreciated the location, we are very sorry to hear about the rude staff and the noise levels you experienced. This does not reflect the standard we strive to provide.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R069",
+      "review_text": "excellent living experience with affordable prices They updated the room for free wifi not so convient in room",
+      "rating": 9.6,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66964",
+      "review_date": "12/5/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "excellent living experience"
+          },
+          {
+            "theme": "Price & value",
+            "sentiment": "positive",
+            "evidence": "affordable prices"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "They updated the room for free"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "wifi not so convient in room"
+          }
+        ]
+      },
+      "draft": "Thank you for your wonderful feedback. We are delighted you had an excellent living experience with affordable prices and enjoyed the complimentary room upgrade. We also note your comment regarding the WiFi convenience.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R070",
+      "review_text": "Always stay at this hotel Fab location for me Yes it s a little dated but I think that adds to the charm The bath towels are very very small",
+      "rating": 7.9,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "66996",
+      "review_date": "11/22/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "Always stay at this hotel"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Fab location for me"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "a little dated but I think that adds to the charm"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "The bath towels are very very small"
+          }
+        ]
+      },
+      "draft": "Thank you for being a returning guest and for your kind words about our location and charming character. We also appreciate your feedback regarding the size of the bath towels and will take it into consideration.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R071",
+      "review_text": "The staff were excellent Nothing to report",
+      "rating": 9.6,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67019",
+      "review_date": "11/14/2016",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "The staff were excellent"
+          }
+        ]
+      },
+      "draft": "Thank you for your wonderful review. We are delighted to hear that you found our staff to be excellent. We truly appreciate your kind words and look forward to welcoming you back in the future.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R072",
+      "review_text": "It was across the road from our venue Very tired interior Noisy guests and overpriced room rate for a really tatty room",
+      "rating": 5.0,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67023",
+      "review_date": "11/14/2016",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "across the road from our venue"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Very tired interior"
+          },
+          {
+            "theme": "Other",
+            "sentiment": "negative",
+            "evidence": "Noisy guests"
+          },
+          {
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "overpriced room rate"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "really tatty room"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your feedback. We are glad our location was convenient for your event. However, we sincerely apologize for the noise disturbances, outdated interior, and your disappointment with the room condition and pricing.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R073",
+      "review_text": "I paid for wifi but they charge me from my account But not working",
+      "rating": 5.4,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67050",
+      "review_date": "11/8/2016",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "wifi"
+          },
+          {
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "charge me from my account But not working"
+          }
+        ]
+      },
+      "draft": "Thank you for bringing this to our attention. We are sorry to hear about the trouble you experienced with the Wi-Fi connection and the billing concern. We truly appreciate your patience as we look into this matter.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R074",
+      "review_text": "Location Lack of hot water in the bathroom at 10am Sunday morning Mess in the parking spots and not enough spaces to park",
+      "rating": 4.2,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67097",
+      "review_date": "10/27/2016",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "Lack of hot water in the bathroom at 10am Sunday morning"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "Mess in the parking spots and not enough spaces to park"
+          }
+        ]
+      },
+      "draft": "Thank you for your feedback. While we are pleased you appreciated the location, we sincerely apologize for the lack of hot water, parking availability issues, and the mess in the parking area during your stay.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R075",
+      "review_text": "Location Bar Long queue and check in process Parking charges 21 for 16 hour stay No control for Air Con in room Building works currently outside",
+      "rating": 6.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67174",
+      "review_date": "10/1/2016",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "Long queue and check in process"
+          },
+          {
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "Parking charges 21 for 16 hour stay"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "No control for Air Con in room"
+          },
+          {
+            "theme": "Other",
+            "sentiment": "negative",
+            "evidence": "Building works currently outside"
+          }
+        ]
+      },
+      "draft": "Thank you for reviewing your stay. We are glad you liked the location, but we apologize for the check-in delays, bar wait times, parking fees, building works, and air conditioning controls not meeting your expectations.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R076",
+      "review_text": "Location The Indian restaurant was very good lovely food No minibar in the room",
+      "rating": 7.1,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67183",
+      "review_date": "9/28/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Food & beverages",
+            "sentiment": "positive",
+            "evidence": "The Indian restaurant was very good lovely food"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "No minibar in the room"
+          }
+        ]
+      },
+      "draft": "Thank you for your review. We are delighted you enjoyed the location and had a wonderful dining experience at our Indian restaurant. We also note your feedback regarding the minibar for future improvements.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R077",
+      "review_text": "views from window Beds rock hard staff unfriendly on arrival no staff to ask directions hotel rooms tired",
+      "rating": 4.2,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67187",
+      "review_date": "9/27/2016",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "views from window"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Beds rock hard"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "staff unfriendly on arrival no staff to ask directions"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "hotel rooms tired"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your feedback. We are glad you appreciated the views, but we are sorry to hear about your experience with the beds, room condition, and staff upon arrival. We take your comments seriously as we strive to improve our guest experience.",
+      "status": "approved",
+      "revision": 2
+    },
+    {
+      "id": "R078",
+      "review_text": "It was good very very good in fact",
+      "rating": 9.6,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67188",
+      "review_date": "9/27/2016",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "It was good very very good in fact"
+          }
+        ]
+      },
+      "draft": "Thank you so much for your wonderful feedback! We are thrilled to hear that your experience was so positive, and we look forward to welcoming you back for another great stay in the future.",
+      "status": "approved",
+      "revision": 2
+    },
+    {
+      "id": "R079",
+      "review_text": "Views within room were incredible City views at its best Bigger bed and more towels needed",
+      "rating": 10.0,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67327",
+      "review_date": "8/23/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Views within room were incredible City views at its best"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Bigger bed and more towels needed"
+          }
+        ]
+      },
+      "draft": "Thank you for your fantastic review! We are delighted you enjoyed the incredible city views from your room. We also note your helpful comments regarding the bed size and towel supply, and we appreciate you sharing them with us.",
+      "status": "approved",
+      "revision": 2
+    },
+    {
+      "id": "R080",
+      "review_text": "The room was clean it was a little dated but for a long weekend when B Bs are more expensive ideal",
+      "rating": 7.9,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67359",
+      "review_date": "8/10/2016",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "The room was clean"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "neutral",
+            "evidence": "it was a little dated"
+          },
+          {
+            "theme": "Price & value",
+            "sentiment": "positive",
+            "evidence": "for a long weekend when B Bs are more expensive ideal"
+          }
+        ]
+      },
+      "draft": "Thank you for your review. We are glad to hear you found the room clean and that the location worked well for your long weekend. We also note your feedback regarding the dated decor and appreciate your helpful perspective.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R081",
+      "review_text": "Location Could not open close window and noisey trains outside",
+      "rating": 7.5,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67375",
+      "review_date": "8/6/2016",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Could not open close window"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "noisey trains outside"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your feedback. We are glad the location suited your needs, but we are sorry to hear about the issues with the window and the outside train noise impacting your stay. We appreciate you letting us know.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R082",
+      "review_text": "Fab location Really good for a late drink snack I think the decor was a little tired",
+      "rating": 7.5,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67533",
+      "review_date": "6/21/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Fab location"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "positive",
+            "evidence": "Really good for a late drink snack"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "the decor was a little tired"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your feedback. We are delighted you enjoyed our fantastic location and convenient options for a late drink or snack. We also appreciate your comments regarding the decor and will take them into consideration as we look for ways to improve.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R083",
+      "review_text": "helpful stuff good breakfast paid wifi in rooms just add it to the room price and let me forget about asking how to connect and payment process",
+      "rating": 8.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67556",
+      "review_date": "6/15/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "helpful stuff"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "positive",
+            "evidence": "good breakfast"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "paid wifi in rooms just add it to the room price and let me forget about asking how to connect and payment process"
+          }
+        ]
+      },
+      "draft": "Thank you for staying with us. We are glad you found our team helpful and enjoyed the breakfast. We also note your feedback regarding the in-room Wi-Fi process and appreciate your suggestions on how we can improve the guest experience.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R084",
+      "review_text": "Good value for money clean and comfortable Location not ideal for tourism in Lodon",
+      "rating": 7.9,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67562",
+      "review_date": "6/14/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Price & value",
+            "sentiment": "positive",
+            "evidence": "Good value for money"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "clean"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "comfortable"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "negative",
+            "evidence": "Location not ideal for tourism in Lodon"
+          }
+        ]
+      },
+      "draft": "Thank you for your review. We are pleased you found good value, cleanliness, and comfort during your stay. We also acknowledge your feedback regarding the location for tourism and appreciate you sharing your experience with us.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R085",
+      "review_text": "Pleasant surprised with an upgrade to our room Great location not city centre but close enough Outdated decor and the price was a bit steep",
+      "rating": 7.9,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67612",
+      "review_date": "5/31/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "upgrade to our room"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Great location not city centre but close enough"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Outdated decor"
+          },
+          {
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "price was a bit steep"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your thoughts. We are glad you enjoyed the room upgrade and our convenient location. We also note your feedback regarding the outdated decor and pricing, and we appreciate you staying with us.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R086",
+      "review_text": "That u could smoke Beds food and management",
+      "rating": 3.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67797",
+      "review_date": "4/21/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "That u could smoke"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Beds"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "food"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "management"
+          }
+        ]
+      },
+      "draft": "Thank you for bringing these matters to our attention. We are sorry to hear that your experience with the beds, food, management, and smoking policies did not meet your expectations. We appreciate your feedback as we continually review our services.",
+      "status": "approved",
+      "revision": 2
+    },
+    {
+      "id": "R087",
+      "review_text": "Excellent location Upgraded to massive room very impressed gym and small but usable pool as well",
+      "rating": 9.6,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67835",
+      "review_date": "4/9/2016",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Excellent location"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Upgraded to massive room"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "positive",
+            "evidence": "gym and small but usable pool as well"
+          }
+        ]
+      },
+      "draft": "Thank you for the wonderful feedback! We are thrilled you loved our prime location, enjoyed the spacious room upgrade, and made good use of the gym and pool facilities. We look forward to welcoming you back soon.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R088",
+      "review_text": "The location The bed was very hard and the duve was so thin could hear the people in the next room",
+      "rating": 7.1,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67881",
+      "review_date": "3/27/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "The location"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "The bed was very hard and the duve was so thin"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "could hear the people in the next room"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your experience. While we are glad you appreciated the location, we are sorry to hear that the bed firmness, duvet, and noise transfer impacted your comfort. We value your feedback regarding these concerns.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R089",
+      "review_text": "The price and conveniance It was quite dated and check in took an age",
+      "rating": 6.7,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67886",
+      "review_date": "3/24/2016",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Price & value",
+            "sentiment": "positive",
+            "evidence": "The price"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "conveniance"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "quite dated"
+          },
+          {
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "check in took an age"
+          }
+        ]
+      },
+      "draft": "Thank you for staying with us. We are pleased you found the price and convenience to your liking, but we sincerely apologize for the lengthy check-in process and the dated feel of the property. Your comments are greatly appreciated.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R090",
+      "review_text": "Breakfast was worse ever no food and had to que",
+      "rating": 5.8,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "67912",
+      "review_date": "3/13/2016",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "Breakfast was worse ever no food and had to que"
+          }
+        ]
+      },
+      "draft": "We sincerely apologize for your disappointing breakfast experience, including the long queues and lack of available food. This falls short of our usual standards, and we appreciate you bringing it to our attention.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R091",
+      "review_text": "The suite upgrade Very poor breakfast buffet",
+      "rating": 7.9,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "68197",
+      "review_date": "12/13/2015",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "The suite upgrade"
+          },
+          {
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "Very poor breakfast buffet"
+          }
+        ]
+      },
+      "draft": "Thank you for your review. We are glad you enjoyed the suite upgrade, but we are sorry to hear that the breakfast buffet did not meet your expectations. We appreciate your valuable feedback regarding the food service.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R092",
+      "review_text": "price location having to pay for WIFI small beds",
+      "rating": 7.1,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "68246",
+      "review_date": "12/1/2015",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Price & value",
+            "sentiment": "positive",
+            "evidence": "price"
+          },
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "location"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "having to pay for WIFI"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "small beds"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your thoughts with us. We are glad you appreciated our convenient location, but we regret that the bed size, pricing, and Wi-Fi policy did not meet your expectations. Your feedback regarding these amenities has been noted for our ongoing review.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R093",
+      "review_text": "good spot no free wifi",
+      "rating": 5.8,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "68300",
+      "review_date": "11/24/2015",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "good spot"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "no free wifi"
+          }
+        ]
+      },
+      "draft": "Thank you for your review. We are pleased that you enjoyed our great location, but we understand your frustration regarding the Wi-Fi charges. We appreciate your comments and hope to have the opportunity to provide a better experience in the future.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R094",
+      "review_text": "Location to Canary Wharf great hotel for business meetings The internet is paid after 20 min",
+      "rating": 7.1,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "68337",
+      "review_date": "11/13/2015",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Location to Canary Wharf great"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "The internet is paid after 20 min"
+          }
+        ]
+      },
+      "draft": "Thank you for staying with us for your business meetings and for highlighting our fantastic location near Canary Wharf. We acknowledge your feedback regarding the internet access policy after the initial complimentary period and will share this with our team.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R095",
+      "review_text": "View Nothing but an old room for almost 400 per night very rude staff",
+      "rating": 3.8,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "68559",
+      "review_date": "9/19/2015",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "old room"
+          },
+          {
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "almost 400 per night"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "very rude staff"
+          }
+        ]
+      },
+      "draft": "Thank you for bringing these matters to our attention. We are deeply concerned to hear about your disappointment with the room condition, the views, and especially the interaction with our staff. We take such comments very seriously and will address them internally.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R096",
+      "review_text": "fast service at check in Room had no window Building work going on in that area so dusty",
+      "rating": 7.5,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "68576",
+      "review_date": "9/14/2015",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Booking & check-in",
+            "sentiment": "positive",
+            "evidence": "fast service at check in"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Room had no window"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "so dusty"
+          }
+        ]
+      },
+      "draft": "Thank you for your feedback. We are glad check-in was fast, but we sincerely apologize for the lack of a window and the dust from nearby construction work affecting your stay. We appreciate you letting us know about these concerns.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R097",
+      "review_text": "Comfortable Room with great view Paying for Wi Fi Outside Windows still need cleaning this detracts from some stunning views",
+      "rating": 8.8,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "68603",
+      "review_date": "9/6/2015",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Comfortable Room"
+          },
+          {
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "great view"
+          },
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "Paying for Wi Fi"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "Outside Windows still need cleaning"
+          }
+        ]
+      },
+      "draft": "Thank you for your kind words about your comfortable room and the stunning views. We also note your feedback regarding the Wi-Fi and the exterior windows, and we understand how important clean windows are for fully enjoying the scenery.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R098",
+      "review_text": "Comfy bed Rude staff Paid for double got a twin and staff were very unhelpful",
+      "rating": 7.1,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "68659",
+      "review_date": "8/22/2015",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Comfy bed"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "Rude staff"
+          },
+          {
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "Paid for double got a twin"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "staff were very unhelpful"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your experience. We are glad you found the bed comfortable, but we sincerely apologize for the mix-up with your room type and the unhelpful service you encountered from our team. We take your comments seriously regarding staff interactions.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R099",
+      "review_text": "Available car park spaces Terrible mess on car park someone should clean it",
+      "rating": 8.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "68665",
+      "review_date": "8/19/2015",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "positive",
+            "evidence": "Available car park spaces"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "Terrible mess on car park"
+          }
+        ]
+      },
+      "draft": "Thank you for your feedback. While we are pleased you found available parking spaces, we are sorry to hear about the mess in the car park. We value your input and will share these observations with our maintenance team.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R100",
+      "review_text": "The location the ambience friendly staff Great hotel and will be coming back",
+      "rating": 8.3,
+      "rating_scale": 10.0,
+      "property": "Historical hotel sample",
+      "source_row": "68726",
+      "review_date": "8/4/2015",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "The location"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "the ambience"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "friendly staff"
+          },
+          {
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "Great hotel"
+          }
+        ]
+      },
+      "draft": "Thank you for your wonderful review. We are delighted that you enjoyed our location, ambience, and the friendly service from our staff. We look forward to welcoming you back for another great stay.",
+      "status": "pending",
+      "revision": 1
+    }
+  ],
+  "metrics": {
+    "total": 100,
+    "analyzed": 100,
+    "rating": 6.95,
+    "scale": 10.0,
+    "sentiments": {
+      "positive": 17,
+      "negative": 21,
+      "neutral": 0,
+      "mixed": 62
+    },
+    "themes": [
+      {
+        "theme": "Room comfort",
+        "count": 77,
+        "positive": 35,
+        "negative": 55,
+        "neutral": 1,
+        "review_ids": [
+          "R002",
+          "R003",
+          "R004",
+          "R005",
+          "R006",
+          "R007",
+          "R008",
+          "R009",
+          "R010",
+          "R011",
+          "R014",
+          "R015",
+          "R016",
+          "R017",
+          "R018",
+          "R019",
+          "R021",
+          "R022",
+          "R023",
+          "R024",
+          "R025",
+          "R026",
+          "R028",
+          "R029",
+          "R030",
+          "R032",
+          "R033",
+          "R036",
+          "R038",
+          "R040",
+          "R041",
+          "R042",
+          "R044",
+          "R045",
+          "R046",
+          "R047",
+          "R048",
+          "R049",
+          "R050",
+          "R051",
+          "R052",
+          "R053",
+          "R054",
+          "R055",
+          "R056",
+          "R057",
+          "R059",
+          "R060",
+          "R061",
+          "R062",
+          "R064",
+          "R065",
+          "R067",
+          "R068",
+          "R069",
+          "R070",
+          "R072",
+          "R075",
+          "R076",
+          "R077",
+          "R079",
+          "R080",
+          "R081",
+          "R082",
+          "R084",
+          "R085",
+          "R086",
+          "R087",
+          "R088",
+          "R089",
+          "R091",
+          "R092",
+          "R095",
+          "R096",
+          "R097",
+          "R098",
+          "R100"
+        ],
+        "examples": [
+          {
+            "id": "R002",
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Large room with great views Bath in bathroom"
+          },
+          {
+            "id": "R002",
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Noise from trains and building site next door"
+          },
+          {
+            "id": "R003",
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "The view from my hotel suite The suite on the 11th floor is beautiful"
+          },
+          {
+            "id": "R004",
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "The bed was really uncomfortable it was like sleeping on a rock"
+          },
+          {
+            "id": "R004",
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "the rooms were shabby and in need of updating the decor was very tired"
+          },
+          {
+            "id": "R005",
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "The bath were very large"
+          },
+          {
+            "id": "R006",
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Nice size and I loved the spa bath"
+          },
+          {
+            "id": "R006",
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "the decor is very dated and it lacks TLC"
+          },
+          {
+            "id": "R007",
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "Bed was perfect view good"
+          },
+          {
+            "id": "R007",
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "the room could be updated slighty to make it more user friendly"
+          },
+          {
+            "id": "R008",
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "The sound of the DLR at night and first thing in the am I sleep light so didn t get much sleep on nighy 1"
+          },
+          {
+            "id": "R008",
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "Bed was uncomfortable"
+          }
+        ]
+      },
+      {
+        "theme": "Staff & service",
+        "count": 44,
+        "positive": 29,
+        "negative": 17,
+        "neutral": 0,
+        "review_ids": [
+          "R001",
+          "R002",
+          "R006",
+          "R008",
+          "R010",
+          "R011",
+          "R012",
+          "R015",
+          "R016",
+          "R019",
+          "R020",
+          "R022",
+          "R025",
+          "R027",
+          "R029",
+          "R030",
+          "R033",
+          "R035",
+          "R036",
+          "R037",
+          "R038",
+          "R039",
+          "R040",
+          "R042",
+          "R043",
+          "R048",
+          "R049",
+          "R050",
+          "R057",
+          "R058",
+          "R061",
+          "R063",
+          "R064",
+          "R065",
+          "R066",
+          "R067",
+          "R068",
+          "R071",
+          "R077",
+          "R083",
+          "R086",
+          "R095",
+          "R098",
+          "R100"
+        ],
+        "examples": [
+          {
+            "id": "R001",
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "The blonde girl at reception was very kind"
+          },
+          {
+            "id": "R002",
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Friendly staff"
+          },
+          {
+            "id": "R006",
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "The reception staff were all very nice"
+          },
+          {
+            "id": "R006",
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "I found the catering staff during breakfast to be less happier in their jobs not helpful or nice"
+          },
+          {
+            "id": "R008",
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "I asked to be moved to a quieter part for the 2nd night which was better"
+          },
+          {
+            "id": "R010",
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "The professional way in which the staff dealt with my discrepcy regarding the room"
+          },
+          {
+            "id": "R011",
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "stuff was lovely"
+          },
+          {
+            "id": "R011",
+            "theme": "Staff & service",
+            "sentiment": "negative",
+            "evidence": "I had staff walk into my room when I was there and another staff knock as they wanted to clear the room at 9am before I checked out"
+          },
+          {
+            "id": "R012",
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "nothing seemed to much trouble for the staff who were working in the hotel"
+          },
+          {
+            "id": "R012",
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Our check in lady was a real credit to the hotel so helpful and always had a smile on her face"
+          },
+          {
+            "id": "R015",
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Friendly staff"
+          },
+          {
+            "id": "R016",
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "24h service at the reception was really effective"
+          }
+        ]
+      },
+      {
+        "theme": "Location & accessibility",
+        "count": 40,
+        "positive": 36,
+        "negative": 3,
+        "neutral": 1,
+        "review_ids": [
+          "R002",
+          "R007",
+          "R008",
+          "R014",
+          "R015",
+          "R017",
+          "R018",
+          "R022",
+          "R023",
+          "R026",
+          "R027",
+          "R028",
+          "R029",
+          "R030",
+          "R032",
+          "R034",
+          "R035",
+          "R037",
+          "R041",
+          "R042",
+          "R047",
+          "R052",
+          "R054",
+          "R055",
+          "R057",
+          "R058",
+          "R060",
+          "R068",
+          "R070",
+          "R072",
+          "R082",
+          "R084",
+          "R085",
+          "R087",
+          "R088",
+          "R089",
+          "R092",
+          "R093",
+          "R094",
+          "R100"
+        ],
+        "examples": [
+          {
+            "id": "R002",
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Good location"
+          },
+          {
+            "id": "R007",
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "very close to both the train and tube stations"
+          },
+          {
+            "id": "R008",
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Positioning of hotel to where I needed to be"
+          },
+          {
+            "id": "R014",
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "The location was fine take the boat into the centre"
+          },
+          {
+            "id": "R015",
+            "theme": "Location & accessibility",
+            "sentiment": "negative",
+            "evidence": "The construction site outside of the hotel was making a lot of unpleasant noise"
+          },
+          {
+            "id": "R017",
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "location was good"
+          },
+          {
+            "id": "R018",
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Good location if you have meetings in Canary wharf"
+          },
+          {
+            "id": "R022",
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "The hotel itself wasn t too far from the tube station"
+          },
+          {
+            "id": "R023",
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "The only thing that is positive about Brittania s hotel is the location"
+          },
+          {
+            "id": "R026",
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Location is good"
+          },
+          {
+            "id": "R027",
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Excellent location to transport facilities"
+          },
+          {
+            "id": "R028",
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Great location for the O2"
+          }
+        ]
+      },
+      {
+        "theme": "Facilities & amenities",
+        "count": 38,
+        "positive": 10,
+        "negative": 31,
+        "neutral": 0,
+        "review_ids": [
+          "R002",
+          "R005",
+          "R007",
+          "R009",
+          "R013",
+          "R016",
+          "R017",
+          "R018",
+          "R022",
+          "R023",
+          "R024",
+          "R025",
+          "R031",
+          "R034",
+          "R036",
+          "R038",
+          "R039",
+          "R043",
+          "R046",
+          "R047",
+          "R048",
+          "R058",
+          "R059",
+          "R060",
+          "R063",
+          "R065",
+          "R066",
+          "R067",
+          "R069",
+          "R073",
+          "R074",
+          "R083",
+          "R087",
+          "R092",
+          "R093",
+          "R094",
+          "R097",
+          "R099"
+        ],
+        "examples": [
+          {
+            "id": "R002",
+            "theme": "Facilities & amenities",
+            "sentiment": "positive",
+            "evidence": "Spa great value at 4 per person"
+          },
+          {
+            "id": "R002",
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "although a little run down"
+          },
+          {
+            "id": "R005",
+            "theme": "Facilities & amenities",
+            "sentiment": "positive",
+            "evidence": "bar area and sitting were nice"
+          },
+          {
+            "id": "R007",
+            "theme": "Facilities & amenities",
+            "sentiment": "positive",
+            "evidence": "lobby and entrance impressive"
+          },
+          {
+            "id": "R009",
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "No free internet only 20min"
+          },
+          {
+            "id": "R009",
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "No mini bar in a room"
+          },
+          {
+            "id": "R013",
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "panell in the bathroom to cover spills wasn t there so all water fell on the door which becomes slippery was a hazard"
+          },
+          {
+            "id": "R016",
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "The wifi is provided only for 20 minutes a day unless you pay a fee for an extension"
+          },
+          {
+            "id": "R017",
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "The remote control didn t work"
+          },
+          {
+            "id": "R018",
+            "theme": "Facilities & amenities",
+            "sentiment": "positive",
+            "evidence": "free wifi in the lobby"
+          },
+          {
+            "id": "R018",
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "wifi paid in the room"
+          },
+          {
+            "id": "R022",
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "they had the audacity to charge you for Wifi"
+          }
+        ]
+      },
+      {
+        "theme": "Cleanliness & hygiene",
+        "count": 28,
+        "positive": 10,
+        "negative": 21,
+        "neutral": 0,
+        "review_ids": [
+          "R005",
+          "R009",
+          "R011",
+          "R013",
+          "R015",
+          "R018",
+          "R021",
+          "R022",
+          "R023",
+          "R026",
+          "R028",
+          "R032",
+          "R037",
+          "R047",
+          "R048",
+          "R049",
+          "R050",
+          "R053",
+          "R061",
+          "R064",
+          "R070",
+          "R072",
+          "R074",
+          "R080",
+          "R084",
+          "R096",
+          "R097",
+          "R099"
+        ],
+        "examples": [
+          {
+            "id": "R005",
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "it smelled of years of guests smoking was pretty disgusting"
+          },
+          {
+            "id": "R009",
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "The level of cleanliness is good meaning you can walk barefoot in the room"
+          },
+          {
+            "id": "R009",
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "The aircon is dirty and you dont want to turn it on"
+          },
+          {
+            "id": "R011",
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "rusty in the bathroom"
+          },
+          {
+            "id": "R013",
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "Room was dirty"
+          },
+          {
+            "id": "R015",
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "The room was clean Housekeepers did a great job every day during our stay"
+          },
+          {
+            "id": "R015",
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "Edges of the fitted carpet started to come off the floor"
+          },
+          {
+            "id": "R018",
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "cleaning servis terrible"
+          },
+          {
+            "id": "R021",
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "room was clean and tidy"
+          },
+          {
+            "id": "R022",
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "kept very clean"
+          },
+          {
+            "id": "R023",
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "the carpet is dirty in now days"
+          },
+          {
+            "id": "R026",
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "decor particularly in the bathroom was a bit tired looking"
+          }
+        ]
+      },
+      {
+        "theme": "Food & beverages",
+        "count": 23,
+        "positive": 11,
+        "negative": 13,
+        "neutral": 1,
+        "review_ids": [
+          "R006",
+          "R018",
+          "R020",
+          "R024",
+          "R026",
+          "R027",
+          "R029",
+          "R033",
+          "R034",
+          "R035",
+          "R039",
+          "R044",
+          "R045",
+          "R047",
+          "R049",
+          "R056",
+          "R059",
+          "R076",
+          "R082",
+          "R083",
+          "R086",
+          "R090",
+          "R091"
+        ],
+        "examples": [
+          {
+            "id": "R006",
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "the breakfast was yuk boiled egg was grey"
+          },
+          {
+            "id": "R018",
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "serving same boring breakfast everyday"
+          },
+          {
+            "id": "R020",
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "In room dining menu needs more variety from the restaurants in the hotel"
+          },
+          {
+            "id": "R024",
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "buffet breakfast was disgusting Scrambled eggs where like porridge Apple juice was not apple juice it tasted full off sugar and colouring"
+          },
+          {
+            "id": "R026",
+            "theme": "Food & beverages",
+            "sentiment": "positive",
+            "evidence": "breakfast too"
+          },
+          {
+            "id": "R027",
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "Breakfast was a little disappointing"
+          },
+          {
+            "id": "R029",
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "Breakfast not up to standard of rest of hotel disappointing"
+          },
+          {
+            "id": "R033",
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "Serving breakfast so late when your location is in the centre of London s financial district is ridiculous"
+          },
+          {
+            "id": "R034",
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "the Italian restaurant is not recomendable"
+          },
+          {
+            "id": "R034",
+            "theme": "Food & beverages",
+            "sentiment": "neutral",
+            "evidence": "The Indian restaurant is not bad but certainly not super"
+          },
+          {
+            "id": "R035",
+            "theme": "Food & beverages",
+            "sentiment": "positive",
+            "evidence": "superb breakfast"
+          },
+          {
+            "id": "R039",
+            "theme": "Food & beverages",
+            "sentiment": "negative",
+            "evidence": "Breakfast was I hate to say dreadful"
+          }
+        ]
+      },
+      {
+        "theme": "Price & value",
+        "count": 23,
+        "positive": 9,
+        "negative": 13,
+        "neutral": 1,
+        "review_ids": [
+          "R001",
+          "R011",
+          "R020",
+          "R021",
+          "R023",
+          "R026",
+          "R028",
+          "R029",
+          "R031",
+          "R039",
+          "R041",
+          "R042",
+          "R045",
+          "R069",
+          "R072",
+          "R073",
+          "R075",
+          "R080",
+          "R084",
+          "R085",
+          "R089",
+          "R092",
+          "R095"
+        ],
+        "examples": [
+          {
+            "id": "R001",
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "Overpriced No good value for money"
+          },
+          {
+            "id": "R011",
+            "theme": "Price & value",
+            "sentiment": "positive",
+            "evidence": "The price was reasonable"
+          },
+          {
+            "id": "R020",
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "Cost of upgrade should have been free"
+          },
+          {
+            "id": "R021",
+            "theme": "Price & value",
+            "sentiment": "positive",
+            "evidence": "Price was good value"
+          },
+          {
+            "id": "R023",
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "The cost is just ridiculous"
+          },
+          {
+            "id": "R026",
+            "theme": "Price & value",
+            "sentiment": "neutral",
+            "evidence": "I might be back if the price is right"
+          },
+          {
+            "id": "R028",
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "underground car park expensive"
+          },
+          {
+            "id": "R029",
+            "theme": "Price & value",
+            "sentiment": "positive",
+            "evidence": "reasonable pricing of drinks"
+          },
+          {
+            "id": "R031",
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "expensive London price"
+          },
+          {
+            "id": "R039",
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "not worth the full price rate"
+          },
+          {
+            "id": "R041",
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "The room was very basic for the amount paid 300 per night"
+          },
+          {
+            "id": "R042",
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "Guests had to pay to use gym facilities"
+          }
+        ]
+      },
+      {
+        "theme": "Other",
+        "count": 14,
+        "positive": 10,
+        "negative": 4,
+        "neutral": 0,
+        "review_ids": [
+          "R007",
+          "R017",
+          "R020",
+          "R046",
+          "R048",
+          "R063",
+          "R069",
+          "R070",
+          "R072",
+          "R075",
+          "R078",
+          "R086",
+          "R097",
+          "R100"
+        ],
+        "examples": [
+          {
+            "id": "R007",
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "The hotel was luxurious"
+          },
+          {
+            "id": "R017",
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "the design of the hotel"
+          },
+          {
+            "id": "R020",
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "The hotel was great"
+          },
+          {
+            "id": "R046",
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "great views from our balcony"
+          },
+          {
+            "id": "R048",
+            "theme": "Other",
+            "sentiment": "negative",
+            "evidence": "Whole hotel stank of cigarette smoke"
+          },
+          {
+            "id": "R063",
+            "theme": "Other",
+            "sentiment": "negative",
+            "evidence": "no clear signs"
+          },
+          {
+            "id": "R069",
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "excellent living experience"
+          },
+          {
+            "id": "R070",
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "Always stay at this hotel"
+          },
+          {
+            "id": "R072",
+            "theme": "Other",
+            "sentiment": "negative",
+            "evidence": "Noisy guests"
+          },
+          {
+            "id": "R075",
+            "theme": "Other",
+            "sentiment": "negative",
+            "evidence": "Building works currently outside"
+          },
+          {
+            "id": "R078",
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "It was good very very good in fact"
+          },
+          {
+            "id": "R086",
+            "theme": "Other",
+            "sentiment": "positive",
+            "evidence": "That u could smoke"
+          }
+        ]
+      },
+      {
+        "theme": "Booking & check-in",
+        "count": 11,
+        "positive": 3,
+        "negative": 8,
+        "neutral": 0,
+        "review_ids": [
+          "R004",
+          "R019",
+          "R021",
+          "R022",
+          "R027",
+          "R036",
+          "R048",
+          "R075",
+          "R089",
+          "R096",
+          "R098"
+        ],
+        "examples": [
+          {
+            "id": "R004",
+            "theme": "Booking & check-in",
+            "sentiment": "positive",
+            "evidence": "reception was impressive"
+          },
+          {
+            "id": "R019",
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "the 5 rooms we reserved with booking had not actually been booked"
+          },
+          {
+            "id": "R021",
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "We booked a double bed but was told one bed was not available until we made a fuss"
+          },
+          {
+            "id": "R022",
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "I booked a double room on the website however they moved us to a twin room"
+          },
+          {
+            "id": "R027",
+            "theme": "Booking & check-in",
+            "sentiment": "positive",
+            "evidence": "Was able to check in earlier than 2pm our room was also upgraded without extra cost"
+          },
+          {
+            "id": "R036",
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "didn t tell me I had to pay for the whole of my 5 day stay on arrival and was locked out my room untill I paid with no warning after I finished a hard days work"
+          },
+          {
+            "id": "R048",
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "Booked a double got a twin no doubles left"
+          },
+          {
+            "id": "R075",
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "Long queue and check in process"
+          },
+          {
+            "id": "R089",
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "check in took an age"
+          },
+          {
+            "id": "R096",
+            "theme": "Booking & check-in",
+            "sentiment": "positive",
+            "evidence": "fast service at check in"
+          },
+          {
+            "id": "R098",
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "Paid for double got a twin"
+          }
+        ]
+      }
+    ],
+    "statuses": {
+      "approved": 10,
+      "pending": 90
+    }
+  },
+  "insights": {
+    "summary": "Guests appreciate the hotel's convenient location near transport links and the overall friendliness of reception staff. However, significant concerns were raised regarding room comfort, dated decor, maintenance issues, cleanliness inconsistencies, and breakfast quality.",
+    "strengths": [
+      {
+        "text": "The hotel benefits from a great location close to transport connections and local attractions.",
+        "review_ids": [
+          "R007",
+          "R027",
+          "R028"
+        ]
+      },
+      {
+        "text": "Many guests found the reception and check-in team to be helpful and welcoming.",
+        "review_ids": [
+          "R001",
+          "R012",
+          "R016"
+        ]
+      },
+      {
+        "text": "Several guests enjoyed spacious rooms featuring nice views and bathtubs.",
+        "review_ids": [
+          "R002",
+          "R003",
+          "R005"
+        ]
+      }
+    ],
+    "improvements": [
+      {
+        "text": "Room comfort is compromised by dated decor, uncomfortable beds, and external noise disturbances.",
+        "review_ids": [
+          "R002",
+          "R004",
+          "R006"
+        ]
+      },
+      {
+        "text": "Breakfast offerings and food quality received frequent negative feedback regarding taste and variety.",
+        "review_ids": [
+          "R006",
+          "R018",
+          "R024"
+        ]
+      },
+      {
+        "text": "Check-in processing and reservation accuracy need improvement to prevent room type mix-ups and long queues.",
+        "review_ids": [
+          "R021",
+          "R022",
+          "R075"
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "text": "Inspect and replace worn-out mattresses and update tired room decor to enhance guest comfort.",
+        "review_ids": [
+          "R004",
+          "R006",
+          "R008"
+        ]
+      },
+      {
+        "text": "Review breakfast catering standards, food preparation, and menu variety to improve dining satisfaction.",
+        "review_ids": [
+          "R006",
+          "R018",
+          "R024"
+        ]
+      },
+      {
+        "text": "Implement staff training on reservation management to ensure correct room type allocation upon arrival.",
+        "review_ids": [
+          "R021",
+          "R022",
+          "R048"
+        ]
+      }
+    ]
+  },
+  "privacy_confirmed": true,
+  "fingerprint": "633e36cc980c2c5493bccba1a0c577c736cec84f070483282b711f7972ff4315",
+  "property": "Historical hotel sample"
+}

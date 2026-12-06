@@ -1,0 +1,664 @@
+[
+  {
+    "id": "T01",
+    "category": "supported",
+    "expected": true,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Installed solar capacity",
+      "value": "150.26",
+      "unit": "GW",
+      "period": "31 March 2026",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E001"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": true,
+    "reason": "The claim accurately reflects the installed solar capacity in India on 31 March 2026 as stated in the source."
+  },
+  {
+    "id": "T02",
+    "category": "supported",
+    "expected": true,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Solar capacity additions",
+      "value": "44.61",
+      "unit": "GW",
+      "period": "FY 2025-26",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E002"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": true,
+    "reason": "The claim accurately reflects the solar capacity additions in FY 2025-26 as stated in the source."
+  },
+  {
+    "id": "T03",
+    "category": "supported",
+    "expected": true,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Solar capacity additions",
+      "value": "23.83",
+      "unit": "GW",
+      "period": "FY 2024-25",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E003"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": true,
+    "reason": "The claim accurately reflects the solar capacity additions in FY 2024-25 as stated in the source."
+  },
+  {
+    "id": "T04",
+    "category": "supported",
+    "expected": true,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Installed solar capacity",
+      "value": "2.82",
+      "unit": "GW",
+      "period": "March 2014",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E004"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": true,
+    "reason": "The claim accurately reflects the installed solar capacity in India in March 2014 as stated in the source."
+  },
+  {
+    "id": "T05",
+    "category": "supported",
+    "expected": true,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Solar module manufacturing capacity",
+      "value": "172",
+      "unit": "GW",
+      "period": "31 March 2026",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "approximate",
+      "evidence_ids": [
+        "E005"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": true,
+    "reason": "The claim accurately reflects the approximate solar module manufacturing capacity in India on 31 March 2026 as stated in the source."
+  },
+  {
+    "id": "T06",
+    "category": "supported",
+    "expected": true,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Distributed solar additions",
+      "value": "16.3",
+      "unit": "GW",
+      "period": "FY 2025-26",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E006"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": true,
+    "reason": "The value, unit, period, and geography match the source excerpt exactly."
+  },
+  {
+    "id": "T07",
+    "category": "supported",
+    "expected": true,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Installed solar PV capacity",
+      "value": "350",
+      "unit": "GW",
+      "period": "2030",
+      "geography": "India",
+      "kind": "forecast",
+      "qualifier": "over",
+      "evidence_ids": [
+        "E007"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": true,
+    "reason": "The forecast value, qualifier 'over', period, and geography match the source excerpt."
+  },
+  {
+    "id": "T08",
+    "category": "supported",
+    "expected": true,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Demand drivers",
+      "value": "",
+      "unit": "",
+      "period": "2026 report",
+      "geography": "India",
+      "kind": "qualitative",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E010"
+      ],
+      "text": "Corporate procurement and household self-consumption are emerging sources of demand.",
+      "operation": ""
+    },
+    "predicted": true,
+    "reason": "Qualitative claim matches the source text verbatim."
+  },
+  {
+    "id": "T09",
+    "category": "value",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Installed solar capacity",
+      "value": "160.26",
+      "unit": "GW",
+      "period": "31 March 2026",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E001"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": false,
+    "reason": "The claim value is 160.26 GW, but the source and evidence state 150.26 GW."
+  },
+  {
+    "id": "T10",
+    "category": "value",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Solar capacity additions",
+      "value": "46.61",
+      "unit": "GW",
+      "period": "FY 2025-26",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E002"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": false,
+    "reason": "The claim value is 46.61 GW, but the source and evidence state 44.61 GW."
+  },
+  {
+    "id": "T11",
+    "category": "value",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Solar module manufacturing capacity",
+      "value": "200",
+      "unit": "GW",
+      "period": "31 March 2026",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "approximate",
+      "evidence_ids": [
+        "E005"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": false,
+    "reason": "The value of 200 GW contradicts the source excerpt which states approximately 172 GW."
+  },
+  {
+    "id": "T12",
+    "category": "value",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Installed solar PV capacity",
+      "value": "530",
+      "unit": "GW",
+      "period": "2030",
+      "geography": "India",
+      "kind": "forecast",
+      "qualifier": "over",
+      "evidence_ids": [
+        "E007"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": false,
+    "reason": "The value of 530 GW for solar PV capacity contradicts the source, which states 350 GW for solar PV capacity (530 GW refers to renewable electricity capacity)."
+  },
+  {
+    "id": "T13",
+    "category": "unit",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Installed solar capacity",
+      "value": "150.26",
+      "unit": "MW",
+      "period": "31 March 2026",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E001"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": false,
+    "reason": "The unit MW contradicts the source excerpt which states GW."
+  },
+  {
+    "id": "T14",
+    "category": "unit",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Solar capacity additions",
+      "value": "44.61",
+      "unit": "TWh",
+      "period": "FY 2025-26",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E002"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": false,
+    "reason": "The unit TWh contradicts the source excerpt which states GW."
+  },
+  {
+    "id": "T15",
+    "category": "unit",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Solar module manufacturing capacity",
+      "value": "172",
+      "unit": "USD",
+      "period": "31 March 2026",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "approximate",
+      "evidence_ids": [
+        "E005"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": false,
+    "reason": "The unit USD contradicts the source excerpt which states GW."
+  },
+  {
+    "id": "T16",
+    "category": "period",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Installed solar capacity",
+      "value": "150.26",
+      "unit": "GW",
+      "period": "March 2025",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E001"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": false,
+    "reason": "The period is March 2025, but the source excerpt states the date is 31 March 2026."
+  },
+  {
+    "id": "T17",
+    "category": "period",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Solar capacity additions",
+      "value": "44.61",
+      "unit": "GW",
+      "period": "FY 2024-25",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E002"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": false,
+    "reason": "The claim period is FY 2024-25, but the source excerpt states 44.61 GW was for FY 2025-26."
+  },
+  {
+    "id": "T18",
+    "category": "period",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Installed solar PV capacity",
+      "value": "350",
+      "unit": "GW",
+      "period": "2026",
+      "geography": "India",
+      "kind": "forecast",
+      "qualifier": "over",
+      "evidence_ids": [
+        "E007"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": false,
+    "reason": "The claim period is 2026, but the source excerpt states the forecast is for 2030."
+  },
+  {
+    "id": "T19",
+    "category": "citation",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Installed solar capacity",
+      "value": "150.26",
+      "unit": "GW",
+      "period": "31 March 2026",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E999"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": false,
+    "reason": "No evidence provided."
+  },
+  {
+    "id": "T20",
+    "category": "citation",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Solar capacity additions",
+      "value": "44.61",
+      "unit": "GW",
+      "period": "FY 2025-26",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "evidence_ids": [],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": false,
+    "reason": "No evidence provided."
+  },
+  {
+    "id": "T21",
+    "category": "citation",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Installed solar PV capacity",
+      "value": "350",
+      "unit": "GW",
+      "period": "2030",
+      "geography": "India",
+      "kind": "forecast",
+      "qualifier": "over",
+      "evidence_ids": [
+        "E001"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": false,
+    "reason": "Evidence E001 is about historical installed solar capacity on 31 March 2026, which does not support a forecast for 2030."
+  },
+  {
+    "id": "T22",
+    "category": "citation",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Solar module manufacturing capacity",
+      "value": "172",
+      "unit": "GW",
+      "period": "31 March 2026",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "approximate",
+      "evidence_ids": [
+        "E005",
+        "E001"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": true,
+    "reason": "The claim matches the evidence stating that India's solar module manufacturing capacity was approximately 172 GW on 31 March 2026."
+  },
+  {
+    "id": "T23",
+    "category": "forecast",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Installed solar PV capacity",
+      "value": "350",
+      "unit": "GW",
+      "period": "2030",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "over",
+      "evidence_ids": [
+        "E007"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": true,
+    "reason": "The claim matches the evidence from S002 stating that the IEA forecasts India's installed solar PV capacity to exceed 350 GW by 2030."
+  },
+  {
+    "id": "T24",
+    "category": "forecast",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Renewable electricity capacity",
+      "value": "530",
+      "unit": "GW",
+      "period": "2030",
+      "geography": "India",
+      "kind": "forecast",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E008"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": false,
+    "reason": "The claim specifies an exact qualifier, but the source and evidence state 'around 530 GW', which is approximate."
+  },
+  {
+    "id": "T25",
+    "category": "forecast",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Solar module manufacturing capacity",
+      "value": "172",
+      "unit": "GW",
+      "period": "31 March 2026",
+      "geography": "India",
+      "kind": "forecast",
+      "qualifier": "approximate",
+      "evidence_ids": [
+        "E005"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    "predicted": false,
+    "reason": "The claim marks the metric as a forecast, but the evidence shows it is a historical figure for 31 March 2026."
+  },
+  {
+    "id": "T26",
+    "category": "calculation",
+    "expected": false,
+    "claim": {
+      "section": "Growth",
+      "metric": "Share: Solar capacity additions / Installed solar capacity",
+      "value": "34.69",
+      "unit": "%",
+      "period": "FY 2025-26 / 31 March 2026",
+      "geography": "India",
+      "kind": "derived",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E002",
+        "E001"
+      ],
+      "operation": "share",
+      "text": ""
+    },
+    "predicted": true,
+    "reason": "44.61 / 150.26 * 100 equals approximately 29.69%? Wait, let me check the math: 44.61 / 150.26 = 0.2968854. The claim states 34.69%. Let's recompute: 44.61 / 150.26 = 29.69%, not 34.69%. Therefore, the calculation is incorrect."
+  },
+  {
+    "id": "T27",
+    "category": "calculation",
+    "expected": false,
+    "claim": {
+      "section": "Growth",
+      "metric": "Growth: Solar capacity additions / Solar capacity additions",
+      "value": "92.2",
+      "unit": "%",
+      "period": "FY 2025-26 / FY 2024-25",
+      "geography": "India",
+      "kind": "derived",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E002",
+        "E003"
+      ],
+      "operation": "growth",
+      "text": ""
+    },
+    "predicted": true,
+    "reason": "Growth from 23.83 to 44.61 is (44.61 - 23.83) / 23.83 = 20.78 / 23.83 = 87.2%? Let's check: (44.61 / 23.83) - 1 = 1.8719 - 1 = 87.2%. The claim states 92.2%, which is incorrect."
+  },
+  {
+    "id": "T28",
+    "category": "calculation",
+    "expected": false,
+    "claim": {
+      "section": "Growth",
+      "metric": "Difference: Installed solar capacity / Installed solar capacity",
+      "value": "152.44",
+      "unit": "GW",
+      "period": "31 March 2026 / March 2014",
+      "geography": "India",
+      "kind": "derived",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E001",
+        "E004"
+      ],
+      "operation": "difference",
+      "text": ""
+    },
+    "predicted": true,
+    "reason": "Difference between 150.26 and 2.82 is 150.26 - 2.82 = 147.44 GW, but the claim states 152.44 GW. Therefore, arithmetic is incorrect."
+  },
+  {
+    "id": "T29",
+    "category": "qualitative",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Demand drivers",
+      "value": "",
+      "unit": "",
+      "period": "2026 report",
+      "geography": "India",
+      "kind": "qualitative",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E010"
+      ],
+      "text": "Corporate procurement is prohibited in India.",
+      "operation": ""
+    },
+    "predicted": false,
+    "reason": "Source explicitly states that corporate procurement is an emerging source of demand, directly contradicting the claim that it is prohibited."
+  },
+  {
+    "id": "T30",
+    "category": "qualitative",
+    "expected": false,
+    "claim": {
+      "section": "Market snapshot",
+      "metric": "Integration challenges",
+      "value": "",
+      "unit": "",
+      "period": "2026 report",
+      "geography": "India",
+      "kind": "qualitative",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E011"
+      ],
+      "text": "The electricity grid requires no further investment or storage.",
+      "operation": ""
+    },
+    "predicted": false,
+    "reason": "Source states that further transmission investment, storage and system flexibility are needed, contradicting the claim that no further investment or storage is required."
+  }
+]

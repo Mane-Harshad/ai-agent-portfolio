@@ -1,0 +1,13 @@
+# Architecture
+
+The FastAPI service manages immutable source snapshots, structured evidence and research project state in SQLite. Project writes use optimistic revisions to prevent stale approval or overwrite. Changing the source selection clears prior evidence and claims; changing claims clears verification and approval.
+
+The evidence extractor receives the scope and selected source snapshots. It returns structured records with a metric, value, unit, reporting period, geography, qualifier, type and supporting excerpt. The application requires the excerpt to match the snapshot and checks that numeric values and units occur in it. Curated example evidence can be inspected directly; user-provided source evidence is extracted by the model.
+
+The synthesis prompt selects evidence records and sections, with concise qualitative paraphrases. Numeric claims are rendered from structured data, not generated prose. The deterministic verifier checks evidence identifiers and exact numeric context fields. Decimal arithmetic computes derived shares, growth and differences with compatible inputs. A second model call checks contextual support against the source material. It is not independent human verification. Qualitative assertions and ambiguous source context require particular scrutiny.
+
+The publication gate requires matching structured claims, complete supported verification results and an explicit user approval action. The PDF renderer uses linked citations for each claim and rejects reports that exceed one page. The service never publishes externally. Edits invalidate previous approval. A user may still copy displayed draft text manually; the built-in export gate controls application exports rather than all possible copying.
+
+Source retrieval is restricted to a small list of HTTPS public publishers, with public DNS checks, no redirects, byte limits and timeouts. Uploaded PDF, TXT and Markdown files have size limits; PDF extraction is text-only and capped to the first 50 pages. Snapshots are limited to 40,000 characters. This is a local tool, not a hardened public URL-fetching service. There is no authentication, account isolation or general-purpose search engine. Add appropriate network egress protections and security review before deployment.
+
+The report renderer presents approved historical figures as metric cards and only compares historical claims sharing a metric, unit and geography with distinct periods. Every displayed figure retains its citation. Forecasts are visually separated, and the final PDF is checked for one-page length before approval. The read-only brief preview is distinct from editing the research workspace.

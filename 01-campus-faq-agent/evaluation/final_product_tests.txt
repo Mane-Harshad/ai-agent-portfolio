@@ -1,0 +1,37 @@
+Final assembled product source — 6 December 2026
+Local unit/API tests using simulated providers; no live Gemini calls.
+
+test_bad_draft_shape (test_agent.GuardTests.test_bad_draft_shape) ... ok
+test_bad_review (test_agent.GuardTests.test_bad_review) ... ok
+test_corpus (test_agent.GuardTests.test_corpus) ... ok
+test_fabricated_quote (test_agent.GuardTests.test_fabricated_quote) ... ok
+test_fake_citation (test_agent.GuardTests.test_fake_citation) ... ok
+test_grounded_answer (test_agent.GuardTests.test_grounded_answer) ... ok
+test_injection_block (test_agent.GuardTests.test_injection_block) ... ok
+test_missing_part (test_agent.GuardTests.test_missing_part) ... ok
+test_model_refusal (test_agent.GuardTests.test_model_refusal) ... ok
+test_no_relevant_docs (test_agent.GuardTests.test_no_relevant_docs) ... ok
+test_offline_explicit (test_agent.GuardTests.test_offline_explicit) ... ok
+test_privacy_block (test_agent.GuardTests.test_privacy_block) ... ok
+test_provider_contract (test_agent.GuardTests.test_provider_contract) ... ok
+test_provider_error (test_agent.GuardTests.test_provider_error) ... ok
+test_retrieval (test_agent.GuardTests.test_retrieval) ... ok
+test_unsupported_claim (test_agent.GuardTests.test_unsupported_claim) ... ok
+test_api_refuses_empty (test_api.APITests.test_api_refuses_empty) ... ok
+test_ask (test_api.APITests.test_ask) ... ok
+test_invalid_feedback (test_api.APITests.test_invalid_feedback) ... ok
+test_pages (test_api.APITests.test_pages) ... ok
+test_private_evaluation (test_api.APITests.test_private_evaluation) ... ok
+test_saved_report (test_developer_viewer.DeveloperViewerTests.test_saved_report) ... ok
+test_viewer_does_not_require_api (test_developer_viewer.DeveloperViewerTests.test_viewer_does_not_require_api) ... ok
+test_checkpoint_resume (test_quota_resume.QuotaTests.test_checkpoint_resume) ... ok
+test_daily_not_retried (test_quota_resume.QuotaTests.test_daily_not_retried) ... ok
+test_retry_hint (test_quota_resume.QuotaTests.test_retry_hint) ... ok
+test_spacing (test_quota_resume.QuotaTests.test_spacing) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.061s
+
+OK
+
+JavaScript syntax check: node --check frontend/app.js — passed.

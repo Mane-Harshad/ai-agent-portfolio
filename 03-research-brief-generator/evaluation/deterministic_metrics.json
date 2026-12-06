@@ -1,0 +1,12 @@
+{
+  "deterministic": {
+    "total": 30,
+    "completed": 30,
+    "errors": 0,
+    "correct": 28,
+    "accuracy_all": 0.9333,
+    "error_detection_recall": 0.9091,
+    "false_acceptance_rate_completed_invalid": 0.0909,
+    "false_rejection_rate_completed_valid": 0.0
+  }
+}

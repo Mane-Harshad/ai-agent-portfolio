@@ -1,0 +1,14 @@
+{
+  "cases": 30,
+  "correct": 30,
+  "accuracy": 1.0,
+  "errors": 0,
+  "detection_cases": 21,
+  "detection_correct": 21,
+  "tp": 16,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0
+}

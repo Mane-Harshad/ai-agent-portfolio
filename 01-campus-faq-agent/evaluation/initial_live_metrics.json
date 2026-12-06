@@ -1,0 +1,20 @@
+{
+  "retriever": "semantic",
+  "model": "gemini-3.5-flash-lite",
+  "scoring": "automated proxy; manual review pending; baseline ignores citation requirement",
+  "modes": {
+    "rag": {
+      "total": 30,
+      "passed": 13,
+      "answerable": 20,
+      "answerable_passes": 8,
+      "unsupported": 10,
+      "correct_refusals": 5,
+      "false_refusals": 0,
+      "unsupported_answers": 0,
+      "errors": 17,
+      "retrieval_hits": 20,
+      "mean_latency_ms": 770.3
+    }
+  }
+}

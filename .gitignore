@@ -1,0 +1,40 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.envrc
+*.pem
+*.key
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Runtime state and raw input datasets
+**/data/runtime/
+**/data/raw/
+*.sqlite3
+*.sqlite3-*
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# Generated developer reports and intermediate recordings
+**/evaluation/report.html
+**/developer/evaluation-report.html
+**/demo/.capture/
+**/evaluation/checkpoint.json
+
+# Local tooling and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

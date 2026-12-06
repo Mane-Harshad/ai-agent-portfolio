@@ -1,0 +1,18 @@
+{
+  "dataset": "515K Hotel Reviews Data in Europe",
+  "creator": "Jiashen Liu",
+  "original_platform": "Booking.com",
+  "dataset_url": "https://www.kaggle.com/datasets/jiashenliu/515k-hotel-reviews-data-in-europe",
+  "license": "CC0 as reported by Microsoft ML for Beginners; verify underlying review redistribution conditions before publishing",
+  "license_reference": "https://github.com/microsoft/ML-For-Beginners/blob/main/6-NLP/4-Hotel-Reviews-1/README.md",
+  "retrieved_from": "https://huggingface.co/datasets/Dricz/515k-Hotel-Reviews-In-Europe/resolve/cdaea79962c5d667dd5177956ef0353001f6ade3/Hotel_Reviews.csv",
+  "input_sha256": "a4810c2757934f0a826a1b16a437eb67a38be45b1a22ad56772afce0b6c11af9",
+  "hotel_filter": "Britannia International Hotel Canary Wharf",
+  "display_property": "Historical hotel sample",
+  "eligible_count": 4529,
+  "sample_count": 100,
+  "seed": 42,
+  "sampling": "deduplicated eligible text, random sample without replacement, sorted by source row",
+  "privacy": "excluded common identifiers and short/long texts; removed nationality, tags and addresses; review free text must be manually checked before external processing",
+  "sample_sha256": "a484a4bf010f79271d76a7337463bc7b68fbcb5e7e48ef35061c5d7f14783425"
+}

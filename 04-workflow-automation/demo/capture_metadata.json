@@ -1,0 +1,11 @@
+{
+  "capture": "continuous browser recording of actual local application",
+  "run_id": "5c76a1f88b87",
+  "native_execution": "saved live tool trace",
+  "approval": "approved report viewed; review change and export lock demonstrated in disposable database only",
+  "duration_seconds": 120.0,
+  "raw_duration_seconds": 124.0,
+  "resolution": "1920x1080",
+  "fps": 30,
+  "audio": "none; English subtitle overlays"
+}

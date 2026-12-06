@@ -1,0 +1,34 @@
+[
+  {
+    "id": "D1",
+    "title": "IT department \u2014 About",
+    "url": "https://department.kjsieit.in/it/home.php",
+    "accessed": "2026-12-06",
+    "file": "D1.md",
+    "kind": "curated public-source summary"
+  },
+  {
+    "id": "D2",
+    "title": "B.Tech IT \u2014 Programme information",
+    "url": "https://kjsit.somaiya.edu.in/en/programme/information-technology-engineering/",
+    "accessed": "2026-12-06",
+    "file": "D2.md",
+    "kind": "curated public-source summary"
+  },
+  {
+    "id": "D3",
+    "title": "IT department \u2014 Infrastructure",
+    "url": "https://department.kjsieit.in/it/infrastructure.php",
+    "accessed": "2026-12-06",
+    "file": "D3.md",
+    "kind": "curated public-source summary"
+  },
+  {
+    "id": "D4",
+    "title": "IT department \u2014 Departmental portals",
+    "url": "https://department.kjsieit.in/it/departmentalportals.php",
+    "accessed": "2026-12-06",
+    "file": "D4.md",
+    "kind": "curated public-source summary"
+  }
+]

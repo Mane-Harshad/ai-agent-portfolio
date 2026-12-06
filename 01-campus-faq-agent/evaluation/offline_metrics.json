@@ -1,0 +1,20 @@
+{
+  "retriever": "lexical",
+  "model": null,
+  "scoring": "automated proxy; manual review pending; baseline ignores citation requirement",
+  "modes": {
+    "offline": {
+      "total": 30,
+      "passed": 19,
+      "answerable": 20,
+      "answerable_passes": 9,
+      "unsupported": 10,
+      "correct_refusals": 10,
+      "false_refusals": 11,
+      "unsupported_answers": 0,
+      "errors": 0,
+      "retrieval_hits": 20,
+      "mean_latency_ms": 0.0
+    }
+  }
+}

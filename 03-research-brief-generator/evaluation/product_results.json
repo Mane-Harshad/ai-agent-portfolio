@@ -1,0 +1,348 @@
+{
+  "id": "solar-market",
+  "scope": {
+    "topic": "Solar energy market",
+    "geography": "India",
+    "period": "FY 2025-26 and outlook",
+    "objective": "Market overview",
+    "audience": "Business professionals"
+  },
+  "sources": [
+    {
+      "id": "S001",
+      "title": "India ranks third globally in renewable energy installed capacity",
+      "publisher": "Ministry of New and Renewable Energy / PIB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2250039&lang=2&reg=3",
+      "published": "2026-04-08",
+      "retrieved": "2026-12-07",
+      "kind": "Curated source summary",
+      "text": "India's installed solar capacity was 150.26 GW on 31 March 2026. India's solar capacity additions were 44.61 GW in FY 2025-26 and 23.83 GW in FY 2024-25. Installed solar capacity in India was 2.82 GW in March 2014. India's solar module manufacturing capacity was approximately 172 GW on 31 March 2026. Distributed solar contributed 16.3 GW of FY 2025-26 solar capacity additions. The government lowered GST on renewable energy devices and manufacturing parts from 12% to 5%, effective 22 September 2025. The release identifies rooftop and agricultural solar as components of distributed capacity additions.",
+      "notes": "Dated paraphrased summary of selected figures in the release, not a verbatim archive. Capacity is not market revenue."
+    },
+    {
+      "id": "S002",
+      "title": "India Renewable Energy Market Report 2026 \u2014 Executive summary",
+      "publisher": "International Energy Agency",
+      "url": "https://www.iea.org/reports/india-renewable-energy-market-report-2026/executive-summary",
+      "published": "2026",
+      "retrieved": "2026-12-07",
+      "kind": "Curated source summary",
+      "text": "The IEA forecasts India's installed solar PV capacity to exceed 350 GW by 2030 in its main case. The IEA projects India's renewable electricity capacity at around 530 GW by 2030. The IEA expects India's distributed solar PV capacity for self-consumption to exceed 100 GW by 2030. Corporate procurement and household self-consumption are emerging sources of demand. Further transmission investment, storage and system flexibility are needed to integrate variable renewable power. Forecasts depend on modelling assumptions and differ from Central Electricity Authority projections.",
+      "notes": "Paraphrased selected findings; IEA report CC BY 4.0. Forward-looking figures are projections, not observed outcomes."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E001",
+      "source_id": "S001",
+      "metric": "Installed solar capacity",
+      "value": "150.26",
+      "unit": "GW",
+      "period": "31 March 2026",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "excerpt": "India's installed solar capacity was 150.26 GW on 31 March 2026."
+    },
+    {
+      "id": "E002",
+      "source_id": "S001",
+      "metric": "Solar capacity additions",
+      "value": "44.61",
+      "unit": "GW",
+      "period": "FY 2025-26",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "excerpt": "India's solar capacity additions were 44.61 GW in FY 2025-26 and 23.83 GW in FY 2024-25."
+    },
+    {
+      "id": "E003",
+      "source_id": "S001",
+      "metric": "Solar capacity additions",
+      "value": "23.83",
+      "unit": "GW",
+      "period": "FY 2024-25",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "excerpt": "India's solar capacity additions were 44.61 GW in FY 2025-26 and 23.83 GW in FY 2024-25."
+    },
+    {
+      "id": "E004",
+      "source_id": "S001",
+      "metric": "Installed solar capacity",
+      "value": "2.82",
+      "unit": "GW",
+      "period": "March 2014",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "excerpt": "Installed solar capacity in India was 2.82 GW in March 2014."
+    },
+    {
+      "id": "E005",
+      "source_id": "S001",
+      "metric": "Solar module manufacturing capacity",
+      "value": "172",
+      "unit": "GW",
+      "period": "31 March 2026",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "approximate",
+      "excerpt": "India's solar module manufacturing capacity was approximately 172 GW on 31 March 2026."
+    },
+    {
+      "id": "E006",
+      "source_id": "S001",
+      "metric": "Distributed solar additions",
+      "value": "16.3",
+      "unit": "GW",
+      "period": "FY 2025-26",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "excerpt": "Distributed solar contributed 16.3 GW of FY 2025-26 solar capacity additions."
+    },
+    {
+      "id": "E007",
+      "source_id": "S002",
+      "metric": "Installed solar PV capacity",
+      "value": "350",
+      "unit": "GW",
+      "period": "2030",
+      "geography": "India",
+      "kind": "forecast",
+      "qualifier": "over",
+      "excerpt": "The IEA forecasts India's installed solar PV capacity to exceed 350 GW by 2030 in its main case."
+    },
+    {
+      "id": "E008",
+      "source_id": "S002",
+      "metric": "Renewable electricity capacity",
+      "value": "530",
+      "unit": "GW",
+      "period": "2030",
+      "geography": "India",
+      "kind": "forecast",
+      "qualifier": "approximate",
+      "excerpt": "The IEA projects India's renewable electricity capacity at around 530 GW by 2030."
+    },
+    {
+      "id": "E009",
+      "source_id": "S002",
+      "metric": "Distributed solar PV capacity for self-consumption",
+      "value": "100",
+      "unit": "GW",
+      "period": "2030",
+      "geography": "India",
+      "kind": "forecast",
+      "qualifier": "over",
+      "excerpt": "The IEA expects India's distributed solar PV capacity for self-consumption to exceed 100 GW by 2030."
+    },
+    {
+      "id": "E010",
+      "source_id": "S002",
+      "metric": "Demand drivers",
+      "value": "",
+      "unit": "",
+      "period": "2026 report",
+      "geography": "India",
+      "kind": "qualitative",
+      "qualifier": "exact",
+      "excerpt": "Corporate procurement and household self-consumption are emerging sources of demand."
+    },
+    {
+      "id": "E011",
+      "source_id": "S002",
+      "metric": "Integration challenges",
+      "value": "",
+      "unit": "",
+      "period": "2026 report",
+      "geography": "India",
+      "kind": "qualitative",
+      "qualifier": "exact",
+      "excerpt": "Further transmission investment, storage and system flexibility are needed to integrate variable renewable power."
+    },
+    {
+      "id": "E012",
+      "source_id": "S001",
+      "metric": "Distributed solar segments",
+      "value": "",
+      "unit": "",
+      "period": "FY 2025-26",
+      "geography": "India",
+      "kind": "qualitative",
+      "qualifier": "exact",
+      "excerpt": "The release identifies rooftop and agricultural solar as components of distributed capacity additions."
+    }
+  ],
+  "claims": [
+    {
+      "section": "Market snapshot",
+      "metric": "Installed solar capacity",
+      "value": "150.26",
+      "unit": "GW",
+      "period": "31 March 2026",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E001"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    {
+      "section": "Growth",
+      "metric": "Solar capacity additions",
+      "value": "44.61",
+      "unit": "GW",
+      "period": "FY 2025-26",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E002"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    {
+      "section": "Market snapshot",
+      "metric": "Solar module manufacturing capacity",
+      "value": "172",
+      "unit": "GW",
+      "period": "31 March 2026",
+      "geography": "India",
+      "kind": "historical",
+      "qualifier": "approximate",
+      "evidence_ids": [
+        "E005"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    {
+      "section": "Outlook",
+      "metric": "Installed solar PV capacity",
+      "value": "350",
+      "unit": "GW",
+      "period": "2030",
+      "geography": "India",
+      "kind": "forecast",
+      "qualifier": "over",
+      "evidence_ids": [
+        "E007"
+      ],
+      "text": "",
+      "operation": ""
+    },
+    {
+      "section": "Opportunities",
+      "metric": "Demand drivers",
+      "value": "",
+      "unit": "",
+      "period": "2026 report",
+      "geography": "India",
+      "kind": "qualitative",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E010"
+      ],
+      "text": "Corporate procurement and household self-consumption represent emerging demand drivers.",
+      "operation": ""
+    },
+    {
+      "section": "Risks",
+      "metric": "Integration challenges",
+      "value": "",
+      "unit": "",
+      "period": "2026 report",
+      "geography": "India",
+      "kind": "qualitative",
+      "qualifier": "exact",
+      "evidence_ids": [
+        "E011"
+      ],
+      "text": "Additional transmission investment, storage, and system flexibility are required to integrate variable renewable power.",
+      "operation": ""
+    }
+  ],
+  "verification": [
+    {
+      "id": "C01",
+      "status": "supported",
+      "reason": "The claim precisely matches the source excerpt regarding installed solar capacity in India on 31 March 2026."
+    },
+    {
+      "id": "C02",
+      "status": "supported",
+      "reason": "The claim matches the solar capacity additions for India in FY 2025-26 as stated in the source."
+    },
+    {
+      "id": "C03",
+      "status": "supported",
+      "reason": "The claim matches the approximate solar module manufacturing capacity for India on 31 March 2026."
+    },
+    {
+      "id": "C04",
+      "status": "supported",
+      "reason": "The claim correctly reflects the IEA forecast that India's solar PV capacity will exceed 350 GW by 2030."
+    },
+    {
+      "id": "C05",
+      "status": "supported",
+      "reason": "The qualitative claim accurately reflects the source statement that corporate procurement and household self-consumption are emerging sources of demand."
+    },
+    {
+      "id": "C06",
+      "status": "supported",
+      "reason": "The qualitative claim accurately reflects the source statement regarding transmission investment, storage, and system flexibility needs."
+    }
+  ],
+  "approved": true,
+  "history": [
+    {
+      "event": "Curated source summaries and evidence prepared",
+      "at": "2026-12-06T20:03:20+00:00"
+    },
+    {
+      "event": "Brief generated",
+      "at": "2026-12-06T20:04:55+00:00"
+    },
+    {
+      "event": "Claims verified",
+      "at": "2026-12-06T20:05:00+00:00"
+    },
+    {
+      "event": "Claim verification completed",
+      "at": "2026-12-06T20:07:41+00:00"
+    },
+    {
+      "event": "Claim verification completed",
+      "at": "2026-12-06T20:08:44+00:00"
+    },
+    {
+      "event": "Brief edited",
+      "at": "2026-12-06T20:09:19+00:00"
+    },
+    {
+      "event": "Claim verification completed",
+      "at": "2026-12-06T20:09:27+00:00"
+    },
+    {
+      "event": "Brief approved by user",
+      "at": "2026-12-06T20:09:37+00:00"
+    },
+    {
+      "event": "Claim verification completed",
+      "at": "2026-12-06T20:18:11+00:00"
+    },
+    {
+      "event": "Brief approved by user",
+      "at": "2026-12-06T20:18:20+00:00"
+    }
+  ],
+  "revision": 11
+}

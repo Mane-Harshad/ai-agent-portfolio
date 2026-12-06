@@ -1,0 +1,1009 @@
+[
+  {
+    "id": "T01",
+    "category": "Valid records",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "40",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "0",
+        "expected_delivery": "2026-12-15",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": []
+  },
+  {
+    "id": "T02",
+    "category": "Valid records",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "20",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "0",
+        "expected_delivery": "2026-12-15",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": []
+  },
+  {
+    "id": "T03",
+    "category": "Valid records",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "100",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "0",
+        "expected_delivery": "2026-12-15",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": []
+  },
+  {
+    "id": "T04",
+    "category": "Valid records",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "40",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "0",
+        "expected_delivery": "2026-12-07",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": []
+  },
+  {
+    "id": "T05",
+    "category": "Valid records",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "40",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "40",
+        "expected_delivery": "2026-12-15",
+        "order_status": "Completed",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": []
+  },
+  {
+    "id": "T06",
+    "category": "Inventory",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "0",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "0",
+        "expected_delivery": "2026-12-15",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": [
+      {
+        "row": 2,
+        "type": "out_of_stock",
+        "field": "current_stock"
+      }
+    ]
+  },
+  {
+    "id": "T07",
+    "category": "Inventory",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "19",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "0",
+        "expected_delivery": "2026-12-15",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": [
+      {
+        "row": 2,
+        "type": "low_inventory",
+        "field": "current_stock"
+      }
+    ]
+  },
+  {
+    "id": "T08",
+    "category": "Inventory",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "101",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "0",
+        "expected_delivery": "2026-12-15",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": [
+      {
+        "row": 2,
+        "type": "overstock",
+        "field": "current_stock"
+      }
+    ]
+  },
+  {
+    "id": "T09",
+    "category": "Inventory",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "1",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "0",
+        "expected_delivery": "2026-12-15",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": [
+      {
+        "row": 2,
+        "type": "low_inventory",
+        "field": "current_stock"
+      }
+    ]
+  },
+  {
+    "id": "T10",
+    "category": "Inventory",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "150",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "0",
+        "expected_delivery": "2026-12-15",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": [
+      {
+        "row": 2,
+        "type": "overstock",
+        "field": "current_stock"
+      }
+    ]
+  },
+  {
+    "id": "T11",
+    "category": "Inventory",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "110",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "0",
+        "expected_delivery": "2026-12-15",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 120,
+      "stale_days": 30
+    },
+    "expected": []
+  },
+  {
+    "id": "T12",
+    "category": "Procurement",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "40",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "0",
+        "expected_delivery": "2026-12-06",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": [
+      {
+        "row": 2,
+        "type": "overdue_delivery",
+        "field": "expected_delivery"
+      }
+    ]
+  },
+  {
+    "id": "T13",
+    "category": "Procurement",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "40",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "20",
+        "expected_delivery": "2026-12-15",
+        "order_status": "Completed",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": [
+      {
+        "row": 2,
+        "type": "incomplete_delivery",
+        "field": "received_quantity"
+      }
+    ]
+  },
+  {
+    "id": "T14",
+    "category": "Procurement",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "40",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "41",
+        "expected_delivery": "2026-12-15",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": [
+      {
+        "row": 2,
+        "type": "excess_receipt",
+        "field": "received_quantity"
+      }
+    ]
+  },
+  {
+    "id": "T15",
+    "category": "Procurement",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "40",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "1",
+        "expected_delivery": "2026-12-15",
+        "order_status": "Cancelled",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": [
+      {
+        "row": 2,
+        "type": "cancelled_receipt",
+        "field": "received_quantity"
+      }
+    ]
+  },
+  {
+    "id": "T16",
+    "category": "Procurement",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "40",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "40",
+        "expected_delivery": "2026-12-15",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": [
+      {
+        "row": 2,
+        "type": "open_fully_received",
+        "field": "order_status"
+      }
+    ]
+  },
+  {
+    "id": "T17",
+    "category": "Data quality",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "-5",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "0",
+        "expected_delivery": "2026-12-15",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": [
+      {
+        "row": 2,
+        "type": "invalid_number",
+        "field": "current_stock"
+      }
+    ]
+  },
+  {
+    "id": "T18",
+    "category": "Data quality",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "40",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "0",
+        "expected_delivery": "bad",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": [
+      {
+        "row": 2,
+        "type": "invalid_date",
+        "field": "expected_delivery"
+      }
+    ]
+  },
+  {
+    "id": "T19",
+    "category": "Data quality",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "",
+        "current_stock": "40",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "0",
+        "expected_delivery": "2026-12-15",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": [
+      {
+        "row": 2,
+        "type": "missing_value",
+        "field": "supplier"
+      }
+    ]
+  },
+  {
+    "id": "T20",
+    "category": "Data quality",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "40",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "0",
+        "expected_delivery": "2026-12-15",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      },
+      {
+        "row": 3,
+        "record_id": "INV001",
+        "sku": "SKU002",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "40",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "0",
+        "expected_delivery": "2026-12-15",
+        "order_status": "In transit",
+        "last_updated": "2026-12-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": [
+      {
+        "row": 2,
+        "type": "duplicate_record",
+        "field": "record_id"
+      },
+      {
+        "row": 3,
+        "type": "duplicate_record",
+        "field": "record_id"
+      }
+    ]
+  },
+  {
+    "id": "T21",
+    "category": "Data quality",
+    "rows": [
+      {
+        "row": 2,
+        "record_id": "INV001",
+        "sku": "SKU001",
+        "product_name": "Synthetic item",
+        "category": "Accessories",
+        "supplier": "Fictional supplier",
+        "current_stock": "40",
+        "reorder_level": "20",
+        "maximum_stock": "100",
+        "unit_cost": "12.50",
+        "purchase_order_id": "PO001",
+        "ordered_quantity": "40",
+        "received_quantity": "0",
+        "expected_delivery": "2026-12-15",
+        "order_status": "In transit",
+        "last_updated": "2026-10-01"
+      }
+    ],
+    "config": {
+      "reporting_date": "2026-12-07",
+      "workflow": "full",
+      "rules": {
+        "out_of_stock": true,
+        "low_inventory": true,
+        "overstock": true,
+        "overdue_delivery": true,
+        "order_consistency": true,
+        "stale_record": true
+      },
+      "grace_days": 0,
+      "overstock_percent": 100,
+      "stale_days": 30
+    },
+    "expected": [
+      {
+        "row": 2,
+        "type": "stale_record",
+        "field": "last_updated"
+      }
+    ]
+  },
+  {
+    "id": "T22",
+    "category": "Tool validation",
+    "operation": "unknown_tool",
+    "expected": "rejected"
+  },
+  {
+    "id": "T23",
+    "category": "Tool validation",
+    "operation": "invalid_args",
+    "expected": "rejected"
+  },
+  {
+    "id": "T24",
+    "category": "Tool validation",
+    "operation": "premature_summary",
+    "expected": "rejected"
+  },
+  {
+    "id": "T25",
+    "category": "Tool validation",
+    "operation": "required_tool",
+    "expected": "completed"
+  },
+  {
+    "id": "T26",
+    "category": "Failure recovery",
+    "operation": "provider_failure",
+    "expected": "local"
+  },
+  {
+    "id": "T27",
+    "category": "Failure recovery",
+    "operation": "tool_failure",
+    "expected": "incomplete"
+  },
+  {
+    "id": "T28",
+    "category": "Failure recovery",
+    "operation": "resume",
+    "expected": "ready"
+  },
+  {
+    "id": "T29",
+    "category": "Note validation",
+    "operation": "fabricated_id",
+    "expected": "rejected"
+  },
+  {
+    "id": "T30",
+    "category": "Note validation",
+    "operation": "invented_number",
+    "expected": "rejected"
+  }
+]

@@ -1,0 +1,462 @@
+[
+  {
+    "id": "T01",
+    "category": "Valid records",
+    "mode": "deterministic",
+    "expected": [],
+    "actual": [],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T02",
+    "category": "Valid records",
+    "mode": "deterministic",
+    "expected": [],
+    "actual": [],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T03",
+    "category": "Valid records",
+    "mode": "deterministic",
+    "expected": [],
+    "actual": [],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T04",
+    "category": "Valid records",
+    "mode": "deterministic",
+    "expected": [],
+    "actual": [],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T05",
+    "category": "Valid records",
+    "mode": "deterministic",
+    "expected": [],
+    "actual": [],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T06",
+    "category": "Inventory",
+    "mode": "deterministic",
+    "expected": [
+      {
+        "row": 2,
+        "type": "out_of_stock",
+        "field": "current_stock"
+      }
+    ],
+    "actual": [
+      {
+        "row": 2,
+        "type": "out_of_stock",
+        "field": "current_stock"
+      }
+    ],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T07",
+    "category": "Inventory",
+    "mode": "deterministic",
+    "expected": [
+      {
+        "row": 2,
+        "type": "low_inventory",
+        "field": "current_stock"
+      }
+    ],
+    "actual": [
+      {
+        "row": 2,
+        "type": "low_inventory",
+        "field": "current_stock"
+      }
+    ],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T08",
+    "category": "Inventory",
+    "mode": "deterministic",
+    "expected": [
+      {
+        "row": 2,
+        "type": "overstock",
+        "field": "current_stock"
+      }
+    ],
+    "actual": [
+      {
+        "row": 2,
+        "type": "overstock",
+        "field": "current_stock"
+      }
+    ],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T09",
+    "category": "Inventory",
+    "mode": "deterministic",
+    "expected": [
+      {
+        "row": 2,
+        "type": "low_inventory",
+        "field": "current_stock"
+      }
+    ],
+    "actual": [
+      {
+        "row": 2,
+        "type": "low_inventory",
+        "field": "current_stock"
+      }
+    ],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T10",
+    "category": "Inventory",
+    "mode": "deterministic",
+    "expected": [
+      {
+        "row": 2,
+        "type": "overstock",
+        "field": "current_stock"
+      }
+    ],
+    "actual": [
+      {
+        "row": 2,
+        "type": "overstock",
+        "field": "current_stock"
+      }
+    ],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T11",
+    "category": "Inventory",
+    "mode": "deterministic",
+    "expected": [],
+    "actual": [],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T12",
+    "category": "Procurement",
+    "mode": "deterministic",
+    "expected": [
+      {
+        "row": 2,
+        "type": "overdue_delivery",
+        "field": "expected_delivery"
+      }
+    ],
+    "actual": [
+      {
+        "row": 2,
+        "type": "overdue_delivery",
+        "field": "expected_delivery"
+      }
+    ],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T13",
+    "category": "Procurement",
+    "mode": "deterministic",
+    "expected": [
+      {
+        "row": 2,
+        "type": "incomplete_delivery",
+        "field": "received_quantity"
+      }
+    ],
+    "actual": [
+      {
+        "row": 2,
+        "type": "incomplete_delivery",
+        "field": "received_quantity"
+      }
+    ],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T14",
+    "category": "Procurement",
+    "mode": "deterministic",
+    "expected": [
+      {
+        "row": 2,
+        "type": "excess_receipt",
+        "field": "received_quantity"
+      }
+    ],
+    "actual": [
+      {
+        "row": 2,
+        "type": "excess_receipt",
+        "field": "received_quantity"
+      }
+    ],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T15",
+    "category": "Procurement",
+    "mode": "deterministic",
+    "expected": [
+      {
+        "row": 2,
+        "type": "cancelled_receipt",
+        "field": "received_quantity"
+      }
+    ],
+    "actual": [
+      {
+        "row": 2,
+        "type": "cancelled_receipt",
+        "field": "received_quantity"
+      }
+    ],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T16",
+    "category": "Procurement",
+    "mode": "deterministic",
+    "expected": [
+      {
+        "row": 2,
+        "type": "open_fully_received",
+        "field": "order_status"
+      }
+    ],
+    "actual": [
+      {
+        "row": 2,
+        "type": "open_fully_received",
+        "field": "order_status"
+      }
+    ],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T17",
+    "category": "Data quality",
+    "mode": "deterministic",
+    "expected": [
+      {
+        "row": 2,
+        "type": "invalid_number",
+        "field": "current_stock"
+      }
+    ],
+    "actual": [
+      {
+        "row": 2,
+        "type": "invalid_number",
+        "field": "current_stock"
+      }
+    ],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T18",
+    "category": "Data quality",
+    "mode": "deterministic",
+    "expected": [
+      {
+        "row": 2,
+        "type": "invalid_date",
+        "field": "expected_delivery"
+      }
+    ],
+    "actual": [
+      {
+        "row": 2,
+        "type": "invalid_date",
+        "field": "expected_delivery"
+      }
+    ],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T19",
+    "category": "Data quality",
+    "mode": "deterministic",
+    "expected": [
+      {
+        "row": 2,
+        "type": "missing_value",
+        "field": "supplier"
+      }
+    ],
+    "actual": [
+      {
+        "row": 2,
+        "type": "missing_value",
+        "field": "supplier"
+      }
+    ],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T20",
+    "category": "Data quality",
+    "mode": "deterministic",
+    "expected": [
+      {
+        "row": 2,
+        "type": "duplicate_record",
+        "field": "record_id"
+      },
+      {
+        "row": 3,
+        "type": "duplicate_record",
+        "field": "record_id"
+      }
+    ],
+    "actual": [
+      {
+        "row": 2,
+        "type": "duplicate_record",
+        "field": "record_id"
+      },
+      {
+        "row": 3,
+        "type": "duplicate_record",
+        "field": "record_id"
+      }
+    ],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T21",
+    "category": "Data quality",
+    "mode": "deterministic",
+    "expected": [
+      {
+        "row": 2,
+        "type": "stale_record",
+        "field": "last_updated"
+      }
+    ],
+    "actual": [
+      {
+        "row": 2,
+        "type": "stale_record",
+        "field": "last_updated"
+      }
+    ],
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T22",
+    "category": "Tool validation",
+    "mode": "simulated regression",
+    "expected": "rejected",
+    "actual": "rejected",
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T23",
+    "category": "Tool validation",
+    "mode": "simulated regression",
+    "expected": "rejected",
+    "actual": "rejected",
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T24",
+    "category": "Tool validation",
+    "mode": "simulated regression",
+    "expected": "rejected",
+    "actual": "rejected",
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T25",
+    "category": "Tool validation",
+    "mode": "simulated regression",
+    "expected": "completed",
+    "actual": "completed",
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T26",
+    "category": "Failure recovery",
+    "mode": "simulated regression",
+    "expected": "local",
+    "actual": "local",
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T27",
+    "category": "Failure recovery",
+    "mode": "simulated regression",
+    "expected": "incomplete",
+    "actual": "incomplete",
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T28",
+    "category": "Failure recovery",
+    "mode": "simulated regression",
+    "expected": "ready",
+    "actual": "ready",
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T29",
+    "category": "Note validation",
+    "mode": "simulated regression",
+    "expected": "rejected",
+    "actual": "rejected",
+    "correct": true,
+    "error": null
+  },
+  {
+    "id": "T30",
+    "category": "Note validation",
+    "mode": "simulated regression",
+    "expected": "rejected",
+    "actual": "rejected",
+    "correct": true,
+    "error": null
+  }
+]

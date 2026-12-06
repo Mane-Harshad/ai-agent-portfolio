@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "total": 30,
+    "completed": 30,
+    "errors": 0,
+    "correct": 25,
+    "accuracy_all": 0.8333,
+    "error_detection_recall": 0.7727,
+    "false_acceptance_rate_completed_invalid": 0.2273,
+    "false_rejection_rate_completed_valid": 0.0
+  },
+  "hybrid": {
+    "total": 30,
+    "completed": 30,
+    "errors": 0,
+    "correct": 30,
+    "accuracy_all": 1.0,
+    "error_detection_recall": 1.0,
+    "false_acceptance_rate_completed_invalid": 0.0,
+    "false_rejection_rate_completed_valid": 0.0
+  }
+}
