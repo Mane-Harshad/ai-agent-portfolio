@@ -30,6 +30,8 @@ flowchart LR
 
 ## Demonstration
 
+https://github.com/user-attachments/assets/13067f24-b27a-4772-938e-c2d842ac1012
+
 [Watch the product demonstration](demo/campus-faq-demo.mp4) — a two-minute captioned walkthrough showcasing live AI responses, source citations, suggested questions, refusal behaviour, knowledge base exploration and evaluation results.
 
 [Grounded answer](docs/images/grounded-answer.png) · [Refusal](docs/images/refusal.png) · [Knowledge base](docs/images/knowledge-base.png) · [Evaluation report](docs/images/evaluation-report.png)
