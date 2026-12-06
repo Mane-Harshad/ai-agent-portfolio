@@ -108,6 +108,8 @@ Automated tests: `python -m pytest -q` (local and simulated provider fixtures on
 
 ## Demonstration
 
+https://github.com/user-attachments/assets/8df0c575-089f-48d2-890a-cbcbc58d0f71
+
 [Watch the two-minute product walkthrough](demo/research-intelligence-demo.mp4). Includes a fresh contextual verification. Claim revision and export gating are demonstrated in an isolated database copy.
 
 ![Overview](docs/images/overview.png)
