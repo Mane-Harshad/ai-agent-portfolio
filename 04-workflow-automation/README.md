@@ -116,6 +116,8 @@ The application is intended for local single-user operation. Public hosting, aut
 
 ## Demonstration
 
+https://github.com/user-attachments/assets/2a3b93d9-55b1-4715-b647-559c250ae265
+
 [Watch the two-minute product walkthrough](demo/workflow-intelligence-demo.mp4). The recording shows saved live tool results. Review changes and export gating occur only in an isolated database copy.
 
 ![Overview](docs/images/overview.png)
