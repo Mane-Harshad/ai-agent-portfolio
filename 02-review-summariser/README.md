@@ -77,11 +77,11 @@ Run local tests with `python -m unittest discover -s tests -v`. View saved evalu
 
 ## Demonstration
 
-https://github.com/user-attachments/assets/ea469fb0-5c06-4432-b533-c83f4f8d5403
+https://github.com/user-attachments/assets/2036fbff-a7ba-42c2-b893-c50c2c927a77
 
-[Download the demonstration (MP4)](https://github.com/Mane-Harshad/ai-agent-portfolio/raw/main/02-review-summariser/demo/review-intelligence-demo.mp4) — a two-minute captioned walkthrough showcasing review analytics, evidence-linked insights, response generation and human-in-the-loop approval.
+[Download the demonstration (MP4)](https://github.com/Mane-Harshad/ai-agent-portfolio/raw/main/02-review-summariser/demo/review-intelligence-demo.mp4) — a two-minute walkthrough with English captions and synthesized English narration showcasing review analytics, evidence-linked insights, response generation and human-in-the-loop approval.
 
-The demonstration uses recorded live analysis results and a fresh AI-generated response. Editing, approval and export are demonstrated in an isolated database copy.
+The demonstration uses recorded live analysis results and a fresh AI-generated response. Editing, approval and export are demonstrated in an isolated database copy; automated demonstration actions do not constitute actual human approval.
 
 ## Screenshots
 

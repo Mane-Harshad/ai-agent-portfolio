@@ -38,3 +38,6 @@ htmlcov/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local video-production metadata
+**/demo/capture_metadata.json

@@ -108,9 +108,9 @@ Automated tests: `python -m pytest -q` (local and simulated provider fixtures on
 
 ## Demonstration
 
-https://github.com/user-attachments/assets/8df0c575-089f-48d2-890a-cbcbc58d0f71
+https://github.com/user-attachments/assets/081cece6-825a-4d64-8de2-45eff3b2cd03
 
-[Download the demonstration (MP4)](https://github.com/Mane-Harshad/ai-agent-portfolio/raw/main/03-research-brief-generator/demo/research-intelligence-demo.mp4). Includes a fresh contextual verification. Claim revision and export gating are demonstrated in an isolated database copy.
+[Download the demonstration (MP4)](https://github.com/Mane-Harshad/ai-agent-portfolio/raw/main/03-research-brief-generator/demo/research-intelligence-demo.mp4). Two-minute walkthrough with English captions and synthesized English narration. Includes a fresh contextual verification. Claim revision and export gating are demonstrated in an isolated database copy.
 
 ![Overview](docs/images/overview.png)
 

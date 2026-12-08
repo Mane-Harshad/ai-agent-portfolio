@@ -28,7 +28,7 @@ Four standalone AI applications demonstrating document-grounded question answeri
 | Research Intelligence | [Watch demonstration](03-research-brief-generator/README.md#demonstration) | [One-page market brief (PDF)](03-research-brief-generator/docs/market-brief.pdf) · [Markdown brief](03-research-brief-generator/docs/market-brief.md) |
 | Workflow Intelligence | [Watch demonstration](04-workflow-automation/README.md#demonstration) | [Status report (PDF)](04-workflow-automation/docs/operations-report.pdf) · [Exception workbook](04-workflow-automation/docs/operations-report.xlsx) · [Status note](04-workflow-automation/docs/operations-report.md) |
 
-The videos are continuous screen recordings with English captions. They demonstrate actual application workflows and recorded results.
+Each two-minute demonstration showcases actual application workflows and recorded results.
 
 ## Evaluation highlights
 

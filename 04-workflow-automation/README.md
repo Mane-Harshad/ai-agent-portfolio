@@ -116,9 +116,9 @@ The application is intended for local single-user operation. Public hosting, aut
 
 ## Demonstration
 
-https://github.com/user-attachments/assets/2a3b93d9-55b1-4715-b647-559c250ae265
+https://github.com/user-attachments/assets/55f9a332-7999-4276-b790-67e1f661fd10
 
-[Download the demonstration (MP4)](https://github.com/Mane-Harshad/ai-agent-portfolio/raw/main/04-workflow-automation/demo/workflow-intelligence-demo.mp4). The recording shows saved live tool results. Review changes and export gating occur only in an isolated database copy.
+[Download the demonstration (MP4)](https://github.com/Mane-Harshad/ai-agent-portfolio/raw/main/04-workflow-automation/demo/workflow-intelligence-demo.mp4). Two-minute walkthrough with English captions and synthesized English narration. The recording shows saved live tool results. Review changes and export gating occur only in an isolated database copy.
 
 ![Overview](docs/images/overview.png)
 
