@@ -30,7 +30,7 @@ flowchart LR
 
 ## Demonstration
 
-https://github.com/user-attachments/assets/13067f24-b27a-4772-938e-c2d842ac1012
+https://github.com/user-attachments/assets/c9c7b3da-a9b9-4ec4-a9f6-68e1bc65748b
 
 [Download the demonstration (MP4)](https://github.com/Mane-Harshad/ai-agent-portfolio/raw/main/01-campus-faq-agent/demo/campus-faq-demo.mp4) — a two-minute captioned walkthrough showcasing live AI responses, source citations, suggested questions, refusal behaviour, knowledge base exploration and evaluation results.
 
