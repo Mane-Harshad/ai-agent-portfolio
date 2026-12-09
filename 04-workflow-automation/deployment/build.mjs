@@ -1,0 +1,16 @@
+import {cpSync, mkdirSync, readFileSync, writeFileSync, rmSync} from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {join} from 'node:path';
+const root=fileURLToPath(new URL('../',import.meta.url));
+if(process.env.VERCEL==='1' && readFileSync(join(root,'vercel.json'),'utf8').includes('replace-with-render-host.invalid'))throw Error('Set the actual Render service URL in vercel.json before deploying.');
+const out=join(root,'dist');rmSync(out,{recursive:true,force:true});mkdirSync(out,{recursive:true});
+cpSync(join(root,'frontend'),out,{recursive:true});
+let html=readFileSync(join(out,'index.html'),'utf8');
+html=html.replace('</head>','<link rel="stylesheet" href="/public-demo.css"></head>').replace('<script src="/app.js" defer>','<script src="/public-demo.js" defer></script><script src="/app.js" defer>');
+writeFileSync(join(out,'index.html'),html);
+for(const file of ['public-demo.js','public-demo.css'])cpSync(join(root,'deployment',file),join(out,file));
+const assets=join(out,'demo-assets');mkdirSync(assets);
+cpSync(join(root,'deployment','snapshot.json'),join(assets,'state.json'));
+for(const file of ['inventory_operations.xlsx','inventory_template.xlsx'])cpSync(join(root,'data',file),join(assets,file));
+for(const fmt of ['pdf','xlsx','md'])cpSync(join(root,'docs','operations-report.'+fmt),join(assets,'operations-report.'+fmt));
+console.log('Static public demo built:',out);
