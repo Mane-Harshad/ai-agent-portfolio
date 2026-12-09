@@ -69,14 +69,14 @@ The recorded results correspond to the original evaluated application configurat
 | AI | Google Gemini, structured generation, native function calling |
 | Retrieval | MiniLM, Sentence Transformers and FAISS (local); ONNX Runtime and NumPy (public Campus FAQ) |
 | Data and reporting | SQLite, openpyxl, ReportLab and source-document processing libraries where applicable |
-| Deployment | Vercel, Render; GitHub Pages planned for the portfolio website |
+| Deployment | Vercel, Render; GitHub Pages  |
 | Evaluation | Controlled test datasets, recorded CSV/JSON outcomes and local regression tests |
 
 ## Deployment architecture
 
 ```mermaid
 flowchart TD
-    P[AI Agent Portfolio Website<br/>GitHub Pages - planned]
+    P[AI Agent Portfolio Website<br/>GitHub Pages]
     P --> C[Campus FAQ<br/>Vercel]
     P --> R[Review Intelligence<br/>Vercel]
     P --> S[Research Intelligence<br/>Vercel]
