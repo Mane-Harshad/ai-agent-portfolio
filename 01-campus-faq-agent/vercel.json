@@ -4,7 +4,7 @@
   "buildCommand": "node deployment/build.mjs",
   "outputDirectory": "dist",
   "rewrites": [
-    {"source": "/api/:path*", "destination": "https://replace-with-render-host.invalid/api/:path*"}
+    {"source": "/api/:path*", "destination": "https://campus-faq-api.onrender.com/api/:path*"}
   ],
   "headers": [
     {"source": "/api/:path*", "headers": [{"key":"Cache-Control","value":"no-store"}]}
