@@ -4,7 +4,7 @@ Four standalone AI applications demonstrating document-grounded question answeri
 
 Each project includes a live web application, technical documentation, structured evaluation evidence, failure analysis and a two-minute product demonstration.
 
-**[Explore the AI Agent Portfolio Website](https://mane-harshad.github.io/ai-agent-portfolio/)** — GitHub Pages deployment pending.
+**[Explore the AI Agent Portfolio Website](https://mane-harshad.github.io/ai-agent-portfolio/)**
 
 ## Projects
 
@@ -17,15 +17,11 @@ Each project includes a live web application, technical documentation, structure
 
 ## Application previews
 
-Click a screenshot to open the live application.
-
 | Campus FAQ | Review Intelligence |
 | --- | --- |
 | [![Campus FAQ](01-campus-faq-agent/docs/images/campus-assistant.png)](https://campus-faq-ten.vercel.app/) | [![Review Intelligence](02-review-summariser/docs/images/overview.png)](https://review-intelligence-gules.vercel.app/) |
 | **Research Intelligence** | **Workflow Intelligence** |
 | [![Research Intelligence](03-research-brief-generator/docs/images/overview.png)](https://research-intelligence-roan.vercel.app/) | [![Workflow Intelligence](04-workflow-automation/docs/images/overview.png)](https://workflow-intelligence-nine.vercel.app/) |
-
-The Review Intelligence screenshot shows the original historical review analysis. The public application initially presents a clearly labelled fictional sample and supports analysis of permitted user-supplied reviews.
 
 ## Demonstrations and deliverables
 
