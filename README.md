@@ -87,7 +87,7 @@ flowchart TD
     WA --> G
 ```
 
-Each application has an independently hosted static frontend on Vercel and a FastAPI backend on Render. Static resources, sample data or recorded results (as applicable) are accessible while the backend starts. Live operations use server-side AI credentials, bounded execution and isolated temporary visitor workspaces where applicable. The static portfolio website is intended to link all four applications through GitHub Pages, with GitHub Actions handling its planned deployment.
+Each application has an independently hosted static frontend on Vercel and a FastAPI backend on Render. Static resources, sample data or recorded results (as applicable) are accessible while the backend starts. Live operations use server-side AI credentials, bounded execution and isolated temporary visitor workspaces where applicable. The portfolio landing page is hosted on GitHub Pages directly from the root of the `main` branch, providing a central entry point to all four deployed applications.
 
 Project-specific hosting configuration, limits and deployment tests are documented separately: [Campus FAQ](01-campus-faq-agent/docs/DEPLOYMENT.md) · [Review Intelligence](02-review-summariser/docs/DEPLOYMENT.md) · [Research Intelligence](03-research-brief-generator/docs/DEPLOYMENT.md) · [Workflow Intelligence](04-workflow-automation/docs/DEPLOYMENT.md).
 
@@ -104,7 +104,7 @@ ai-agent-portfolio/
 └── README.md
 ```
 
-Each project has its own dependencies, configuration, source code, evaluation files, documentation and demonstration. The applications run independently. The root `index.html` is the portfolio landing page, prepared for GitHub Pages.
+Each project has its own dependencies, configuration, source code, evaluation files, documentation and demonstration. The applications run independently. The root `index.html` serves as the portfolio landing page hosted on GitHub Pages.
 
 ## Local development
 
