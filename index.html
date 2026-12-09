@@ -184,7 +184,7 @@ html:not(.motion) *{transition:none!important;animation:none!important}
 
 <section class="head" id="projects" data-scene="0">
   <h2>Four agents, four real problems</h2>
-  <p class="intro">Each runs on its own and comes with source code, documentation, recorded test results and a two-minute product demonstration.</p>
+  <p class="intro">Each is independently deployed and comes with source code, documentation, recorded test results and a two-minute product demonstration.</p>
 </section>
 
 <section class="project" id="faq" data-scene="1" style="--c:#2563eb">
@@ -194,7 +194,7 @@ html:not(.motion) *{transition:none!important;animation:none!important}
     <p><strong>Problem:</strong> General chatbots can invent plausible campus information.</p>
     <p><strong>What it demonstrates:</strong> Grounding, retrieval and refusal behaviour</p>
     <ol class="flow" aria-label="How Campus FAQ works"><li style="--i:0">Question</li><li style="--i:1">Safeguards</li><li style="--i:2">Semantic retrieval</li><li style="--i:3">Gemini answer</li><li style="--i:4">Evidence check</li><li style="--i:5">Cite or refuse</li></ol>
-    <p class="stack">Built with Python, FastAPI, Gemini, Sentence Transformers, FAISS.</p>
+    <p class="stack">Built with Python, FastAPI, Gemini, Sentence Transformers, FAISS; quantized MiniLM via ONNX Runtime and NumPy in the cloud.</p>
     <div class="actions">
       <a class="btn solid" href="https://campus-faq-ten.vercel.app/" target="_blank" rel="noopener">Launch application<svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
       <a class="btn" href="https://github.com/Mane-Harshad/ai-agent-portfolio/blob/main/01-campus-faq-agent/README.md#demonstration" target="_blank" rel="noopener" aria-label="Watch the 2-minute demo"><svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/></svg>Watch demo</a>
@@ -211,7 +211,7 @@ html:not(.motion) *{transition:none!important;animation:none!important}
 <section class="project flip" id="reviews" data-scene="2" style="--c:#2563eb">
   <div class="panel">
     <h3>Review Intelligence</h3>
-    <p class="lead">Turns 100 public hotel reviews into evidence-linked themes and reply drafts that a person must approve before export.</p>
+    <p class="lead">Turns hotel reviews into evidence-linked themes and reply drafts requiring human approval before export. Evaluated on 100 historical reviews; the live application uses a separate fictional sample.</p>
     <p><strong>Problem:</strong> Hospitality teams get feedback as unstructured text that is slow to sort and answer.</p>
     <p><strong>What it demonstrates:</strong> Prompt design, evaluation and human-in-the-loop</p>
     <ol class="flow" aria-label="How Review Intelligence works"><li style="--i:0">Review CSV</li><li style="--i:1">Privacy review</li><li style="--i:2">AI analysis</li><li style="--i:3">Evidence check</li><li style="--i:4">Draft reply</li><li style="--i:5">Human approval</li></ol>
@@ -314,7 +314,7 @@ html:not(.motion) *{transition:none!important;animation:none!important}
 
 <section class="solid-bg" data-scene="0">
   <h2>Responsible by design</h2>
-  <p class="intro">These applications are available as controlled public deployments and independently executable local applications. They are not production-grade services. Recorded results don't guarantee correctness on new inputs.</p>
+  <p class="intro">These applications are available as controlled public deployments and independently executable local applications, not production-grade services. Public workspaces are temporary where applicable, with bounded AI usage. Recorded results do not guarantee correctness on new inputs.</p>
   <div class="principles">
     <div><h3>Evidence</h3><p>Answers, themes and claims are checked against source material.</p></div>
     <div><h3>Refusal</h3><p>The campus assistant declines when the evidence is insufficient.</p></div>
@@ -325,7 +325,7 @@ html:not(.motion) *{transition:none!important;animation:none!important}
 
 <section id="skills" data-scene="0">
   <h2>Tools and skills used</h2>
-  <ul id="cloud"><li>Python</li><li>FastAPI</li><li>Gemini API</li><li>RAG</li><li>FAISS</li><li>Sentence Transformers</li><li>Function calling</li><li>Structured output</li><li>Prompt design</li><li>SQLite</li><li>Pydantic</li><li>openpyxl</li><li>ReportLab</li><li>PyMuPDF</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Evaluation</li><li>Human review</li></ul>
+  <ul id="cloud"><li>Python</li><li>FastAPI</li><li>Gemini API</li><li>RAG</li><li>FAISS</li><li>Sentence Transformers</li><li>ONNX Runtime</li><li>NumPy</li><li>Function calling</li><li>Structured output</li><li>Prompt design</li><li>SQLite</li><li>Pydantic</li><li>openpyxl</li><li>ReportLab</li><li>PyMuPDF</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Vercel</li><li>Render</li><li>GitHub Pages</li><li>Evaluation</li><li>Human review</li></ul>
 </section>
 </main>
 <footer id="contact">
