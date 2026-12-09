@@ -1,1 +1,1 @@
-{"$schema":"https://openapi.vercel.sh/vercel.json","framework":null,"buildCommand":"node deployment/build.mjs","outputDirectory":"dist","rewrites":[{"source":"/api/:path*","destination":"https://replace-with-render-host.invalid/api/:path*"}]}
+{"$schema":"https://openapi.vercel.sh/vercel.json","framework":null,"buildCommand":"node deployment/build.mjs","outputDirectory":"dist","rewrites":[{"source":"/api/:path*","destination":"https://review-intelligence-api-4mm5.onrender.com/api/:path*"}]}
