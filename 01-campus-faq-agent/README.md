@@ -60,7 +60,7 @@ See [architecture](docs/ARCHITECTURE.md) for the original application and [deplo
 
 https://github.com/user-attachments/assets/c9c7b3da-a9b9-4ec4-a9f6-68e1bc65748b
 
-[Download the demonstration (MP4)](https://github.com/Mane-Harshad/ai-agent-portfolio/raw/main/01-campus-faq-agent/demo/campus-faq-demo.mp4) — a two-minute product demonstration with English captions and synthesized English narration showcasing live AI responses, source citations, suggested questions, refusal behaviour, knowledge base exploration and evaluation results.
+[Download the demonstration (MP4)](https://github.com/Mane-Harshad/ai-agent-portfolio/raw/main/01-campus-faq-agent/demo/campus-faq-demo.mp4) — a two-minute product demonstration showcasing live AI responses, source citations, suggested questions, refusal behaviour, knowledge base exploration and evaluation results.
 
 ## Public deployment
 

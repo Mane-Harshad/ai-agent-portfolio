@@ -61,7 +61,7 @@ See [architecture](docs/ARCHITECTURE.md) for the original application and [deplo
 
 https://github.com/user-attachments/assets/2036fbff-a7ba-42c2-b893-c50c2c927a77
 
-[Download the demonstration (MP4)](https://github.com/Mane-Harshad/ai-agent-portfolio/raw/main/02-review-summariser/demo/review-intelligence-demo.mp4) — a two-minute product demonstration with English captions and synthesized English narration showcasing review analytics, evidence-linked insights, response generation and human-in-the-loop approval.
+[Download the demonstration (MP4)](https://github.com/Mane-Harshad/ai-agent-portfolio/raw/main/02-review-summariser/demo/review-intelligence-demo.mp4) — a two-minute product demonstration showcasing review analytics, evidence-linked insights, response generation and human-in-the-loop approval.
 
 The demonstration uses recorded live analysis results and a fresh AI-generated response. Editing, approval and export are demonstrated in an isolated database copy; automated demonstration actions do not constitute actual human approval.
 
