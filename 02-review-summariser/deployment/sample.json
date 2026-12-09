@@ -1,0 +1,576 @@
+{
+  "reviews": [
+    {
+      "id": "R001",
+      "review_text": "Friendly reception and a clean room.",
+      "rating": 9.0,
+      "rating_scale": 10.0,
+      "property": "Fictional hotel sample",
+      "source_row": "1",
+      "review_date": "",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Friendly reception"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "clean room"
+          }
+        ]
+      },
+      "draft": "Thank you for your feedback. We appreciate your kind comments about the reception and cleanliness.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R002",
+      "review_text": "The room was noisy at night and the mattress was uncomfortable.",
+      "rating": 3.0,
+      "rating_scale": 10.0,
+      "property": "Fictional hotel sample",
+      "source_row": "2",
+      "review_date": "",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "noisy at night"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "mattress was uncomfortable"
+          }
+        ]
+      },
+      "draft": "Thank you for sharing your experience. We are sorry that the noise and mattress comfort affected your stay.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R003",
+      "review_text": "Excellent breakfast but the check-in queue was slow.",
+      "rating": 7.0,
+      "rating_scale": 10.0,
+      "property": "Fictional hotel sample",
+      "source_row": "3",
+      "review_date": "",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Food & beverages",
+            "sentiment": "positive",
+            "evidence": "Excellent breakfast"
+          },
+          {
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "check-in queue was slow"
+          }
+        ]
+      },
+      "draft": "Thank you for your feedback. We appreciate your comments about breakfast and apologize for the wait at check-in.",
+      "status": "pending",
+      "revision": 1
+    },
+    {
+      "id": "R004",
+      "review_text": "Convenient location near public transport.",
+      "rating": 9.0,
+      "rating_scale": 10.0,
+      "property": "Fictional hotel sample",
+      "source_row": "4",
+      "review_date": "",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Convenient location near public transport"
+          }
+        ]
+      },
+      "draft": null,
+      "status": "not drafted",
+      "revision": 0
+    },
+    {
+      "id": "R005",
+      "review_text": "The bathroom was not clean.",
+      "rating": 3.0,
+      "rating_scale": 10.0,
+      "property": "Fictional hotel sample",
+      "source_row": "5",
+      "review_date": "",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "bathroom was not clean"
+          }
+        ]
+      },
+      "draft": null,
+      "status": "not drafted",
+      "revision": 0
+    },
+    {
+      "id": "R006",
+      "review_text": "Good value for the price and comfortable beds.",
+      "rating": 9.0,
+      "rating_scale": 10.0,
+      "property": "Fictional hotel sample",
+      "source_row": "6",
+      "review_date": "",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Price & value",
+            "sentiment": "positive",
+            "evidence": "Good value for the price"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "comfortable beds"
+          }
+        ]
+      },
+      "draft": null,
+      "status": "not drafted",
+      "revision": 0
+    },
+    {
+      "id": "R007",
+      "review_text": "The wireless internet disconnected frequently.",
+      "rating": 4.0,
+      "rating_scale": 10.0,
+      "property": "Fictional hotel sample",
+      "source_row": "7",
+      "review_date": "",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "wireless internet disconnected frequently"
+          }
+        ]
+      },
+      "draft": null,
+      "status": "not drafted",
+      "revision": 0
+    },
+    {
+      "id": "R008",
+      "review_text": "Helpful staff but the room felt cramped.",
+      "rating": 6.0,
+      "rating_scale": 10.0,
+      "property": "Fictional hotel sample",
+      "source_row": "8",
+      "review_date": "",
+      "analysis": {
+        "sentiment": "mixed",
+        "aspects": [
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Helpful staff"
+          },
+          {
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "room felt cramped"
+          }
+        ]
+      },
+      "draft": null,
+      "status": "not drafted",
+      "revision": 0
+    },
+    {
+      "id": "R009",
+      "review_text": "Breakfast was served in the dining room.",
+      "rating": 5.0,
+      "rating_scale": 10.0,
+      "property": "Fictional hotel sample",
+      "source_row": "9",
+      "review_date": "",
+      "analysis": {
+        "sentiment": "neutral",
+        "aspects": [
+          {
+            "theme": "Food & beverages",
+            "sentiment": "neutral",
+            "evidence": "Breakfast was served in the dining room"
+          }
+        ]
+      },
+      "draft": null,
+      "status": "not drafted",
+      "revision": 0
+    },
+    {
+      "id": "R010",
+      "review_text": "Quick check-in and spotless bathroom.",
+      "rating": 10.0,
+      "rating_scale": 10.0,
+      "property": "Fictional hotel sample",
+      "source_row": "10",
+      "review_date": "",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Booking & check-in",
+            "sentiment": "positive",
+            "evidence": "Quick check-in"
+          },
+          {
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "spotless bathroom"
+          }
+        ]
+      },
+      "draft": null,
+      "status": "not drafted",
+      "revision": 0
+    },
+    {
+      "id": "R011",
+      "review_text": "The price felt high for the facilities provided.",
+      "rating": 4.0,
+      "rating_scale": 10.0,
+      "property": "Fictional hotel sample",
+      "source_row": "11",
+      "review_date": "",
+      "analysis": {
+        "sentiment": "negative",
+        "aspects": [
+          {
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "price felt high for the facilities provided"
+          }
+        ]
+      },
+      "draft": null,
+      "status": "not drafted",
+      "revision": 0
+    },
+    {
+      "id": "R012",
+      "review_text": "The pool was pleasant and the staff were attentive.",
+      "rating": 9.0,
+      "rating_scale": 10.0,
+      "property": "Fictional hotel sample",
+      "source_row": "12",
+      "review_date": "",
+      "analysis": {
+        "sentiment": "positive",
+        "aspects": [
+          {
+            "theme": "Facilities & amenities",
+            "sentiment": "positive",
+            "evidence": "pool was pleasant"
+          },
+          {
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "staff were attentive"
+          }
+        ]
+      },
+      "draft": null,
+      "status": "not drafted",
+      "revision": 0
+    }
+  ],
+  "metrics": {
+    "total": 12,
+    "analyzed": 12,
+    "rating": 6.5,
+    "scale": 10.0,
+    "sentiments": {
+      "positive": 5,
+      "negative": 4,
+      "neutral": 1,
+      "mixed": 2
+    },
+    "themes": [
+      {
+        "theme": "Cleanliness & hygiene",
+        "count": 3,
+        "positive": 2,
+        "negative": 1,
+        "neutral": 0,
+        "review_ids": [
+          "R001",
+          "R005",
+          "R010"
+        ],
+        "examples": [
+          {
+            "id": "R001",
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "clean room"
+          },
+          {
+            "id": "R005",
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "negative",
+            "evidence": "bathroom was not clean"
+          },
+          {
+            "id": "R010",
+            "theme": "Cleanliness & hygiene",
+            "sentiment": "positive",
+            "evidence": "spotless bathroom"
+          }
+        ]
+      },
+      {
+        "theme": "Room comfort",
+        "count": 3,
+        "positive": 1,
+        "negative": 2,
+        "neutral": 0,
+        "review_ids": [
+          "R002",
+          "R006",
+          "R008"
+        ],
+        "examples": [
+          {
+            "id": "R002",
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "noisy at night"
+          },
+          {
+            "id": "R002",
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "mattress was uncomfortable"
+          },
+          {
+            "id": "R006",
+            "theme": "Room comfort",
+            "sentiment": "positive",
+            "evidence": "comfortable beds"
+          },
+          {
+            "id": "R008",
+            "theme": "Room comfort",
+            "sentiment": "negative",
+            "evidence": "room felt cramped"
+          }
+        ]
+      },
+      {
+        "theme": "Staff & service",
+        "count": 3,
+        "positive": 3,
+        "negative": 0,
+        "neutral": 0,
+        "review_ids": [
+          "R001",
+          "R008",
+          "R012"
+        ],
+        "examples": [
+          {
+            "id": "R001",
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Friendly reception"
+          },
+          {
+            "id": "R008",
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "Helpful staff"
+          },
+          {
+            "id": "R012",
+            "theme": "Staff & service",
+            "sentiment": "positive",
+            "evidence": "staff were attentive"
+          }
+        ]
+      },
+      {
+        "theme": "Booking & check-in",
+        "count": 2,
+        "positive": 1,
+        "negative": 1,
+        "neutral": 0,
+        "review_ids": [
+          "R003",
+          "R010"
+        ],
+        "examples": [
+          {
+            "id": "R003",
+            "theme": "Booking & check-in",
+            "sentiment": "negative",
+            "evidence": "check-in queue was slow"
+          },
+          {
+            "id": "R010",
+            "theme": "Booking & check-in",
+            "sentiment": "positive",
+            "evidence": "Quick check-in"
+          }
+        ]
+      },
+      {
+        "theme": "Facilities & amenities",
+        "count": 2,
+        "positive": 1,
+        "negative": 1,
+        "neutral": 0,
+        "review_ids": [
+          "R007",
+          "R012"
+        ],
+        "examples": [
+          {
+            "id": "R007",
+            "theme": "Facilities & amenities",
+            "sentiment": "negative",
+            "evidence": "wireless internet disconnected frequently"
+          },
+          {
+            "id": "R012",
+            "theme": "Facilities & amenities",
+            "sentiment": "positive",
+            "evidence": "pool was pleasant"
+          }
+        ]
+      },
+      {
+        "theme": "Food & beverages",
+        "count": 2,
+        "positive": 1,
+        "negative": 0,
+        "neutral": 1,
+        "review_ids": [
+          "R003",
+          "R009"
+        ],
+        "examples": [
+          {
+            "id": "R003",
+            "theme": "Food & beverages",
+            "sentiment": "positive",
+            "evidence": "Excellent breakfast"
+          },
+          {
+            "id": "R009",
+            "theme": "Food & beverages",
+            "sentiment": "neutral",
+            "evidence": "Breakfast was served in the dining room"
+          }
+        ]
+      },
+      {
+        "theme": "Price & value",
+        "count": 2,
+        "positive": 1,
+        "negative": 1,
+        "neutral": 0,
+        "review_ids": [
+          "R006",
+          "R011"
+        ],
+        "examples": [
+          {
+            "id": "R006",
+            "theme": "Price & value",
+            "sentiment": "positive",
+            "evidence": "Good value for the price"
+          },
+          {
+            "id": "R011",
+            "theme": "Price & value",
+            "sentiment": "negative",
+            "evidence": "price felt high for the facilities provided"
+          }
+        ]
+      },
+      {
+        "theme": "Location & accessibility",
+        "count": 1,
+        "positive": 1,
+        "negative": 0,
+        "neutral": 0,
+        "review_ids": [
+          "R004"
+        ],
+        "examples": [
+          {
+            "id": "R004",
+            "theme": "Location & accessibility",
+            "sentiment": "positive",
+            "evidence": "Convenient location near public transport"
+          }
+        ]
+      }
+    ],
+    "statuses": {
+      "pending": 3,
+      "not drafted": 9
+    }
+  },
+  "insights": {
+    "summary": "The fictional reviews illustrate strengths in service and cleanliness alongside concerns about comfort and facilities. Mixed feedback shows why individual aspects matter.",
+    "strengths": [
+      {
+        "text": "Guests describe friendly or helpful staff.",
+        "review_ids": [
+          "R001",
+          "R008",
+          "R012"
+        ]
+      }
+    ],
+    "improvements": [
+      {
+        "text": "Room comfort deserves attention, including noise and mattress comfort.",
+        "review_ids": [
+          "R002",
+          "R008"
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "text": "Consider inspecting room comfort and wireless connectivity.",
+        "review_ids": [
+          "R002",
+          "R007",
+          "R008"
+        ]
+      }
+    ]
+  },
+  "privacy_confirmed": false,
+  "fingerprint": "d1a058aeace1bdd2957ff0f0a22d59ec4aeb94effca82762e5e3b397644dcd47",
+  "property": "Fictional hotel sample"
+}

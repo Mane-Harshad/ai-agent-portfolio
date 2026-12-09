@@ -9,7 +9,6 @@ data/raw/
 *.sqlite3-*
 evaluation/report.html
 demo/.capture/
-data/runtime/
-data/runtime/reviews.sqlite3
-data/raw/
-.pytest_cache/
+
+# Public frontend build
+dist/
