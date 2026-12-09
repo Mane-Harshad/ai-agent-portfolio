@@ -6,6 +6,8 @@ Campus FAQ helps students find information about academic programmes, department
 
 [![Campus Assistant](docs/images/campus-assistant.png)](https://campus-faq-ten.vercel.app/)
 
+Additional application screenshots are available in [`docs/images/`](docs/images/).
+
 ## Features
 
 - Natural-language questions with source-linked answers and expandable supporting evidence.
@@ -59,8 +61,6 @@ See [architecture](docs/ARCHITECTURE.md) for the original application and [deplo
 https://github.com/user-attachments/assets/c9c7b3da-a9b9-4ec4-a9f6-68e1bc65748b
 
 [Download the demonstration (MP4)](https://github.com/Mane-Harshad/ai-agent-portfolio/raw/main/01-campus-faq-agent/demo/campus-faq-demo.mp4) — a two-minute product demonstration with English captions and synthesized English narration showcasing live AI responses, source citations, suggested questions, refusal behaviour, knowledge base exploration and evaluation results.
-
-[Grounded answer](docs/images/grounded-answer.png) · [Refusal](docs/images/refusal.png) · [Knowledge base](docs/images/knowledge-base.png) · [Evaluation report](docs/images/evaluation-report.png)
 
 ## Public deployment
 
