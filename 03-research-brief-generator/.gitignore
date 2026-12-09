@@ -6,6 +6,7 @@ __pycache__/
 *.pyc
 .pytest_cache/
 data/runtime/
-data/runtime/research.sqlite3
 evaluation/report.html
 
+# Public frontend build
+dist/

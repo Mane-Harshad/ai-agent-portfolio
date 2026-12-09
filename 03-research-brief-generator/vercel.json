@@ -1,0 +1,1 @@
+{"$schema":"https://openapi.vercel.sh/vercel.json","framework":null,"buildCommand":"node deployment/build.mjs","outputDirectory":"dist","rewrites":[{"source":"/api/:path*","destination":"https://replace-with-render-host.invalid/api/:path*"}]}
