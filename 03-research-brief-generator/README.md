@@ -58,7 +58,7 @@ See [architecture](docs/ARCHITECTURE.md) for the original application and [deplo
 
 https://github.com/user-attachments/assets/081cece6-825a-4d64-8de2-45eff3b2cd03
 
-[Download the demonstration (MP4)](https://github.com/Mane-Harshad/ai-agent-portfolio/raw/main/03-research-brief-generator/demo/research-intelligence-demo.mp4) — a two-minute product demonstration with English captions and synthesized English narration. Includes a fresh contextual verification. Claim revision and export gating are demonstrated in an isolated database copy.
+[Download the demonstration (MP4)](https://github.com/Mane-Harshad/ai-agent-portfolio/raw/main/03-research-brief-generator/demo/research-intelligence-demo.mp4) — a two-minute product demonstration includes a fresh contextual verification. Claim revision and export gating are demonstrated in an isolated database copy.
 
 ## Public deployment
 
