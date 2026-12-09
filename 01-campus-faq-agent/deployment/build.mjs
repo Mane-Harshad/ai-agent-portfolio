@@ -1,0 +1,23 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const dist=path.join(root,'dist');
+const assets=path.join(dist,'assets');
+await fs.rm(dist,{recursive:true,force:true});
+await fs.mkdir(assets,{recursive:true});
+for(const name of ['app.js','style.css','icons.svg','favicon.svg'])await fs.copyFile(path.join(root,'frontend',name),path.join(assets,name));
+for(const name of ['public-demo.js','public-demo.css','sources.json'])await fs.copyFile(path.join(root,'deployment',name),path.join(assets,name));
+function replaceOnce(text,old,next){if(text.split(old).length!==2)throw new Error('Expected one frontend anchor: '+old);return text.replace(old,next)}
+let html=await fs.readFile(path.join(root,'frontend','index.html'),'utf8');
+html=replaceOnce(html,'<script defer src="/assets/app.js"></script>','<link rel="stylesheet" href="/assets/public-demo.css"><script defer src="/assets/public-demo.js"></script><script defer src="/assets/app.js"></script>');
+html=replaceOnce(html,'<form id="askform">','<p class="public-status" id="publicStatus" role="status" aria-live="polite">Connecting to the assistant…</p><form id="askform">');
+html=replaceOnce(html,'Feedback stores only your rating and related resource references locally.','Answer results are held temporarily in server memory for delivery, not saved as chat histories. Feedback contributes to temporary anonymous aggregate counts. Public requests are limited.');
+await fs.writeFile(path.join(dist,'index.html'),html);
+let app=await fs.readFile(path.join(assets,'app.js'),'utf8');
+app=replaceOnce(app,'async function api(path,body){','async function api(path,body){if(window.campusPublicApi)return window.campusPublicApi(path,body);');
+app=replaceOnce(app,'function friendlyError(content,q){','function friendlyError(content,q,detail){');
+app=replaceOnce(app,"content.querySelector('.bubble').textContent='Unable to respond right now. Please try again.';","content.querySelector('.bubble').textContent=detail||'Unable to respond right now. Please try again.';");
+app=replaceOnce(app,'}catch{friendlyError(content,q)}finally{','}catch(e){friendlyError(content,q,e instanceof Error?e.message:undefined)}finally{');
+await fs.writeFile(path.join(assets,'app.js'),app);
+console.log('Public Campus FAQ frontend built in dist/');

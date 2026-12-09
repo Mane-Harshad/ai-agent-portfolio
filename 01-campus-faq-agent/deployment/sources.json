@@ -1,0 +1,162 @@
+[
+  {
+    "id": "D1",
+    "title": "IT department — About",
+    "url": "https://department.kjsieit.in/it/home.php",
+    "accessed": "2026-12-06",
+    "file": "D1.md",
+    "kind": "curated public-source summary",
+    "sections": [
+      {
+        "id": "D1.1",
+        "heading": "Programme history and autonomy",
+        "text": "The IT department began in 2001. It offered B.E. in Information Technology from 2001–02 through 2020–21 and has offered B.Tech. in Information Technology under autonomous status since 2021–22."
+      },
+      {
+        "id": "D1.2",
+        "heading": "Research areas and technologies",
+        "text": "Department research and innovation include healthcare, agriculture, automation and security applications using AI, machine learning, IoT, big data, blockchain and cloud computing."
+      },
+      {
+        "id": "D1.3",
+        "heading": "Curriculum design and industry input",
+        "text": "The Board of Studies, internal faculty, external academic specialists, industry professionals and alumni contribute to curriculum design."
+      },
+      {
+        "id": "D1.4",
+        "heading": "Intake and seat capacity",
+        "text": "The department lists an intake of 45 in 2001–02, 60 from 2002–03 and 120 from 2023–24. The figures are historical published intake, not a guarantee of current admission availability."
+      },
+      {
+        "id": "D1.5",
+        "heading": "Professional bodies and councils",
+        "text": "The department lists CSI (Computer Society of India), IET (Institution of Engineering and Technology) and IIC (Institution Innovation Council)."
+      },
+      {
+        "id": "D1.6",
+        "heading": "Student development and practical exposure",
+        "text": "The department emphasizes practical projects, internships, workshops, seminars, industrial visits and student competitions."
+      },
+      {
+        "id": "D1.7",
+        "heading": "Department vision and mission",
+        "text": "The department aims to develop skilled IT professionals and socially responsible citizens, with engineering problem-solving, professional ethics, interpersonal skills and lifelong learning."
+      }
+    ]
+  },
+  {
+    "id": "D2",
+    "title": "B.Tech IT — Programme information",
+    "url": "https://kjsit.somaiya.edu.in/en/programme/information-technology-engineering/",
+    "accessed": "2026-12-06",
+    "file": "D2.md",
+    "kind": "curated public-source summary",
+    "sections": [
+      {
+        "id": "D2.1",
+        "heading": "Degree duration and study mode",
+        "text": "The B.Tech. IT programme is a four-year, full-time bachelor's degree."
+      },
+      {
+        "id": "D2.2",
+        "heading": "Programme code and campus location",
+        "text": "The programme code is ST2207. The campus is Sion, Mumbai."
+      },
+      {
+        "id": "D2.3",
+        "heading": "Career paths and jobs",
+        "text": "Listed career options include data scientist, database administrator, software engineer, cybersecurity analyst, mobile application developer and IT consultant."
+      },
+      {
+        "id": "D2.4",
+        "heading": "Semester III and IV subjects",
+        "text": "The published curriculum lists Data Structures and Analysis and Database Management System in semester III; Computer Networks, Operating Systems and Automata Theory in semester IV."
+      },
+      {
+        "id": "D2.5",
+        "heading": "Semester V and VI subjects",
+        "text": "The published curriculum lists Internet Programming and Cryptography and Network Security in semester V; Cloud Computing and Services and Data Mining and Business Intelligence in semester VI."
+      },
+      {
+        "id": "D2.6",
+        "heading": "Semester VII and VIII subjects",
+        "text": "The published curriculum lists Artificial Intelligence and Infrastructure Security in semester VII; Big Data Analytics and Internet of Everything in semester VIII."
+      }
+    ]
+  },
+  {
+    "id": "D3",
+    "title": "IT department — Infrastructure",
+    "url": "https://department.kjsieit.in/it/infrastructure.php",
+    "accessed": "2026-12-06",
+    "file": "D3.md",
+    "kind": "curated public-source summary",
+    "sections": [
+      {
+        "id": "D3.1",
+        "heading": "Web Technology Laboratory location",
+        "text": "Web Technology Laboratory L02 is in Grishma."
+      },
+      {
+        "id": "D3.2",
+        "heading": "Software Engineering Laboratory location",
+        "text": "Software Engineering Laboratory L04 is in Grishma."
+      },
+      {
+        "id": "D3.3",
+        "heading": "Database Management System Laboratory location",
+        "text": "Database Management System Laboratory L05 is in Vasant."
+      },
+      {
+        "id": "D3.4",
+        "heading": "Advanced Computing Laboratory location",
+        "text": "Advanced Computing Laboratory L06 is in Vasant."
+      },
+      {
+        "id": "D3.5",
+        "heading": "Computing Network and Communication Laboratory location",
+        "text": "Computing Network and Communication Laboratory L07 is in Vasant."
+      },
+      {
+        "id": "D3.6",
+        "heading": "Advanced Programming Laboratory location",
+        "text": "Advanced Programming Laboratory L08 is in Vasant."
+      },
+      {
+        "id": "D3.7",
+        "heading": "Project Laboratory location and equipment",
+        "text": "Project Laboratory L10 is in Hemant. Listed equipment includes a projector, printer, IoT kits and a 3D printer."
+      }
+    ]
+  },
+  {
+    "id": "D4",
+    "title": "IT department — Departmental portals",
+    "url": "https://department.kjsieit.in/it/departmentalportals.php",
+    "accessed": "2026-12-06",
+    "file": "D4.md",
+    "kind": "curated public-source summary",
+    "sections": [
+      {
+        "id": "D4.1",
+        "heading": "Student information portal",
+        "text": "The department lists the Student Information Management System at https://www.kjsieit.in/."
+      },
+      {
+        "id": "D4.2",
+        "heading": "Event management portal",
+        "text": "The Event Management System is listed at https://ems.kjsieit.in/."
+      },
+      {
+        "id": "D4.3",
+        "heading": "Data structures visualization tool",
+        "text": "The Data Structures Visualization Tool is listed at https://learndsa.kjsieit.in/."
+      },
+      {
+        "id": "D4.4",
+        "heading": "IoT learning portal",
+        "text": "The IoT Portal is listed at https://learniot.kjsieit.in/."
+      }
+    ]
+  }
+]
