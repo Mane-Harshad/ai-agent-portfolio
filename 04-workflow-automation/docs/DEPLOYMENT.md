@@ -1,41 +1,63 @@
-# Public demonstration deployment
+# Public deployment
 
-The public site uses a static Vercel build and a restricted FastAPI service on Render. The original local application (`backend.main:app`) is unchanged in capability. Do not expose that unrestricted entry point publicly.
+The Vercel static frontend contains the genuine recorded synthetic workflow and approved reports. It remains usable when the Render API is sleeping. The separate public API (`backend.public_demo:app`) supports temporary visitor workflows without accessing the local SQLite database. The full local application continues to run with `backend.main:app`.
 
 ## Public capabilities
 
-The static site includes the recorded, approved synthetic workflow (100 records, 46 findings), source records, and the three approved report downloads. This content remains usable if the live service is sleeping or unavailable. The historical AI-requested tool trace is recorded evidence, not a new API execution.
+- Inspect recorded results (100 records, 46 findings), original source records and seven historical model-requested tool calls. The original reports are available as static downloads.
+- Import permitted non-confidential Excel or UTF-8 CSV files, preview worksheets, map columns, validate records and configure deterministic rules.
+- Run deterministic checks, or opt into Gemini-assisted tool execution when configured. AI requests run in a background thread; the interface polls for completion. Required checks still run if Gemini fails, with a separately labelled local note where appropriate.
+- Inspect a run's own input snapshot, review exceptions, edit the note, explicitly approve the current revision and export PDF, Excel or Markdown. Approval is invalidated by later edits. The original recorded run is read-only.
 
-After the service connects, visitors can run real deterministic checks against the bundled synthetic sample, configure the supported rules, and review findings, edit a qualitative note and approve a report in a temporary isolated session. These actions are demonstration reviews, not changes to the original approved result. Only the original approved report is downloadable in the public pilot; new session reports are preview-only. Arbitrary imports, external AI calls and retries are disabled. No Gemini key is needed or should be configured on the public service.
+## Resource and privacy boundaries
 
-Sessions are held in memory and expire after 20 minutes of inactivity, or when the service restarts. Reloading the frontend returns to the recorded example. Each session permits up to three runs; the server limits concurrent sessions, mutation frequency and request size. These measures bound resource use but are not production-grade abuse protection. The free host may sleep or reach its service limits.
+Only permitted non-confidential test data should be uploaded. File contents are processed in memory or temporary multipart storage; visitor sessions and runs are not written to the application database or the public static snapshot. AI tool responses contain aggregate metrics and restricted structured finding identifiers, types, severity and recommended actions, not raw cell text. External provider terms apply. Session access is confined to a randomly generated token carried in a request header. API responses use `Cache-Control: no-store`. This is a bounded public portfolio environment, not a production multi-tenant service.
 
-## Render backend
-
-Create a Web Service from the repository, branch `main`:
-
-| Setting | Value |
+| Limit | Value |
 | --- | --- |
-| Root directory | `04-workflow-automation` |
-| Language | Python 3 |
-| Build command | `pip install -r requirements.txt` |
-| Start command | `python -m uvicorn backend.public_demo:app --host 0.0.0.0 --port $PORT --workers 1` |
-| Instance | Free |
-| Health check path | `/api/health` |
+| Upload | 2 MB, 500 data rows, 40 columns, 10 worksheets |
+| Expanded XLSX | 8 MB, 200 archive entries, no encrypted or entity-declaring XML |
+| Cell length | 200 characters for mapped values and preview; total text limit 160,000 characters |
+| Sessions | 12 active; 20 minutes of inactivity |
+| Runs | 10 total per session, including up to 3 AI-assisted runs |
+| Retained run inputs | 1,500 rows per session cumulatively; approximately 2.5 MB serialized session budget |
+| Concurrent workflow jobs | 2, including at most 1 AI job |
+| AI starts | At most 3 per rolling hour and 6 per rolling 24 hours per running process |
+| API requests | 25 mutation requests and 90 read requests per minute per session; 90 global mutation requests per minute |
 
-Use a single worker because session state is process-local. Do not add a persistent disk or Gemini API credentials. Open the assigned HTTPS service URL with `/api/health` appended. The JSON response must identify `mode: public-demo`, `status: ready`, and `ai_enabled: false`.
+A browser reload discards the session token. The server expires idle sessions on subsequent activity, and a service restart clears all session state and in-memory limits. Retain the exported reports locally before leaving the site. These limits are process-local, not durable provider billing caps; do not rely on them to prevent paid usage. Use a separate Gemini project with a suitable quota and billing disabled where possible. The configured model must be available to that project. Keep the API key server-side only. If AI is not configured, deterministic processing remains available. Restarting/redeploying may interrupt a job.
 
-## Vercel frontend
+## Render
 
-Replace `https://replace-with-render-host.invalid` in this project's `vercel.json` with the exact HTTPS origin assigned by Render (no trailing slash). Commit and push the configuration. Import the same repository into Vercel with root directory `04-workflow-automation`, framework preset **Other**, build command `node deployment/build.mjs`, output directory `dist`. The project has no frontend package installation requirement. The config forwards only `/api/*` to the backend; all static content is served from the built output. No API secrets are required. Confirm that the Vercel project has public access and does not require a Vercel login.
+Use the existing Web Service. Keep the root directory `04-workflow-automation`, build command `pip install -r requirements.txt`, health check `/api/health`, and start command:
+
+```bash
+python -m uvicorn backend.public_demo:app --host 0.0.0.0 --port $PORT --workers 1
+```
+
+Use a single worker for process-local session isolation. To enable AI-assisted execution, configure these variables in the Render service's Environment settings (not in the repository or Vercel):
+
+```dotenv
+PUBLIC_DEMO_AI_ENABLED=true
+GEMINI_API_KEY=<your dedicated Gemini API key>
+GEMINI_MODEL=gemini-3.5-flash-lite
+GEMINI_MIN_INTERVAL_SECONDS=5
+```
+
+The model example matches the local project configuration; substitute an available supported model if necessary. Set `PUBLIC_DEMO_AI_ENABLED=false` to disable AI. No key is needed for deterministic checks. Deploy and verify `/api/health` returns `status: ready`, `mode: public-demo`, `api_version: 2`, and `ai_enabled: true` only if configured (this does not verify provider credentials or quota).
+
+## Vercel
+
+Keep the existing `vercel.json` with the real Render origin, root directory and static build settings. The build command is `node deployment/build.mjs` and the output directory is `dist`. No frontend environment variables or API secrets are needed. The static site forwards `/api/*` to the Render API. Redeploy after the update. The new frontend requires API version 2; deploy the backend first or retry the frontend connection after both builds complete.
 
 ## Verification
 
-1. From an existing local Python environment, run `python -m pytest -q` from the project directory. Build the static site with `node deployment/build.mjs` (Node.js required only for the static build).
-2. Open the Vercel site in an incognito window after the Render service has been idle. Confirm the recorded dashboard, filtering, source-record inspection and three report downloads work without waiting for the API. The connection indicator should eventually show live checks available or offer a retry without hiding the recorded data.
-3. Visit `<vercel-origin>/api/health` and confirm the expected JSON, verifying that the proxy is configured correctly.
-4. Run a deterministic check with the default configuration (100 records, 46 findings). Inspect its controller tool trace. Change a finding in the temporary run and approve its report; a subsequent edit must invalidate approval. The original recorded run must remain unchanged. Verify the same original data in a second incognito session.
-5. Confirm uploaded files and Gemini calls are not available in the public mode. The locally hosted full version still uses `python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000`.
-6. Publish the frontend link in the portfolio only after these checks pass.
+1. Run `python -m pytest -q` and `node deployment/build.mjs` in the project directory.
+2. Verify both the direct Render health endpoint and the Vercel-proxied health endpoint. The responses should match.
+3. Open the Vercel site after Render has been idle. Confirm recorded results and static downloads remain available during startup.
+4. After the connection indicator becomes ready, import the bundled sample or another permitted test spreadsheet. Preview and map columns, confirm import, then run deterministic checks. Verify the imported records appear and the selected run references its own input.
+5. Review a finding, edit a note, approve the report and download the PDF, Excel and Markdown files. Change the note again and verify export is blocked until reapproval.
+6. If AI has been configured, select AI-assisted execution, confirm the privacy review and run once. Verify the trace distinguishes model-requested tools from controller checks; if Gemini fails, inspect the reported error and local fallback.
+7. Open a separate private browser session and confirm the original recorded results are unchanged and the first visitor's data is not visible.
 
-The saved static snapshot can be rebuilt from the approved `evaluation/product_results.json` and bundled synthetic workbook using `python -m deployment.build_snapshot`. Keep the matching approved reports in `docs/`. This does not require the local runtime database or a new Gemini execution.
+The static snapshot can be rebuilt from the original approved `evaluation/product_results.json` and bundled workbook with `python -m deployment.build_snapshot`. No new evaluation or Gemini request is needed for that operation.

@@ -29,30 +29,34 @@ def normal(v):
     if isinstance(v,datetime):return v.date().isoformat() if v.time()==datetime.min.time() else v.isoformat()
     if isinstance(v,date):return v.isoformat()
     return str(v).strip()
-def read_sheet(raw,filename,sheet=None,mapping=None):
+def read_sheet(raw,filename,sheet=None,mapping=None,*,max_rows=5000,max_columns=100,max_expanded=35_000_000):
     if len(raw)>5_000_000:raise ValueError('Maximum upload size is 5 MB.')
     if filename.lower().endswith('.csv'):
-        try: text=raw.decode('utf-8-sig'); reader=csv.reader(io.StringIO(text,newline=''),strict=True); matrix=list(reader)
+        try:
+            text=raw.decode('utf-8-sig'); reader=csv.reader(io.StringIO(text,newline=''),strict=True); matrix=[]
+            for i,row in enumerate(reader):
+                if i>max_rows or len(row)>max_columns:raise ValueError("Spreadsheet exceeds supported dimensions.")
+                matrix.append(row)
         except (UnicodeError,csv.Error):raise ValueError('Use a valid UTF-8 CSV file.') from None
         sheets=['CSV']; selected='CSV'
     elif filename.lower().endswith('.xlsx'):
         try:
             with zipfile.ZipFile(io.BytesIO(raw)) as z:
-                if len(z.infolist())>2000 or sum(i.file_size for i in z.infolist())>35_000_000:raise ValueError('Workbook expands beyond the permitted size.')
+                if len(z.infolist())>2000 or sum(i.file_size for i in z.infolist())>max_expanded:raise ValueError('Workbook expands beyond the permitted size.')
             wb=load_workbook(io.BytesIO(raw),read_only=True,data_only=False,keep_links=False)
             try:
                 sheets=wb.sheetnames; selected=sheet or sheets[0]; ws=wb[selected]
-                if (ws.max_row or 0)>5001 or (ws.max_column or 0)>100:raise ValueError('Maximum 5,000 rows and 100 columns.')
+                if (ws.max_row or 0)>max_rows+1 or (ws.max_column or 0)>max_columns:raise ValueError(f'Maximum {max_rows:,} rows and {max_columns} columns.')
                 matrix=[]
                 for i,row in enumerate(ws.iter_rows()):
-                    if i>5000 or len(row)>100:raise ValueError('Spreadsheet exceeds supported dimensions.')
+                    if i>max_rows or len(row)>max_columns:raise ValueError('Spreadsheet exceeds supported dimensions.')
                     matrix.append(['=FORMULA_NOT_ALLOWED' if c.data_type=='f' else normal(c.value) for c in row])
             finally:wb.close()
         except ValueError:raise
         except Exception:raise ValueError('Cannot read workbook or selected worksheet.') from None
     else:raise ValueError('Only .xlsx and .csv are supported.')
     if not matrix:raise ValueError('Spreadsheet is empty.')
-    if len(matrix)>5001 or max(map(len,matrix))>100:raise ValueError('Maximum 5,000 rows and 100 columns.')
+    if len(matrix)>max_rows+1 or max(map(len,matrix))>max_columns:raise ValueError(f'Maximum {max_rows:,} rows and {max_columns} columns.')
     headers=[normal(h) for h in matrix[0]]
     if not all(headers) or len(set(headers))!=len(headers):raise ValueError('Column headings must be non-empty and unique.')
     if any(len(normal(v))>1000 for row in matrix for v in row):raise ValueError('Cell text exceeds 1,000 characters.')
