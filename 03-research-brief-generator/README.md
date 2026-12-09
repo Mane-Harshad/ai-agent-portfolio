@@ -2,14 +2,21 @@
 
 Evidence-driven market research with structured facts, contextual claim verification and human-approved one-page briefs. The application helps analysts turn cited public sources into concise research outputs without treating model-generated figures as authoritative.
 
+**[Launch the live application](https://research-intelligence-roan.vercel.app/)** — Explore research projects, extract evidence, verify claims and generate cited market briefs.
+
+[![Research Intelligence overview](docs/images/overview.png)](https://research-intelligence-roan.vercel.app/)
+
+Additional application screenshots are available in [`docs/images/`](docs/images/).
+
 ## Features
 
-- Multiple persistent research projects with defined topic, geography, period and objective.
-- Reusable source library with original publication links, dated snapshots, supported URL retrieval and PDF/text imports.
-- Structured evidence extraction and source-linked numerical claims, including explicit forecast qualifiers.
+- Multiple research projects with defined topic, geography, period and objective; persistent storage in the local configuration.
+- Reusable source library with original publication links, dated snapshots, pasted source material and PDF/text imports. Automatic URL retrieval is available locally.
+- Structured evidence extraction and source-linked numerical and qualitative claims, with explicit forecast qualifiers.
 - Deterministic calculations, citation checks and a separate AI contextual verification pass.
-- Claim-level revision, publication approval and one-page PDF or Markdown export with clickable citations.
+- Claim-level revision, verification invalidation, human approval and one-page PDF or Markdown export with clickable citations.
 - Responsive research workspace and separate evaluation report.
+- Immediate access to recorded research and approved reports, with isolated temporary public workspaces for interactive research.
 
 ## Architecture
 
@@ -19,17 +26,71 @@ flowchart TD
     B --> C[Structured evidence extraction]
     C --> D[Evidence and excerpt validation]
     D --> E[AI brief synthesis]
-    E --> F[Deterministic claim checks]
-    F --> G[Contextual AI verification]
+    E --> F
+    subgraph V[Hybrid verification]
+        F[Deterministic claim checks] --> G[Contextual AI verification]
+    end
     G --> H[Human review]
-    H --> I[Approved PDF or Markdown export]
-    H --> J[Revision]
+    H -->|Approve verified brief| I[Approved PDF or Markdown export]
+    H -->|Revise claims| J[Invalidate verification and approval]
     J --> F
 ```
 
-**Stack:** Python, FastAPI, SQLite, Gemini API, HTTPX, Beautiful Soup, PyMuPDF, ReportLab, HTML, CSS and JavaScript.
+## Technology stack
 
-## Getting started
+| Component | Technology |
+|---|---|
+| Frontend | HTML, CSS, JavaScript |
+| Backend | Python, FastAPI |
+| Generative AI | Google Gemini API |
+| Claim verification | Deterministic Python checks and contextual AI |
+| Local storage | SQLite |
+| Public storage | Isolated in-memory sessions |
+| Source retrieval (local) | HTTPX, Beautiful Soup |
+| Document processing | PyMuPDF |
+| Report generation | ReportLab, Markdown |
+| Deployment | Vercel, Render |
+| Testing | pytest, structured evaluation datasets |
+
+See [architecture](docs/ARCHITECTURE.md) for the original application and [deployment documentation](docs/DEPLOYMENT.md) for the hosted configuration.
+
+## Demonstration
+
+https://github.com/user-attachments/assets/081cece6-825a-4d64-8de2-45eff3b2cd03
+
+[Download the demonstration (MP4)](https://github.com/Mane-Harshad/ai-agent-portfolio/raw/main/03-research-brief-generator/demo/research-intelligence-demo.mp4) — a two-minute product demonstration with English captions and synthesized English narration. Includes a fresh contextual verification. Claim revision and export gating are demonstrated in an isolated database copy.
+
+## Public deployment
+
+```mermaid
+flowchart LR
+    U[Visitor] --> V[Vercel static frontend]
+    V --> S[Recorded research and approved reports]
+    V -->|API proxy| R[Render FastAPI backend]
+    R --> W[Temporary research workspaces]
+    R --> G[Google Gemini extraction, synthesis and verification]
+```
+
+The hosted application serves a static frontend independently of the public API. Visitors can inspect the recorded research, source material and approved reports while the backend initializes. Live research operations require a ready backend and available provider quota.
+
+- **Interactive research:** create projects, select permitted sources, extract evidence, generate briefs, verify and revise claims, approve and export reports.
+- **Controlled source ingestion:** paste permitted source material or upload PDF, TXT and Markdown documents. Retain original publication links for citations. Anonymous server-side URL retrieval is disabled to reduce network-abuse exposure; it remains available locally. Public PDF extraction supports readable text, not scanned or encrypted PDFs.
+- **Temporary workspaces:** visitor-created research is isolated from other sessions and the original read-only recorded project. Refreshing the page, session expiry or a service restart can discard access to temporary work.
+- **Controlled public access:** server-side credentials, bounded inputs, asynchronous AI jobs and shared usage limits. Process-local limits reset on restart and are not guaranteed billing controls.
+- **Human-controlled exports:** verification and human approval are required for new exports; claim revisions invalidate previous verification and approval.
+
+| Capability | Local application | Public application |
+|---|---|---|
+| Create projects and add sources | Available | Available with limits |
+| Automatic server-side URL retrieval | Available | Disabled |
+| Document imports | Available | Bounded PDF, TXT and Markdown uploads |
+| Evidence extraction, synthesis and hybrid verification | Available | Available with limits |
+| Claim revision, approval and export | Available | Available |
+| Research storage | Persistent SQLite | Temporary sessions |
+
+Live processing may take time to become available after inactivity. See [deployment documentation](docs/DEPLOYMENT.md) for configuration, usage limits and verification instructions.
+
+## Local development
 
 Requires Python 3.11 or later, an available Gemini API model, and internet access for AI requests. On Windows PowerShell:
 
@@ -106,16 +167,32 @@ Automated tests: `python -m pytest -q` (local and simulated provider fixtures on
 - [Evaluation methodology](docs/EVALUATION.md)
 - [Engineering findings and limitations](docs/FAILURE_ANALYSIS.md)
 
-## Demonstration
+These recorded results correspond to the original evaluated application configuration, not an independently repeated cloud evaluation. Public deployment adaptations have separate regression tests using simulated provider fixtures; they do not establish live cloud accuracy.
 
-https://github.com/user-attachments/assets/081cece6-825a-4d64-8de2-45eff3b2cd03
+## Responsible use and limitations
 
-[Download the demonstration (MP4)](https://github.com/Mane-Harshad/ai-agent-portfolio/raw/main/03-research-brief-generator/demo/research-intelligence-demo.mp4). Two-minute walkthrough with English captions and synthesized English narration. Includes a fresh contextual verification. Claim revision and export gating are demonstrated in an isolated database copy.
+Source matching does not guarantee factual or contextual correctness. Review the original publication, especially scope, definitions, dates, conflicting estimates and projections. Only use material you have permission to process and redistribute. Source text is sent to Gemini after explicit user confirmation; do not submit personal or confidential information.
 
-![Overview](docs/images/overview.png)
+The original local application stores research and approval history in SQLite and is intended for single-user operation without authentication or tenant isolation. The public application uses server-side credentials, input restrictions, bearer-token-isolated temporary sessions and bounded AI operations. Automatic URL fetching is disabled for anonymous visitors; bounded PDF extraction is not a full security sandbox.
 
-[Source library](docs/images/source-library.png) · [Evidence](docs/images/evidence.png) · [Claim verification](docs/images/claim-verification.png) · [Brief preview](docs/images/brief-preview.png) · [Evaluation](docs/images/evaluation-report.png)
+Model-generated claims require verification and human review before approval. Recorded research is preserved independently of visitor-created work. Shared usage limits, backend startup delays and provider availability may affect live operations. The public deployment is intended for demonstration and technical exploration, not production-grade research or multi-tenant enterprise use.
 
-## Responsible use
+## Repository structure
 
-Source matching does not guarantee factual or contextual correctness. Review the original publication, especially scope, definitions, dates, conflicting estimates and projections. Only use material you have permission to process and redistribute. Source text is sent to Gemini after explicit user confirmation; do not submit personal or confidential information. The application stores research and approval history locally, has no authentication or tenant isolation, and is intended for single-user local operation. Public deployment requires additional security controls, quota protection and operational testing.
+```text
+03-research-brief-generator/
+├── backend/             API and research pipeline
+├── frontend/            Web application
+├── data/                Research sources and provenance
+├── deployment/          Public application build and helpers
+├── developer/           Developer utilities
+├── evaluation/          Verification tests and results
+├── docs/                Documentation and approved reports
+├── demo/                Product demonstration
+├── tests/               Automated tests
+├── .env.example
+├── .gitignore
+├── requirements.txt
+├── vercel.json
+└── README.md
+```
